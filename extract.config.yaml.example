@@ -2,3 +2,4 @@ game_dir: "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Hitman 3"
 temp_dir: "temp"
 content_dir: "content"
 auto_open_tga: true
+interactive: true

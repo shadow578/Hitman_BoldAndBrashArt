@@ -15,6 +15,7 @@ class ExtractorConfig(TypedDict):
     temp_dir: Path
     content_out_dir: Path
     auto_open_tga: bool
+    interactive: bool
 
 
 class ExtractedTextureInfo(TypedDict):
@@ -57,12 +58,14 @@ def load_config() -> ExtractorConfig:
         sys.exit(1)
 
     auto_open_tga = config.get("auto_open_tga", False)
+    interactive = config.get("interactive", False)
 
     return ExtractorConfig(
         game_runtime_dir=game_runtime_dir,
         temp_dir=temp_dir,
         content_out_dir=content_out_dir,
         auto_open_tga=auto_open_tga,
+        interactive=interactive,
     )
 
 
@@ -214,11 +217,14 @@ if __name__ == "__main__":
     # text_ioi_path = "[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
 
     if not text_ioi_path:
-        print("Usage: extract.py <ioi_texture_path>")
-        print(
-            "Example: extract.py [assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
-        )
-        sys.exit(1)
+        if config["interactive"]:
+            text_ioi_path = input("IOI path (.pc_tex): ")
+        else:
+            print("Usage: extract.py <ioi_texture_path>")
+            print(
+                "Example: extract.py [assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
+            )
+            sys.exit(1)
 
     if text_ioi_path.endswith(".pc_tex"):
         texd_ioi_path = text_ioi_path.replace(".pc_tex", ".pc_mipblock1")
@@ -271,4 +277,9 @@ if __name__ == "__main__":
         print("Did not convert!")
 
     shutil.rmtree(config["temp_dir"])
-    print("Done!")
+
+    print("\n\n-- Summary --")
+    print(f"TEXT: {text_ioi_path} -> {text_hash}")
+    print(f"TEXD: {texd_ioi_path} -> {texd_hash}")
+    print(f"Chunk: {texture['chunk']} Patch: {texture['chunk_patch']}")
+    print(f"Output: {tga_file if tga_file else 'Failed'}")
