@@ -1,3 +1,4 @@
+import os
 import re
 import shutil
 import subprocess
@@ -13,6 +14,7 @@ class ExtractorConfig(TypedDict):
     game_runtime_dir: Path
     temp_dir: Path
     content_out_dir: Path
+    auto_open_tga: bool
 
 
 class ExtractedTextureInfo(TypedDict):
@@ -54,10 +56,13 @@ def load_config() -> ExtractorConfig:
         print(f"Content output directory not specified in config!")
         sys.exit(1)
 
+    auto_open_tga = config.get("auto_open_tga", False)
+
     return ExtractorConfig(
         game_runtime_dir=game_runtime_dir,
         temp_dir=temp_dir,
         content_out_dir=content_out_dir,
+        auto_open_tga=auto_open_tga,
     )
 
 
@@ -154,7 +159,7 @@ def extract_texture(
 
 def convert_texture_to_smf(
     content_out_dir: Path, names: list[str], texture: ExtractedTextureInfo
-) -> bool:
+) -> Path | None:
     """Convert extracted TEXT and TEXD to TGA + meta for patching with SMF."""
     if texture["chunk"] is None or texture["chunk"] < 0 or texture["chunk"] > 30:
         raise ValueError(f"Unexpected chunk number: {texture['chunk']}")
@@ -173,7 +178,7 @@ def convert_texture_to_smf(
         print(
             f"Output files already exist for {texture['text_hash']} and {texture['texd_hash']}, abort!"
         )
-        return False
+        return None
 
     cmd = [
         "bin/tonytools/HMTextureTools",
@@ -192,21 +197,21 @@ def convert_texture_to_smf(
         print(
             f"Failed to convert TEXT={texture['text_hash']} and TEXD={texture['texd_hash']} to TGA: {e}"
         )
-        return False
+        return None
 
     if not tga_file.exists() or not meta_file.exists():
         raise RuntimeError(
             f"TGA or meta not found for {texture['text_hash']} and {texture['texd_hash']}"
         )
 
-    return True
+    return tga_file
 
 
 if __name__ == "__main__":
     config = load_config()
 
     text_ioi_path = sys.argv[1] if len(sys.argv) > 1 else None
-    #text_ioi_path = "[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
+    # text_ioi_path = "[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
 
     if not text_ioi_path:
         print("Usage: extract.py <ioi_texture_path>")
@@ -256,9 +261,12 @@ if __name__ == "__main__":
     print(f"TEXD Temp File: {texture['texd_file']}")
 
     print("Converting to TGA + Meta...")
-    ok = convert_texture_to_smf(config["content_out_dir"], names, texture)
-    if ok:
+    tga_file = convert_texture_to_smf(config["content_out_dir"], names, texture)
+    if tga_file:
         print("Successfully converted to TGA + Meta!")
+
+        if config["auto_open_tga"]:
+            os.startfile(tga_file)
     else:
         print("Did not convert!")
 
