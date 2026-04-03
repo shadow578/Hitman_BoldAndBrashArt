@@ -1,2 +1,6 @@
 .releaserc
 node_modules
+
+extract.config.yaml
+start_hm3.bat
+**/_discovery/*
