@@ -9,4 +9,6 @@ they were selected from the collections created by /u/SpongeJosh:
 additional ones were sourced from teh spongebob fandom wiki:
 - https://spongebob.fandom.com/wiki/User_blog:Stonecutter24601/Every_detailed_close-up_and/or_background-only_shot
 
+artwork in the `custom` directory was created by me, and is not sourced from the above collections.
+
 some additional images may have been sourced from various other places.
