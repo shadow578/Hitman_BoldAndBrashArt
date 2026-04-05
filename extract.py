@@ -3,9 +3,10 @@ import re
 import shutil
 import subprocess
 import sys
+import requests
 import yaml
 from pathlib import Path
-from typing import TypedDict
+from typing import Literal, TypedDict
 
 CONFIG_FILE = Path("extract.config.yaml")
 
@@ -17,6 +18,13 @@ class ExtractorConfig(TypedDict):
     write_info: bool
     auto_open_tga: bool
     interactive: bool
+
+
+class HashProbeResult(TypedDict):
+    hash: str
+    chunk: int
+    chunk_patch: int | None
+    resource_type: str
 
 
 class ExtractedTextureInfo(TypedDict):
@@ -72,6 +80,43 @@ def load_config() -> ExtractorConfig:
     )
 
 
+lookups_cache = {}
+
+
+def get_ioi_path(
+    hash: str, type: Literal["TEXT", "TEXD"], temp_dir: Path
+) -> str | None:
+    """Reverse lookup IOI path from hash using hash list. Will download hash list if not present in temp dir."""
+    lookup_file = temp_dir / f"{type}.json"
+
+    if not type in lookups_cache:
+        if not lookup_file.exists():
+            print(f"Downloading {type} hash list...")
+            temp_dir.mkdir(parents=True, exist_ok=True)
+
+            url = f"https://github.com/glacier-modding/Hitman-Hashes/raw/refs/heads/main/paths/{type}.json"
+            resp = requests.get(url)
+            resp.raise_for_status()
+            with open(lookup_file, "wb") as f:
+                for chunk in resp.iter_content(chunk_size=8192):
+                    f.write(chunk)
+
+        print(f"Loading {type} hash list...")
+        with open(lookup_file, "r", encoding="utf-8") as f:
+            hash_lookup = yaml.safe_load(f)
+        lookups_cache[type] = hash_lookup
+    else:
+        print(f"Using cached {type} hash list...")
+        hash_lookup = lookups_cache[type]
+
+    print(f"Looking up hash {hash} of type {type}...")
+    for entry in hash_lookup:
+        if entry["hash"].lower() == hash.lower():
+            return entry["path"]
+
+    return None
+
+
 def get_ioi_hash(ioi_path: str) -> str:
     """Calculate IOI hash using rpkg-cli tool"""
 
@@ -93,6 +138,66 @@ def get_ioi_hash(ioi_path: str) -> str:
         raise RuntimeError(
             f"Unexpected output format from rpkg-cli for {ioi_path}: {result}"
         )
+
+
+def hash_probe(
+    hash: str,
+    game_runtime_dir: Path,
+) -> list[HashProbeResult]:
+    """Run rpkg-cli hash probe to get info about the chunk the hash is in (+ resource type)"""
+    cmd = [
+        "bin/rpkg/rpkg-cli.exe",
+        "-filter",
+        hash,
+        "-hash_probe",
+        str(game_runtime_dir),
+    ]
+    try:
+        result = subprocess.run(cmd, check=True, capture_output=True, text=True)
+        result = result.stdout
+    except subprocess.CalledProcessError as e:
+        raise RuntimeError(f"Failed probe for hash {hash}: {e}")
+
+    if not result:
+        raise RuntimeError(f"No output from rpkg-cli for {hash}")
+
+    # hash_probe may have multiple results, preprocess to extract only the output (starts with hash, ends with empty line)
+    matches = []
+    in_capture = False
+    for line in result.splitlines():
+        if line.startswith(hash):
+            in_capture = True
+            matches.append(line + "\n")
+        if in_capture:
+            matches[-1] += line + "\n"
+        if in_capture and line.strip() == "":
+            in_capture = False
+
+    pattern = re.compile(
+        rf"{hash} is in RPKG file: chunk(\d+)(?:patch(\d+))?.rpkg[\S\s]*\s+- Resource type: (.+)\n"
+    )
+    results = []
+    for match_str in matches:
+        match = pattern.search(match_str)
+        if match:
+            chunk = int(match.group(1))
+            chunk_patch = int(match.group(2)) if match.group(2) else None
+            resource_type = match.group(3)
+
+            results.append(
+                HashProbeResult(
+                    hash=hash,
+                    chunk=chunk,
+                    chunk_patch=chunk_patch,
+                    resource_type=resource_type,
+                )
+            )
+        else:
+            print(
+                f"Unexpected format in rpkg-cli output for hash {hash} probe: {match_str}"
+            )
+
+    return results
 
 
 def extract_texture(
@@ -148,7 +253,7 @@ def extract_texture(
     pattern = r"chunk(\d+)(?:patch(\d+))?"
     match = re.match(pattern, text_chunk_dir_name)
     if not match:
-        raise RuntimeError(f"Unexpected chunk directory format: {text_chunk_dir_name}")
+        raise RuntimeError(f"Unexpected chunk name format: {text_chunk_dir_name}")
 
     chunk = int(match.group(1))
     chunk_patch = int(match.group(2)) if match.group(2) else None
@@ -216,26 +321,33 @@ def convert_texture_to_smf(out_dir: Path, texture: ExtractedTextureInfo) -> Path
 
 
 def write_info_file(
-    out_dir: Path, texture: ExtractedTextureInfo, text_ioi_path: str, texd_ioi_path: str
+    out_dir: Path,
+    chunk: int,
+    chunk_patch: int | None,
+    text_hash: str,
+    texd_hash: str,
+    text_ioi_path: str,
+    texd_ioi_path: str,
 ) -> None:
     """Write info about the extracted texture to a text file for reference."""
     # with open((out_dir / "hashlist.txt"), "w") as f:
     #    f.write(f"{texture['text_hash']}.TEXT,{text_ioi_path}\n")
     #    f.write(f"{texture['texd_hash']}.TEXD,{texd_ioi_path}\n")
 
-    with open((out_dir / "meta.yaml"), "w") as f:
+    with open((out_dir / "info.yaml"), "w") as f:
         info = {
-            "chunk": texture["chunk"],
-            "chunk_patch": texture["chunk_patch"],
-            "text_hash": texture["text_hash"],
-            "texd_hash": texture["texd_hash"],
+            "chunk": chunk,
+            "chunk_patch": chunk_patch,
+            "text_hash": text_hash,
+            "texd_hash": texd_hash,
             "text_ioi_path": text_ioi_path,
             "texd_ioi_path": texd_ioi_path,
         }
         yaml.dump(info, f)
 
 
-if __name__ == "__main__":
+def run_extract() -> None:
+    """Run main extract command."""
     config = load_config()
 
     text_ioi_path = sys.argv[1] if len(sys.argv) > 1 else None
@@ -307,10 +419,179 @@ if __name__ == "__main__":
 
     if config["write_info"]:
         print("Writing info file...")
-        write_info_file(out_dir, texture, text_ioi_path, texd_ioi_path)
+        write_info_file(
+            out_dir,
+            texture["chunk"],
+            texture["chunk_patch"],
+            text_hash,
+            texd_hash,
+            text_ioi_path,
+            texd_ioi_path,
+        )
 
     print("\n\n-- Summary --")
     print(f"TEXT: {text_ioi_path} -> {text_hash}")
     print(f"TEXD: {texd_ioi_path} -> {texd_hash}")
     print(f"Chunk: {texture['chunk']} Patch: {texture['chunk_patch']}")
     print(f"Output: {tga_file if tga_file else 'Failed'}")
+
+
+def run_check():
+    """Run check command to verify all patches are in the correct chunks."""
+    config = load_config()
+
+    error_list = []
+    for texture_tga in config["content_out_dir"].rglob("*.texture.tga"):
+        [text_hash_by_name, texd_hash_by_name] = texture_tga.stem.removesuffix(
+            ".texture"
+        ).split("~")
+        if not text_hash_by_name or not texd_hash_by_name:
+            print(f"Unexpected file name format: {texture_tga.stem}")
+            error_list.append(f"{texture_tga}: Unexpected file name format")
+            continue
+
+        hash_probe_results = hash_probe(text_hash_by_name, config["game_runtime_dir"])
+        if len(hash_probe_results) == 0:
+            print(f"No hash probe results for {text_hash_by_name}")
+            error_list.append(
+                f"{texture_tga}: Hash probe failed, hash {text_hash_by_name} not in game files?!"
+            )
+            continue
+
+        # find the chunk with highest patch number, that is the one
+        # the game will probably load the texture from (??)
+        chunk = None
+        highest_patch = -1
+        for result in hash_probe_results:
+            if result["resource_type"] != "TEXT":
+                print(
+                    f"Hash probe result for {text_hash_by_name} has unexpected resource type: {result['resource_type']}"
+                )
+                error_list.append(
+                    f"{texture_tga}: Resource with same hash {text_hash_by_name} in chunk {result['chunk']}patch{result['patch']} has different type {result['resource_type']}"
+                )
+                continue
+
+            patch = result["chunk_patch"] if result["chunk_patch"] is not None else 0
+            if patch >= 300:
+                print(
+                    f"skipping modded chunk chunk{result['chunk']}patch{result['chunk_patch']} for {text_hash_by_name}"
+                )
+                continue
+
+            if patch > highest_patch:
+                chunk = result["chunk"]
+                highest_patch = patch
+
+        if chunk is None:
+            print(f"Could not find chunk for {text_hash_by_name}")
+            error_list.append(
+                f"{texture_tga}: Could not find chunk for {text_hash_by_name}"
+            )
+            continue
+
+        # check texture.tga is in correct chunk folder below content dir
+        chunk_dir_name = texture_tga.parent.parent.parent.name
+        if chunk_dir_name != f"chunk{chunk}":
+            print(
+                f"Chunk folder mismatch for {texture_tga}: expected chunk{chunk} but found {chunk_dir_name}"
+            )
+            error_list.append(
+                f"{texture_tga}: Chunk folder mismatch, expected chunk{chunk} but found {chunk_dir_name}"
+            )
+            continue
+
+        # load info.yaml (may not exist)
+        # and verify info in it matches the file name and chunk from hash probe
+        # if it doesn't exist, create it with info from hash probe and file name instead
+        info_yaml_file = texture_tga.parent / "info.yaml"
+        if not info_yaml_file.exists():
+            print(
+                f"Info file not found for {texture_tga}, creating with hash probe info..."
+            )
+            text_ioi_path = get_ioi_path(text_hash_by_name, "TEXT", config["temp_dir"])
+            if not text_ioi_path or not text_ioi_path.endswith(".pc_tex"):
+                print(f"Failed to lookup IOI path for {texture_tga}")
+                error_list.append(
+                    f"{texture_tga}: Failed to lookup IOI path for hash {text_hash_by_name}"
+                )
+                continue
+
+            texd_ioi_path = text_ioi_path.replace(".pc_tex", ".pc_mipblock1")
+
+            text_hash_by_path_lookup = get_ioi_hash(text_ioi_path)
+            texd_hash_by_path_lookup = get_ioi_hash(texd_ioi_path)
+            if text_hash_by_path_lookup.lower() != text_hash_by_name.lower():
+                print(
+                    f"Hash mismatch for {texture_tga}: file name hash {text_hash_by_name} vs path lookup hash {text_hash_by_path_lookup}"
+                )
+                error_list.append(
+                    f"{texture_tga}: Hash mismatch for TEXT, file name hash {text_hash_by_name} vs path lookup hash {text_hash_by_path_lookup}"
+                )
+                continue
+            if texd_hash_by_path_lookup.lower() != texd_hash_by_name.lower():
+                print(
+                    f"Hash mismatch for {texture_tga}: file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
+                )
+                error_list.append(
+                    f"{texture_tga}: Hash mismatch for TEXD, file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
+                )
+                continue
+
+            write_info_file(
+                texture_tga.parent,
+                chunk,
+                highest_patch if highest_patch > 0 else None,
+                text_hash_by_name,
+                texd_hash_by_name,
+                text_ioi_path,
+                texd_ioi_path,
+            )
+        else:
+            with open(info_yaml_file, "r") as f:
+                info = yaml.safe_load(f)
+
+            if info["chunk"] != chunk:
+                print(
+                    f"Chunk mismatch for {texture_tga}: hash probe chunk {chunk} vs info.yaml chunk {info['chunk']}"
+                )
+                error_list.append(
+                    f"{texture_tga}: Chunk mismatch, hash probe chunk {chunk} vs info.yaml chunk {info['chunk']}"
+                )
+
+            if info["text_hash"] != text_hash_by_name:
+                print(
+                    f"TEXT hash mismatch for {texture_tga}: file name hash {text_hash_by_name} vs info.yaml hash {info['text_hash']}"
+                )
+                error_list.append(
+                    f"{texture_tga}: TEXT hash mismatch, file name hash {text_hash_by_name} vs info.yaml hash {info['text_hash']}"
+                )
+
+            if info["texd_hash"] != texd_hash_by_name:
+                print(
+                    f"TEXD hash mismatch for {texture_tga}: file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
+                )
+                error_list.append(
+                    f"{texture_tga}: TEXD hash mismatch, file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
+                )
+
+    print("\n\n-- Check Summary --")
+    if len(error_list) == 0:
+        print("All files passed!")
+    else:
+        print(f"{len(error_list)} errors found:")
+        for error in error_list:
+            print(f"- {error}")
+
+    shutil.rmtree(config["temp_dir"])
+    sys.exit(0 if len(error_list) == 0 else 1)
+
+
+if __name__ == "__main__":
+    run_check()
+    sys.exit(0)
+
+    if len(sys.argv) > 1 and sys.argv[1] == "check":
+        run_check()
+    else:
+        run_extract()
