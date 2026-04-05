@@ -14,6 +14,7 @@ class ExtractorConfig(TypedDict):
     game_runtime_dir: Path
     temp_dir: Path
     content_out_dir: Path
+    write_info: bool
     auto_open_tga: bool
     interactive: bool
 
@@ -57,6 +58,7 @@ def load_config() -> ExtractorConfig:
         print(f"Content output directory not specified in config!")
         sys.exit(1)
 
+    write_info = config.get("write_info", True)
     auto_open_tga = config.get("auto_open_tga", False)
     interactive = config.get("interactive", False)
 
@@ -64,6 +66,7 @@ def load_config() -> ExtractorConfig:
         game_runtime_dir=game_runtime_dir,
         temp_dir=temp_dir,
         content_out_dir=content_out_dir,
+        write_info=write_info,
         auto_open_tga=auto_open_tga,
         interactive=interactive,
     )
@@ -160,19 +163,21 @@ def extract_texture(
     )
 
 
-def convert_texture_to_smf(
-    content_out_dir: Path, names: list[str], texture: ExtractedTextureInfo
-) -> Path | None:
-    """Convert extracted TEXT and TEXD to TGA + meta for patching with SMF."""
-    if texture["chunk"] is None or texture["chunk"] < 0 or texture["chunk"] > 30:
-        raise ValueError(f"Unexpected chunk number: {texture['chunk']}")
+def get_output_dir(content_out_dir: Path, names: list[str], chunk: int | None) -> Path:
+    """Get output directory for converted TGA and meta based on chunk and names."""
+    if chunk is None or chunk < 0 or chunk > 30:
+        raise ValueError(f"Unexpected chunk number: {chunk}")
 
-    out_dir = content_out_dir / f"chunk{texture['chunk']}"
+    out_dir = content_out_dir / f"chunk{chunk}"
     for part in names:
         out_dir /= part
 
     out_dir.mkdir(parents=True, exist_ok=True)
+    return out_dir
 
+
+def convert_texture_to_smf(out_dir: Path, texture: ExtractedTextureInfo) -> Path | None:
+    """Convert extracted TEXT and TEXD to TGA + meta for patching with SMF."""
     tga_name = f"{texture['text_hash']}~{texture['texd_hash']}.texture"
     tga_file = out_dir / (tga_name + ".tga")
     meta_file = out_dir / (tga_name + ".tga.meta")
@@ -208,6 +213,26 @@ def convert_texture_to_smf(
         )
 
     return tga_file
+
+
+def write_info_file(
+    out_dir: Path, texture: ExtractedTextureInfo, text_ioi_path: str, texd_ioi_path: str
+) -> None:
+    """Write info about the extracted texture to a text file for reference."""
+    # with open((out_dir / "hashlist.txt"), "w") as f:
+    #    f.write(f"{texture['text_hash']}.TEXT,{text_ioi_path}\n")
+    #    f.write(f"{texture['texd_hash']}.TEXD,{texd_ioi_path}\n")
+
+    with open((out_dir / "meta.yaml"), "w") as f:
+        info = {
+            "chunk": texture["chunk"],
+            "chunk_patch": texture["chunk_patch"],
+            "text_hash": texture["text_hash"],
+            "texd_hash": texture["texd_hash"],
+            "text_ioi_path": text_ioi_path,
+            "texd_ioi_path": texd_ioi_path,
+        }
+        yaml.dump(info, f)
 
 
 if __name__ == "__main__":
@@ -266,8 +291,10 @@ if __name__ == "__main__":
     print(f"TEXT Temp File: {texture['text_file']}")
     print(f"TEXD Temp File: {texture['texd_file']}")
 
+    out_dir = get_output_dir(config["content_out_dir"], names, texture["chunk"])
+
     print("Converting to TGA + Meta...")
-    tga_file = convert_texture_to_smf(config["content_out_dir"], names, texture)
+    tga_file = convert_texture_to_smf(out_dir, texture)
     if tga_file:
         print("Successfully converted to TGA + Meta!")
 
@@ -277,6 +304,10 @@ if __name__ == "__main__":
         print("Did not convert!")
 
     shutil.rmtree(config["temp_dir"])
+
+    if config["write_info"]:
+        print("Writing info file...")
+        write_info_file(out_dir, texture, text_ioi_path, texd_ioi_path)
 
     print("\n\n-- Summary --")
     print(f"TEXT: {text_ioi_path} -> {text_hash}")
