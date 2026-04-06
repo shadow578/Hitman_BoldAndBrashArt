@@ -607,9 +607,6 @@ def run_check():
 
 
 if __name__ == "__main__":
-    run_check()
-    sys.exit(0)
-
     if len(sys.argv) > 1 and sys.argv[1] == "check":
         run_check()
     else:
