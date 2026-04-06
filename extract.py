@@ -36,6 +36,11 @@ class ExtractedTextureInfo(TypedDict):
     texd_file: Path
 
 
+def format_chunk_patch(chunk: int, patch: int | None) -> str:
+    """Format chunk and patch into string like chunk0patch1 or chunk0 if no patch."""
+    return f"chunk{chunk}" + (f"patch{patch}" if patch is not None else "")
+
+
 def load_config() -> ExtractorConfig:
     """Load Configuration from yaml."""
     if not CONFIG_FILE.exists():
@@ -440,8 +445,13 @@ def run_check():
     """Run check command to verify all patches are in the correct chunks."""
     config = load_config()
 
+    texture_tga_files = list(config["content_out_dir"].rglob("*.texture.tga"))
     error_list = []
-    for texture_tga in config["content_out_dir"].rglob("*.texture.tga"):
+    i = 1
+    for texture_tga in texture_tga_files:
+        print(f"\n-- [{i}/{len(texture_tga_files)}] Check {texture_tga} --")
+        i += 1
+
         [text_hash_by_name, texd_hash_by_name] = texture_tga.stem.removesuffix(
             ".texture"
         ).split("~")
@@ -450,6 +460,7 @@ def run_check():
             error_list.append(f"{texture_tga}: Unexpected file name format")
             continue
 
+        print(f"Hash probe for {text_hash_by_name} (TEXT)...")
         hash_probe_results = hash_probe(text_hash_by_name, config["game_runtime_dir"])
         if len(hash_probe_results) == 0:
             print(f"No hash probe results for {text_hash_by_name}")
@@ -489,6 +500,13 @@ def run_check():
                 f"{texture_tga}: Could not find chunk for {text_hash_by_name}"
             )
             continue
+
+        # undo patch None to 0 conversion
+        highest_patch = highest_patch if highest_patch > 0 else None
+
+        print(
+            f"Found {text_hash_by_name} in {list(format_chunk_patch(r['chunk'], r['chunk_patch']) for r in hash_probe_results)}, latest (non-modded) in {format_chunk_patch(chunk, highest_patch)}"
+        )
 
         # check texture.tga is in correct chunk folder below content dir
         chunk_dir_name = texture_tga.parent.parent.parent.name
@@ -541,13 +559,14 @@ def run_check():
             write_info_file(
                 texture_tga.parent,
                 chunk,
-                highest_patch if highest_patch > 0 else None,
+                highest_patch,
                 text_hash_by_name,
                 texd_hash_by_name,
                 text_ioi_path,
                 texd_ioi_path,
             )
         else:
+            print(f"Info file found for {texture_tga}, validating...")
             with open(info_yaml_file, "r") as f:
                 info = yaml.safe_load(f)
 
