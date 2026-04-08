@@ -411,8 +411,10 @@ def run_extract() -> None:
     out_dir = get_output_dir(config["content_out_dir"], names, texture["chunk"])
 
     print("Converting to TGA + Meta...")
+    did_write_tga = False
     tga_file = convert_texture_to_smf(out_dir, texture)
     if tga_file:
+        did_write_tga = True
         print("Successfully converted to TGA + Meta!")
 
         if config["auto_open_tga"]:
@@ -422,7 +424,7 @@ def run_extract() -> None:
 
     shutil.rmtree(config["temp_dir"])
 
-    if config["write_info"]:
+    if config["write_info"] and did_write_tga:
         print("Writing info file...")
         write_info_file(
             out_dir,
