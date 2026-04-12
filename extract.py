@@ -6,6 +6,7 @@ import sys
 import requests
 import yaml
 from pathlib import Path
+from time import perf_counter
 from typing import Literal, TypedDict
 
 CONFIG_FILE = Path("extract.config.yaml")
@@ -13,6 +14,8 @@ CONFIG_FILE = Path("extract.config.yaml")
 
 class ExtractorConfig(TypedDict):
     game_runtime_dir: Path
+    game_exe: Path
+    smf_deploy_exe: Path
     temp_dir: Path
     content_out_dir: Path
     write_info: bool
@@ -59,6 +62,20 @@ def load_config() -> ExtractorConfig:
         )
         sys.exit(1)
 
+    game_exe = config.get("game_exe")
+    game_exe = Path(game_exe) if game_exe else None
+    if not game_exe or not game_exe.exists():
+        print(f"Game executable not found or not specified in config: {game_exe}")
+        sys.exit(1)
+
+    smf_deploy_exe = config.get("smf_deploy_exe")
+    smf_deploy_exe = Path(smf_deploy_exe) if smf_deploy_exe else None
+    if not smf_deploy_exe or not smf_deploy_exe.exists():
+        print(
+            f"SMF Deploy executable not found or not specified in config: {smf_deploy_exe}"
+        )
+        sys.exit(1)
+
     temp_dir = config.get("temp_dir")
     temp_dir = Path(temp_dir) if temp_dir else None
     if not temp_dir:
@@ -77,6 +94,8 @@ def load_config() -> ExtractorConfig:
 
     return ExtractorConfig(
         game_runtime_dir=game_runtime_dir,
+        game_exe=game_exe,
+        smf_deploy_exe=smf_deploy_exe,
         temp_dir=temp_dir,
         content_out_dir=content_out_dir,
         write_info=write_info,
@@ -608,9 +627,41 @@ def run_check():
     sys.exit(0 if len(error_list) == 0 else 1)
 
 
+def run_launch():
+    """Run launch game command."""
+    config = load_config()
+
+    print("Deploying SMF Mods...")
+    deploy_start = perf_counter()
+    try:
+        subprocess.run(
+            [str(config["smf_deploy_exe"])],
+            check=True,
+            cwd=config["smf_deploy_exe"].parent,
+        )
+    except subprocess.CalledProcessError as e:
+        print(f"Failed to deploy SMF mods: {e}")
+        sys.exit(1)
+
+    deploy_end = perf_counter()
+    deploy_time = deploy_end - deploy_start
+    print(f"SMF Deploy took {deploy_time:.2f} seconds")
+
+    print("Launching game...")
+    try:
+        subprocess.run(
+            [str(config["game_exe"])], check=True, cwd=config["game_exe"].parent
+        )
+    except subprocess.CalledProcessError as e:
+        print(f"Failed to launch game: {e}")
+        sys.exit(1)
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "check":
         run_check()
+    elif len(sys.argv) > 1 and sys.argv[1] == "launch":
+        run_launch()
     elif len(sys.argv) > 1 and sys.argv[1] == "loop":
         sys.argv.pop(1)
         while True:
