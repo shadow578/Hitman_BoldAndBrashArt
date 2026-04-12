@@ -370,22 +370,8 @@ def write_info_file(
         yaml.dump(info, f)
 
 
-def run_extract() -> None:
-    """Run main extract command."""
-    config = load_config()
-
-    text_ioi_path = sys.argv[1] if len(sys.argv) > 1 else None
-    # text_ioi_path = "[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
-
-    if not text_ioi_path:
-        if config["interactive"]:
-            text_ioi_path = input("IOI path (.pc_tex): ")
-        else:
-            print("Usage: extract.py <ioi_texture_path>")
-            print(
-                "Example: extract.py [assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
-            )
-            sys.exit(1)
+def do_extract(text_ioi_path: str, config: ExtractorConfig) -> None:
+    """Do extraction step."""
 
     if text_ioi_path.endswith(".pc_tex"):
         texd_ioi_path = text_ioi_path.replace(".pc_tex", ".pc_mipblock1")
@@ -460,6 +446,49 @@ def run_extract() -> None:
     print(f"TEXD: {texd_ioi_path} -> {texd_hash}")
     print(f"Chunk: {texture['chunk']} Patch: {texture['chunk_patch']}")
     print(f"Output: {tga_file if tga_file else 'Failed'}")
+
+
+def run_extract() -> None:
+    """Run main extract command."""
+    config = load_config()
+
+    text_ioi_path = sys.argv[1] if len(sys.argv) > 1 else None
+    # text_ioi_path = "[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
+
+    if text_ioi_path:
+        do_extract(text_ioi_path, config)
+        sys.exit(0)
+
+    if not config["interactive"]:
+        print("Usage: extract.py <ioi_texture_path>")
+        print(
+            "Example: extract.py [assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
+        )
+        sys.exit(1)
+
+    batch_mode = False
+    batch = []
+    while True:
+        input_prompt = "IOI path (.pc_tex)"
+        if batch_mode:
+            input_prompt += f" [B:{len(batch)}]"
+        
+        user_input = input(input_prompt + ": ")
+        if user_input.lower() == "batch":
+            print("Entering batch mode, input multiple IOI paths one by one, empty line to end.")
+            batch_mode = True
+            continue
+        if user_input == "":
+            break
+        if not user_input.endswith(".pc_tex"):
+            print("Input must be an IOI .pc_tex path, try again.")
+            continue
+        batch.append(user_input)
+        if not batch_mode:
+            break
+
+    for text_ioi_path in batch:
+        do_extract(text_ioi_path, config)
 
 
 def run_check():
