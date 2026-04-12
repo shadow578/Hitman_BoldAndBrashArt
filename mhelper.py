@@ -9,7 +9,7 @@ from pathlib import Path
 from time import perf_counter
 from typing import Literal, TypedDict
 
-CONFIG_FILE = Path("extract.config.yaml")
+CONFIG_FILE = Path("mhelper.config.yaml")
 
 
 class ExtractorConfig(TypedDict):
