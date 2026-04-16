@@ -1,0 +1,21 @@
+{
+	"tempHash": "0051BB806586D8DA",
+	"tbluHash": "00822A18D5DEFFF5",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"f91964a09eb141f3",
+				{
+					"SetPropertyValue": {
+						"property_name": "Texture2D_01",
+						"value": {
+							"resource": "[assembly:/_bb_art/outfit_dugong_unique_agentsmith_m_actor_v0/textures/base_male_shorts_boxershorts.texture?/diffuse.tex](ascolormap).pc_tex",
+							"flag": "5F"
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

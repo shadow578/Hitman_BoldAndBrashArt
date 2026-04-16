@@ -1,4 +1,1 @@
-{
-	"$schema": "https://raw.githubusercontent.com/atampy25/quickentity-editor-next/main/src/lib/project-schema.json",
-	"customPaths": []
-}
+{"customPaths":["[assembly:/_bb_art/outfit_dugong_unique_agentsmith_m_actor_v0/textures/base_male_shorts_boxershorts.texture?/diffuse.tex](ascolormap).pc_mipblock1","[assembly:/_bb_art/outfit_dugong_unique_agentsmith_m_actor_v0/textures/base_male_shorts_boxershorts.texture?/diffuse.tex](ascolormap).pc_tex"]}
