@@ -10,6 +10,7 @@
 	"frameworkVersion": "2.25.1",
 	"contentFolders": [
 		"content",
+		"chunk_duplicates",
 		"custom"
 	]
 }
