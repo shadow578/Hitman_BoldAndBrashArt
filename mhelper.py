@@ -474,7 +474,7 @@ def run_extract() -> None:
             input_prompt += f" [B:{len(batch)}]"
         
         user_input = input(input_prompt + ": ")
-        if user_input.lower() == "batch":
+        if user_input.lower() == "batch" or user_input.lower() == "b":
             print("Entering batch mode, input multiple IOI paths one by one, empty line to end.")
             batch_mode = True
             continue
