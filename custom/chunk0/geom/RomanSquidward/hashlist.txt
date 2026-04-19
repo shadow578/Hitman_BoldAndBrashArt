@@ -1,0 +1,12 @@
+00F2210BAE4348B5.TEXT,[assembly:/_pro/environment/textures/romansquidward/statue.texture?/diffuse.tex](ascolormap).pc_tex
+008C3DE40E7BA168.TEXD,[assembly:/_pro/environment/textures/romansquidward/statue.texture?/diffuse.tex](ascolormap).pc_mipblock1
+001FF58C999F1F71.TEXT,[assembly:/_pro/environment/textures/romansquidward/statue.texture?/normal.tex](asnormalmap).pc_tex
+009EAAE3AED9036E.TEXD,[assembly:/_pro/environment/textures/romansquidward/statue.texture?/normal.tex](asnormalmap).pc_mipblock1
+000AB14A0215FE61.TEXT,[assembly:/_pro/environment/textures/romansquidward/statue.texture?/specular.tex](ascolormap).pc_tex
+00F57CD6CD23F834.TEXD,[assembly:/_pro/environment/textures/romansquidward/statue.texture?/specular.tex](ascolormap).pc_mipblock1
+009482ACD799AF03.MATI,[assembly:/_pro/environment/materials/romansquidward/statue.mi].pc_mi
+00D15A260CC576B0.MATT,[assembly:/_pro/environment/materials/romansquidward/statue.mi].pc_entitytype
+001A1C3C594FB53C.MATB,[assembly:/_pro/environment/materials/romansquidward/statue.mi].pc_entityblueprint
+006B7ACDD34AAC70.TEMP,[assembly:/_pro/environment/geometry/romansquidward/romansquidward.prim].pc_entitytype
+0090A83490E1C88B.PRIM,[assembly:/_pro/environment/materials/romansquidward/romansquidward.prim].pc_prim
+008F481DF6525087.ALOC,[assembly:/_pro/environment/materials/romansquidward/romansquidward.prim].pc_coll
