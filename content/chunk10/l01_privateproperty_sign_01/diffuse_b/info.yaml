@@ -1,0 +1,6 @@
+chunk: 10
+chunk_patch: null
+texd_hash: 00E0273A9B613A78
+texd_ioi_path: '[assembly:/textures/props/outside/l01_privateproperty_sign_01.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+text_hash: 00114981EAF94812
+text_ioi_path: '[assembly:/textures/props/outside/l01_privateproperty_sign_01.texture?/diffuse_b.tex](ascolormap).pc_tex'
