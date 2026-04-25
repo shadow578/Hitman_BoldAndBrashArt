@@ -34,9 +34,9 @@ class ExtractedTextureInfo(TypedDict):
     chunk: int
     chunk_patch: int | None
     text_hash: str
-    texd_hash: str
+    texd_hash: str | None
     text_file: Path
-    texd_file: Path
+    texd_file: Path | None
 
 
 def format_chunk_patch(chunk: int, patch: int | None) -> str:
@@ -247,6 +247,7 @@ def extract_texture(
         )
 
     # find TEXT and TEXD files
+    # TEXD is optional
     text_file = None
     texd_file = None
     for file in extract_dir.rglob("*"):
@@ -255,24 +256,25 @@ def extract_texture(
             text_file = file
         elif suffix == ".texd":
             texd_file = file
-    if (
-        not text_file
-        or not texd_file
-        or not text_file.exists()
-        or not texd_file.exists()
-    ):
-        raise RuntimeError(f"Failed to find TEXT and TEXD files in {extract_dir}")
+    if not text_file or not text_file.exists():
+        raise RuntimeError(f"Failed to find TEXT file in {extract_dir}")
+
+    if not texd_file or not texd_file.exists():
+        print(
+            f"Warning: Failed to find TEXD file in {extract_dir}, continuing with only TEXT"
+        )
 
     # figure out chunk and patch from directory name
     # TEXT will be in <extract_dir>/chunk0patch1/TEXT/007716D482D09876.TEXT
     # TEXD will be in <extract_dir>/chunk0patch1/TEXD/007716D482D09876.TEXD
     text_chunk_dir_name = text_file.parent.parent.stem
-    texd_chunk_dir_name = texd_file.parent.parent.stem
 
-    if text_chunk_dir_name != texd_chunk_dir_name:
-        raise RuntimeError(
-            f"TEXT and TEXD defined in different chunks: {text_chunk_dir_name} vs {texd_chunk_dir_name}"
-        )
+    if texd_file:
+        texd_chunk_dir_name = texd_file.parent.parent.stem
+        if text_chunk_dir_name != texd_chunk_dir_name:
+            raise RuntimeError(
+                f"TEXT and TEXD defined in different chunks: {text_chunk_dir_name} vs {texd_chunk_dir_name}"
+            )
 
     pattern = r"chunk(\d+)(?:patch(\d+))?"
     match = re.match(pattern, text_chunk_dir_name)
@@ -307,14 +309,18 @@ def get_output_dir(content_out_dir: Path, names: list[str], chunk: int | None) -
 
 def convert_texture_to_smf(out_dir: Path, texture: ExtractedTextureInfo) -> Path | None:
     """Convert extracted TEXT and TEXD to TGA + meta for patching with SMF."""
-    tga_name = f"{texture['text_hash']}~{texture['texd_hash']}.texture"
+
+    has_texd = texture["texd_file"] is not None and texture["texd_file"].exists()
+    tga_name = (
+        f"{texture['text_hash']}~{texture['texd_hash']}.texture"
+        if has_texd
+        else f"{texture['text_hash']}.texture"
+    )
     tga_file = out_dir / (tga_name + ".tga")
     meta_file = out_dir / (tga_name + ".tga.meta")
 
     if tga_file.exists() or meta_file.exists():
-        print(
-            f"Output files already exist for {texture['text_hash']} and {texture['texd_hash']}, abort!"
-        )
+        print(f"Output files already exist, aborting for: {tga_file} and {meta_file}")
         return None
 
     cmd = [
@@ -323,22 +329,26 @@ def convert_texture_to_smf(out_dir: Path, texture: ExtractedTextureInfo) -> Path
         "H3",
         str(texture["text_file"]),
         str(tga_file),
-        "--texd",
-        str(texture["texd_file"]),
         "--metapath",
         str(meta_file),
     ]
+    if has_texd:
+        cmd += [
+            "--texd",
+            str(texture["texd_file"]),
+        ]
+
     try:
         subprocess.run(cmd, check=True)
     except subprocess.CalledProcessError as e:
         print(
-            f"Failed to convert TEXT={texture['text_hash']} and TEXD={texture['texd_hash']} to TGA: {e}"
+            f"Failed to convert TEXT={texture['text_hash']} and TEXD={texture['texd_hash'] if has_texd else 'N/A'} to TGA: {e}"
         )
         return None
 
     if not tga_file.exists() or not meta_file.exists():
         raise RuntimeError(
-            f"TGA or meta not found for {texture['text_hash']} and {texture['texd_hash']}"
+            f"TGA or meta not found for {texture['text_hash']} and {texture['texd_hash'] if has_texd else 'N/A'}"
         )
 
     return tga_file
@@ -349,9 +359,9 @@ def write_info_file(
     chunk: int,
     chunk_patch: int | None,
     text_hash: str,
-    texd_hash: str,
+    texd_hash: str | None,
     text_ioi_path: str,
-    texd_ioi_path: str,
+    texd_ioi_path: str | None,
 ) -> None:
     """Write info about the extracted texture to a text file for reference."""
     # with open((out_dir / "hashlist.txt"), "w") as f:
@@ -407,11 +417,12 @@ def do_extract(text_ioi_path: str, config: ExtractorConfig) -> None:
     texture = extract_texture(
         config["temp_dir"], config["game_runtime_dir"], text_hash, texd_hash
     )
+    has_texd = texture["texd_file"] is not None and texture["texd_file"].exists()
 
     print("Extracted Texure Info:")
     print(f"Chunk: {texture['chunk']} Patch: {texture['chunk_patch']}")
     print(f"TEXT Temp File: {texture['text_file']}")
-    print(f"TEXD Temp File: {texture['texd_file']}")
+    print(f"TEXD Temp File: {texture['texd_file'] if has_texd else 'N/A'}")
 
     out_dir = get_output_dir(config["content_out_dir"], names, texture["chunk"])
 
@@ -436,14 +447,17 @@ def do_extract(text_ioi_path: str, config: ExtractorConfig) -> None:
             texture["chunk"],
             texture["chunk_patch"],
             text_hash,
-            texd_hash,
+            texd_hash if has_texd else None,
             text_ioi_path,
-            texd_ioi_path,
+            texd_ioi_path if has_texd else None,
         )
 
     print("\n\n-- Summary --")
     print(f"TEXT: {text_ioi_path} -> {text_hash}")
-    print(f"TEXD: {texd_ioi_path} -> {texd_hash}")
+    if has_texd:
+        print(f"TEXD: {texd_ioi_path} -> {texd_hash}")
+    else:
+        print("TEXD: N/A")
     print(f"Chunk: {texture['chunk']} Patch: {texture['chunk_patch']}")
     print(f"Output: {tga_file if tga_file else 'Failed'}")
 
@@ -472,10 +486,12 @@ def run_extract() -> None:
         input_prompt = "IOI path (.pc_tex)"
         if batch_mode:
             input_prompt += f" [B:{len(batch)}]"
-        
+
         user_input = input(input_prompt + ": ")
         if user_input.lower() == "batch" or user_input.lower() == "b":
-            print("Entering batch mode, input multiple IOI paths one by one, empty line to end.")
+            print(
+                "Entering batch mode, input multiple IOI paths one by one, empty line to end."
+            )
             batch_mode = True
             continue
         if user_input == "":
@@ -502,13 +518,30 @@ def run_check():
         print(f"\n-- [{i}/{len(texture_tga_files)}] Check {texture_tga} --")
         i += 1
 
-        [text_hash_by_name, texd_hash_by_name] = texture_tga.stem.removesuffix(
-            ".texture"
-        ).split("~")
-        if not text_hash_by_name or not texd_hash_by_name:
-            print(f"Unexpected file name format: {texture_tga.stem}")
-            error_list.append(f"{texture_tga}: Unexpected file name format")
-            continue
+        texture_name = texture_tga.stem.removesuffix(".texture")
+        if texture_name.count("~") == 1:
+            [text_hash_by_name, texd_hash_by_name] = texture_name.split("~")
+            has_texd = True
+            if not text_hash_by_name or not texd_hash_by_name:
+                print(
+                    f"Unexpected file name format for TEXT+TEXD texture: {texture_tga.stem}"
+                )
+                error_list.append(
+                    f"{texture_tga}: Unexpected file name format (TEXT+TEXD)"
+                )
+                continue
+        else:
+            text_hash_by_name = texture_name
+            texd_hash_by_name = None
+            has_texd = False
+            if not text_hash_by_name:
+                print(
+                    f"Unexpected file name format for TEXT only texture: {texture_tga.stem}"
+                )
+                error_list.append(
+                    f"{texture_tga}: Unexpected file name format (TEXT only)"
+                )
+                continue
 
         print(f"Hash probe for {text_hash_by_name} (TEXT)...")
         hash_probe_results = hash_probe(text_hash_by_name, config["game_runtime_dir"])
@@ -585,10 +618,7 @@ def run_check():
                 )
                 continue
 
-            texd_ioi_path = text_ioi_path.replace(".pc_tex", ".pc_mipblock1")
-
             text_hash_by_path_lookup = get_ioi_hash(text_ioi_path)
-            texd_hash_by_path_lookup = get_ioi_hash(texd_ioi_path)
             if text_hash_by_path_lookup.lower() != text_hash_by_name.lower():
                 print(
                     f"Hash mismatch for {texture_tga}: file name hash {text_hash_by_name} vs path lookup hash {text_hash_by_path_lookup}"
@@ -597,23 +627,27 @@ def run_check():
                     f"{texture_tga}: Hash mismatch for TEXT, file name hash {text_hash_by_name} vs path lookup hash {text_hash_by_path_lookup}"
                 )
                 continue
-            if texd_hash_by_path_lookup.lower() != texd_hash_by_name.lower():
-                print(
-                    f"Hash mismatch for {texture_tga}: file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
-                )
-                error_list.append(
-                    f"{texture_tga}: Hash mismatch for TEXD, file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
-                )
-                continue
+
+            if has_texd:
+                texd_ioi_path = text_ioi_path.replace(".pc_tex", ".pc_mipblock1")
+                texd_hash_by_path_lookup = get_ioi_hash(texd_ioi_path)
+                if texd_hash_by_path_lookup.lower() != texd_hash_by_name.lower():
+                    print(
+                        f"Hash mismatch for {texture_tga}: file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
+                    )
+                    error_list.append(
+                        f"{texture_tga}: Hash mismatch for TEXD, file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
+                    )
+                    continue
 
             write_info_file(
                 texture_tga.parent,
                 chunk,
                 highest_patch,
                 text_hash_by_name,
-                texd_hash_by_name,
+                texd_hash_by_name if has_texd else None,
                 text_ioi_path,
-                texd_ioi_path,
+                texd_ioi_path if has_texd else None,
             )
         else:
             print(f"Info file found for {texture_tga}, validating...")
@@ -636,13 +670,22 @@ def run_check():
                     f"{texture_tga}: TEXT hash mismatch, file name hash {text_hash_by_name} vs info.yaml hash {info['text_hash']}"
                 )
 
-            if info["texd_hash"] != texd_hash_by_name:
-                print(
-                    f"TEXD hash mismatch for {texture_tga}: file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
-                )
-                error_list.append(
-                    f"{texture_tga}: TEXD hash mismatch, file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
-                )
+            if has_texd:
+                if info["texd_hash"] != texd_hash_by_name:
+                    print(
+                        f"TEXD hash mismatch for {texture_tga}: file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
+                    )
+                    error_list.append(
+                        f"{texture_tga}: TEXD hash mismatch, file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
+                    )
+            else:
+                if info["texd_hash"] is not None:
+                    print(
+                        f"TEXD presence mismatch for {texture_tga}: file name indicates no TEXD but info.yaml has TEXD hash {info['texd_hash']}"
+                    )
+                    error_list.append(
+                        f"{texture_tga}: TEXD presence mismatch, file name indicates no TEXD but info.yaml has TEXD hash {info['texd_hash']}"
+                    )
 
     print("\n\n-- Check Summary --")
     if len(error_list) == 0:
