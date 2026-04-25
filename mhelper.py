@@ -39,6 +39,28 @@ class ExtractedTextureInfo(TypedDict):
     texd_file: Path | None
 
 
+class DoExtractResult(TypedDict):
+    text_ioi_path: str
+    texd_ioi_path: str | None
+    text_hash: str
+    texd_hash: str | None
+    chunk: int
+    chunk_patch: int | None
+    tga_file: Path | None
+    is_success: bool
+    has_texd: bool
+
+
+def print_do_extract_result(result: DoExtractResult) -> None:
+    print(f"TEXT: {result['text_ioi_path']} -> {result['text_hash']}")
+    if result["has_texd"]:
+        print(f"TEXD: {result['texd_ioi_path']} -> {result['texd_hash']}")
+    else:
+        print("TEXD: N/A")
+    print(f"Chunk: {result['chunk']} Patch: {result['chunk_patch']}")
+    print(f"Output: {result['tga_file'] if result['tga_file'] else 'Failed'}")
+
+
 def format_chunk_patch(chunk: int, patch: int | None) -> str:
     """Format chunk and patch into string like chunk0patch1 or chunk0 if no patch."""
     return f"chunk{chunk}" + (f"patch{patch}" if patch is not None else "")
@@ -380,7 +402,7 @@ def write_info_file(
         yaml.dump(info, f)
 
 
-def do_extract(text_ioi_path: str, config: ExtractorConfig) -> None:
+def do_extract_single(text_ioi_path: str, config: ExtractorConfig) -> DoExtractResult:
     """Do extraction step."""
 
     if text_ioi_path.endswith(".pc_tex"):
@@ -452,14 +474,17 @@ def do_extract(text_ioi_path: str, config: ExtractorConfig) -> None:
             texd_ioi_path if has_texd else None,
         )
 
-    print("\n\n-- Summary --")
-    print(f"TEXT: {text_ioi_path} -> {text_hash}")
-    if has_texd:
-        print(f"TEXD: {texd_ioi_path} -> {texd_hash}")
-    else:
-        print("TEXD: N/A")
-    print(f"Chunk: {texture['chunk']} Patch: {texture['chunk_patch']}")
-    print(f"Output: {tga_file if tga_file else 'Failed'}")
+    return DoExtractResult(
+        text_ioi_path=text_ioi_path,
+        texd_ioi_path=texd_ioi_path,
+        text_hash=text_hash,
+        texd_hash=texd_hash if has_texd else None,
+        chunk=texture["chunk"],
+        chunk_patch=texture["chunk_patch"],
+        tga_file=tga_file,
+        is_success=did_write_tga,
+        has_texd=has_texd,
+    )
 
 
 def run_extract() -> None:
@@ -470,7 +495,9 @@ def run_extract() -> None:
     # text_ioi_path = "[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
 
     if text_ioi_path:
-        do_extract(text_ioi_path, config)
+        result = do_extract_single(text_ioi_path, config)
+        print("\n\n-- Summary --")
+        print_do_extract_result(result)
         sys.exit(0)
 
     if not config["interactive"]:
@@ -503,8 +530,19 @@ def run_extract() -> None:
         if not batch_mode:
             break
 
+    batch_results = []
     for text_ioi_path in batch:
-        do_extract(text_ioi_path, config)
+        print("")
+        result = do_extract_single(text_ioi_path, config)
+        print("\n\n-- Summary --")
+        print_do_extract_result(result)
+
+        batch_results.append(result)
+
+    print("\n\n-- Batch Summary --")
+    for result in batch_results:
+        print_do_extract_result(result)
+        print("\n-- --\n")
 
 
 def run_check():
