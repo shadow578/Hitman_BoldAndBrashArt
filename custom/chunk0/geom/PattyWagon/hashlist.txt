@@ -1,0 +1,8 @@
+005E15054D68D0EE.TEXT,[assembly:/_pro/environment/textures/pattywagon/patty_wagon_002.texture?/diffuse.tex](ascolormap).pc_tex
+003C4A4B236E3504.TEXD,[assembly:/_pro/environment/textures/pattywagon/patty_wagon_002.texture?/diffuse.tex](ascolormap).pc_mipblock1
+009D1CE4EB95CA96.MATI,[assembly:/_pro/environment/materials/pattywagon/patty_wagon_002.mi].pc_mi
+007A82C85D5ABC26.MATT,[assembly:/_pro/environment/materials/pattywagon/patty_wagon_002.mi].pc_entitytype
+00150EC299423002.MATB,[assembly:/_pro/environment/materials/pattywagon/patty_wagon_002.mi].pc_entityblueprint
+001AF06C9F58FD64.TEMP,[assembly:/_pro/environment/geometry/pattywagon/pattywagon.prim].pc_entitytype
+00F74400677E0C06.PRIM,[assembly:/_pro/environment/materials/pattywagon/pattywagon.prim].pc_prim
+0091B52837F2A335.ALOC,[assembly:/_pro/environment/materials/pattywagon/pattywagon.prim].pc_coll
