@@ -9,9 +9,9 @@
 	],
 	"frameworkVersion": "2.25.1",
 	"contentFolders": [
-		"content",
-		"chunk_duplicates",
-		"47_head",
-		"custom"
+		"content/main",
+		"content/duplicates",
+		"content/head",
+		"content/custom"
 	]
 }
