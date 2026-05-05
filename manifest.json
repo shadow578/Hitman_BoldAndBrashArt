@@ -10,8 +10,26 @@
 	"frameworkVersion": "2.25.1",
 	"contentFolders": [
 		"content/main",
-		"content/duplicates",
-		"content/head",
-		"content/custom"
+		"content/duplicates"
+	],
+	"options": [
+		{
+			"name": "Replace head texture",
+			"tooltip": "Replace the tattoo on 47's head with a more appropriate one.",
+			"type": "checkbox",
+			"enabledByDefault": true,
+			"contentFolders": [
+				"content/head"
+			]
+		},
+		{
+			"name": "Enable custom content",
+			"tooltip": "Enable custom content, including some custom models and entity patches. WARNING: this may cause instability. If you experience crashes, disable this option.",
+			"type": "checkbox",
+			"enabledByDefault": true,
+			"contentFolders": [
+				"content/custom"
+			]
+		}
 	]
 }
