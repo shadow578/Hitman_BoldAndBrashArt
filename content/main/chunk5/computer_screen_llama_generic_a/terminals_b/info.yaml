@@ -3,4 +3,4 @@ chunk_patch: null
 texd_hash: null
 texd_ioi_path: null
 text_hash: 006CF8D58916858A
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_llama_generic_a.texture?/terminals_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_llama_generic_a.texture?/terminals_b.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 4
 chunk_patch: null
 texd_hash: 0033D7D7E583C6E4
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_stingray_a.texture?/diffuse_d.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_stingray_a.texture?/diffuse_d.tex](ascolormap).pc_mipblock1"
 text_hash: 00C2B4A5189A6D2F
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_stingray_a.texture?/diffuse_d.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_stingray_a.texture?/diffuse_d.tex](ascolormap).pc_tex"

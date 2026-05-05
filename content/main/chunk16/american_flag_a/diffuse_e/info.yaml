@@ -1,6 +1,6 @@
 chunk: 16
 chunk_patch: null
 texd_hash: 00486067E937443A
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/american_flag_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/american_flag_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1"
 text_hash: 00DBCA06CBB1F56B
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/american_flag_a.texture?/diffuse_e.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/american_flag_a.texture?/diffuse_e.tex](ascolormap).pc_tex"

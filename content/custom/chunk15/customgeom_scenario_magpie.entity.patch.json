@@ -6,10 +6,7 @@
 			"SubEntityOperation": [
 				"5d2c14ad78b91dbe",
 				{
-					"AddProperty": [
-						"m_bVisible",
-						{ "type": "bool", "value": false }
-					]
+					"AddProperty": ["m_bVisible", { "type": "bool", "value": false }]
 				}
 			]
 		},

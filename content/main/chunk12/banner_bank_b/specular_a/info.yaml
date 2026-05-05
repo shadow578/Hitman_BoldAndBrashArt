@@ -1,6 +1,6 @@
 chunk: 12
 chunk_patch: null
 texd_hash: 00900B35F35690B9
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/flags/banner_bank_b.texture?/specular_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/flags/banner_bank_b.texture?/specular_a.tex](ascolormap).pc_mipblock1"
 text_hash: 001D39D94FA32182
-text_ioi_path: '[assembly:/_pro/environment/textures/props/flags/banner_bank_b.texture?/specular_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/flags/banner_bank_b.texture?/specular_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 001E0F68BD9F0429
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/gecko/solar_panel_windows_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/gecko/solar_panel_windows_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00DD4CFBDFBFD741
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/gecko/solar_panel_windows_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/gecko/solar_panel_windows_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

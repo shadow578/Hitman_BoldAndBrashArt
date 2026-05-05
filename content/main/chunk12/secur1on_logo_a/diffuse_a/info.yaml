@@ -1,6 +1,6 @@
 chunk: 12
 chunk_patch: null
 texd_hash: 00B7513AAE962FD0
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/secur1on_logo_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/secur1on_logo_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00B969BA6C0B2CA2
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/secur1on_logo_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/secur1on_logo_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

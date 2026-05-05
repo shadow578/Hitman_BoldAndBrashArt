@@ -1,6 +1,6 @@
 chunk: 24
 chunk_patch: null
 texd_hash: 005887A53E29689C
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/bar_cocktail_menu_a.texture?/specular_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/bar_cocktail_menu_a.texture?/specular_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00DFCEEFBA964B85
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/bar_cocktail_menu_a.texture?/specular_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/bar_cocktail_menu_a.texture?/specular_b.tex](ascolormap).pc_tex"

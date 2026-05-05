@@ -1,6 +1,6 @@
 chunk: 27
 chunk_patch: null
 texd_hash: 00190CC39BEB1B36
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/poster_museum_napoleon_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/poster_museum_napoleon_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0016C20800C64A6A
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/poster_museum_napoleon_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/poster_museum_napoleon_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

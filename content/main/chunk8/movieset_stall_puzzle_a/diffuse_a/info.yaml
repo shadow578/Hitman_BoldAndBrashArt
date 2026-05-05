@@ -1,6 +1,6 @@
 chunk: 8
 chunk_patch: null
 texd_hash: 00D616C5ABBD41A0
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/coastal_town_italy/movieset_stall_puzzle_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/coastal_town_italy/movieset_stall_puzzle_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00B5A5DD54F926D8
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/coastal_town_italy/movieset_stall_puzzle_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/coastal_town_italy/movieset_stall_puzzle_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

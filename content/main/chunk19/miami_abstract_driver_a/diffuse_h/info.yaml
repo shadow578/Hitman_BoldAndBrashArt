@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 0080AE4091F0F60C
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/miami_abstract_driver_a.texture?/diffuse_h.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/miami_abstract_driver_a.texture?/diffuse_h.tex](ascolormap).pc_mipblock1"
 text_hash: 004B2D84713AAD2D
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/miami_abstract_driver_a.texture?/diffuse_h.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/miami_abstract_driver_a.texture?/diffuse_h.tex](ascolormap).pc_tex"

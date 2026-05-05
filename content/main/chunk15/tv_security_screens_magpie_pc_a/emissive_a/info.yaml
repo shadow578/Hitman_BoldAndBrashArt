@@ -1,6 +1,6 @@
 chunk: 15
 chunk_patch: null
 texd_hash: 001E928547C55BD6
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_magpie_pc_a.texture?/emissive_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_magpie_pc_a.texture?/emissive_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00A294728FFE7E9F
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_magpie_pc_a.texture?/emissive_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_magpie_pc_a.texture?/emissive_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 4
 chunk_patch: 2
 texd_hash: 00B7D77C79AEEAC4
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/graffiti/berlin_graffiti_n.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/graffiti/berlin_graffiti_n.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0002F43DC7673BF3
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/graffiti/berlin_graffiti_n.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/graffiti/berlin_graffiti_n.texture?/diffuse_a.tex](ascolormap).pc_tex"

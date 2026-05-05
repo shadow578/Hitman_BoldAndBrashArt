@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: 3
 texd_hash: 00D29149724321F3
-texd_ioi_path: '[assembly:/_pro/characters/assets/hero/agent47/textures/agent47_s3_head_blood.texture?/diffuse_a_blood.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/characters/assets/hero/agent47/textures/agent47_s3_head_blood.texture?/diffuse_a_blood.tex](ascolormap).pc_mipblock1"
 text_hash: 0080702D8550C14E
-text_ioi_path: '[assembly:/_pro/characters/assets/hero/agent47/textures/agent47_s3_head_blood.texture?/diffuse_a_blood.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/characters/assets/hero/agent47/textures/agent47_s3_head_blood.texture?/diffuse_a_blood.tex](ascolormap).pc_tex"

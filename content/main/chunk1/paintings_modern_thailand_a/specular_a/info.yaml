@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 3
 texd_hash: 0079232996F8B1F6
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/paintings_modern_thailand_a.texture?/specular_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/paintings_modern_thailand_a.texture?/specular_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00A9780572FF3C41
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/paintings_modern_thailand_a.texture?/specular_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/paintings_modern_thailand_a.texture?/specular_a.tex](ascolormap).pc_tex"

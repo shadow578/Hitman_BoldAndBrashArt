@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 0063124D9771B4C6
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_stencil_graffiti_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_stencil_graffiti_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1"
 text_hash: 006DF2DB064FCBE4
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_stencil_graffiti_a.texture?/diffuse_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_stencil_graffiti_a.texture?/diffuse_c.tex](ascolormap).pc_tex"

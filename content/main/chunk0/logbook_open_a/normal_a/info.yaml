@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00BBA0924A8FA1B2
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/logbook_open_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/logbook_open_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1"
 text_hash: 00A3FD5DEE8878F8
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/logbook_open_a.texture?/normal_a.tex](asnormalmap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/logbook_open_a.texture?/normal_a.tex](asnormalmap).pc_tex"

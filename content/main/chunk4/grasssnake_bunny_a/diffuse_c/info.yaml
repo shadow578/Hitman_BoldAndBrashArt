@@ -1,6 +1,6 @@
 chunk: 4
 chunk_patch: 1
 texd_hash: 0057A98686317C37
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/graffiti/grasssnake_bunny_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/graffiti/grasssnake_bunny_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1"
 text_hash: 006B03C11BA0F037
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/graffiti/grasssnake_bunny_a.texture?/diffuse_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/graffiti/grasssnake_bunny_a.texture?/diffuse_c.tex](ascolormap).pc_tex"

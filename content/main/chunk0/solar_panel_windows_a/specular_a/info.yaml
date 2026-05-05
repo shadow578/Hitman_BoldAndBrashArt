@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00102F48587B081C
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/gecko/solar_panel_windows_a.texture?/specular_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/gecko/solar_panel_windows_a.texture?/specular_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00B58033A09CDAA8
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/gecko/solar_panel_windows_a.texture?/specular_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/gecko/solar_panel_windows_a.texture?/specular_a.tex](ascolormap).pc_tex"

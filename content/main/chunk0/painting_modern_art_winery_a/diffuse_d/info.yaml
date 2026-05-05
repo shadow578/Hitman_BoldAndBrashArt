@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 007E7227EA05881C
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_winery_a.texture?/diffuse_d.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_winery_a.texture?/diffuse_d.tex](ascolormap).pc_mipblock1"
 text_hash: 00A35838E3F6B6FF
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_winery_a.texture?/diffuse_d.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_winery_a.texture?/diffuse_d.tex](ascolormap).pc_tex"

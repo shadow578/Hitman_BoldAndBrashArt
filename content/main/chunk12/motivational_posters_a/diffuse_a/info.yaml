@@ -1,6 +1,6 @@
 chunk: 12
 chunk_patch: null
 texd_hash: 000C3E8C193DD1C3
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/motivational_posters_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/motivational_posters_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0070D05F97A45B8B
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/motivational_posters_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/motivational_posters_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 29
 chunk_patch: 1
 texd_hash: 0081646B1A9A5E0E
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/posters_stingray_gym_a.texture?/diffuse_i.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/posters_stingray_gym_a.texture?/diffuse_i.tex](ascolormap).pc_mipblock1"
 text_hash: 007C72157E6025BB
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/posters_stingray_gym_a.texture?/diffuse_i.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/posters_stingray_gym_a.texture?/diffuse_i.tex](ascolormap).pc_tex"

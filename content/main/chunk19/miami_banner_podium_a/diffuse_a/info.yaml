@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 00F629DAB1837E52
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/miami_banner_podium_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/miami_banner_podium_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00A95C9178DDE946
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/miami_banner_podium_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/miami_banner_podium_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 005056FB8B5AFA83
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/gecko/gecko_bar_golden_swirls_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/gecko/gecko_bar_golden_swirls_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00C22415AEE8689C
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/gecko/gecko_bar_golden_swirls_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/gecko/gecko_bar_golden_swirls_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

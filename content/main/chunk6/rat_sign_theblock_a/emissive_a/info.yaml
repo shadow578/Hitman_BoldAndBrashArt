@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 0065771685A9E020
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_sign_theblock_a.texture?/emissive_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_sign_theblock_a.texture?/emissive_a.tex](ascolormap).pc_mipblock1"
 text_hash: 006A5DAE3BD356BA
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_sign_theblock_a.texture?/emissive_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_sign_theblock_a.texture?/emissive_a.tex](ascolormap).pc_tex"

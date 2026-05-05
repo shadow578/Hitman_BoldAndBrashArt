@@ -1,6 +1,6 @@
 chunk: 8
 chunk_patch: null
 texd_hash: 0080D4BCB6CF158F
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_church_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_church_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0096FB2F17DE3112
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_church_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_church_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

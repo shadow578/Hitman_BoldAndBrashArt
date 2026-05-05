@@ -1,6 +1,6 @@
 chunk: 22
 chunk_patch: null
 texd_hash: 00071CFCB28633C9
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/hokkaido_seasonal_paintings_a.texture?/emissive_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/hokkaido_seasonal_paintings_a.texture?/emissive_c.tex](ascolormap).pc_mipblock1"
 text_hash: 00013BD0FFBA3E5D
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/hokkaido_seasonal_paintings_a.texture?/emissive_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/hokkaido_seasonal_paintings_a.texture?/emissive_c.tex](ascolormap).pc_tex"

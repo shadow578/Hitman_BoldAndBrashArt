@@ -1,6 +1,6 @@
 chunk: 22
 chunk_patch: null
 texd_hash: 00D283B49C2915DB
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/hokkaido_paintings_a.texture?/diffuse_j.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/hokkaido_paintings_a.texture?/diffuse_j.tex](ascolormap).pc_mipblock1"
 text_hash: 009F0316A66B5337
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/hokkaido_paintings_a.texture?/diffuse_j.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/hokkaido_paintings_a.texture?/diffuse_j.tex](ascolormap).pc_tex"

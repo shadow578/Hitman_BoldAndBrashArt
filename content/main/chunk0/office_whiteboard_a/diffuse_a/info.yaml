@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 0027E7FDBBA6CF10
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/office_props/office_whiteboard_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/office_props/office_whiteboard_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00B787EC9BC503E7
-text_ioi_path: '[assembly:/_pro/environment/textures/props/office_props/office_whiteboard_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/office_props/office_whiteboard_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

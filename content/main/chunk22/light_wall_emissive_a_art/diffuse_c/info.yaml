@@ -1,6 +1,6 @@
 chunk: 22
 chunk_patch: null
 texd_hash: 00661F8F001DA76E
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/lamps/light_wall_emissive_a_art.texture?/diffuse_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/lamps/light_wall_emissive_a_art.texture?/diffuse_c.tex](ascolormap).pc_mipblock1"
 text_hash: 003197738EFE9E37
-text_ioi_path: '[assembly:/_pro/environment/textures/props/lamps/light_wall_emissive_a_art.texture?/diffuse_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/lamps/light_wall_emissive_a_art.texture?/diffuse_c.tex](ascolormap).pc_tex"

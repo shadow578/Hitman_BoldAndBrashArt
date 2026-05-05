@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: 4
 texd_hash: 00482B842C826F84
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/marrakesh/consulate_graphics_expo.texture?/specular_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/marrakesh/consulate_graphics_expo.texture?/specular_a.tex](ascolormap).pc_mipblock1"
 text_hash: 009DFAAF02894004
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/marrakesh/consulate_graphics_expo.texture?/specular_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/marrakesh/consulate_graphics_expo.texture?/specular_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 28
 chunk_patch: null
 texd_hash: 00A8177149CC2961
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/dugong_pirate_logo_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/dugong_pirate_logo_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00F09FF7C7B50FB8
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/dugong_pirate_logo_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/dugong_pirate_logo_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

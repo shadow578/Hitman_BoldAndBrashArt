@@ -1,6 +1,6 @@
 chunk: 9
 chunk_patch: null
 texd_hash: 009DE66895AE8314
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/medical_symbol_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/medical_symbol_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0049ACADC1AD77CD
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/medical_symbol_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/medical_symbol_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

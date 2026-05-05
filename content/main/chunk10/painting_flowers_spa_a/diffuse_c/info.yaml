@@ -1,6 +1,6 @@
 chunk: 10
 chunk_patch: null
 texd_hash: 009E3746D021B75C
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_flowers_spa_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_flowers_spa_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1"
 text_hash: 00ED65E90730419C
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_flowers_spa_a.texture?/diffuse_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_flowers_spa_a.texture?/diffuse_c.tex](ascolormap).pc_tex"

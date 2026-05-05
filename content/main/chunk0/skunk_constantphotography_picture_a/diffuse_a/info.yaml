@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 001B671508B9EA0C
-texd_ioi_path: '[assembly:/_pro/items/textures/quest/skunk_constantphotography_picture_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/items/textures/quest/skunk_constantphotography_picture_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 008626083B158239
-text_ioi_path: '[assembly:/_pro/items/textures/quest/skunk_constantphotography_picture_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/items/textures/quest/skunk_constantphotography_picture_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00B386E061F4E2CD
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/logo_stingray_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/logo_stingray_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1"
 text_hash: 00E882C7802AA6C4
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/logo_stingray_a.texture?/normal_a.tex](asnormalmap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/logo_stingray_a.texture?/normal_a.tex](asnormalmap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00C17553290A00C2
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/office_props/office_documents.texture?/diffuse_d.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/office_props/office_documents.texture?/diffuse_d.tex](ascolormap).pc_mipblock1"
 text_hash: 00E3ED103867E589
-text_ioi_path: '[assembly:/_pro/environment/textures/props/office_props/office_documents.texture?/diffuse_d.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/office_props/office_documents.texture?/diffuse_d.tex](ascolormap).pc_tex"

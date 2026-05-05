@@ -1,6 +1,6 @@
 chunk: 16
 chunk_patch: null
 texd_hash: 0064E634DB778B9C
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/signs/sign_flag_cuba_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/signs/sign_flag_cuba_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 002FA38BCB649B3E
-text_ioi_path: '[assembly:/_pro/environment/textures/props/signs/sign_flag_cuba_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/signs/sign_flag_cuba_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

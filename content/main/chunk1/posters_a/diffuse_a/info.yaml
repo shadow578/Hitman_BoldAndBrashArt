@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 0022E13E2C011571
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/posters_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/posters_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0032988303BE9BFB
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/posters_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/posters_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

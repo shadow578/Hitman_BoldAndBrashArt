@@ -28,10 +28,7 @@
 			"SubEntityOperation": [
 				"7ac4e7f1a0c1d4ec",
 				{
-					"AddProperty": [
-						"m_bGeometryVisible",
-						{ "type": "bool", "value": false }
-					]
+					"AddProperty": ["m_bGeometryVisible", { "type": "bool", "value": false }]
 				}
 			]
 		},

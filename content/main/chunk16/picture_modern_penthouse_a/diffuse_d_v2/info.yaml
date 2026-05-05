@@ -1,6 +1,6 @@
 chunk: 16
 chunk_patch: null
 texd_hash: 00450BA53C358F84
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/picture_modern_penthouse_a.texture?/diffuse_d_v2.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/picture_modern_penthouse_a.texture?/diffuse_d_v2.tex](ascolormap).pc_mipblock1"
 text_hash: 00528E7CF6B71186
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/picture_modern_penthouse_a.texture?/diffuse_d_v2.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/picture_modern_penthouse_a.texture?/diffuse_d_v2.tex](ascolormap).pc_tex"

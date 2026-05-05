@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 003BC3A994D6D91C
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/backdrop_highrise_highlights_a.texture?/emissive_k.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/backdrop_highrise_highlights_a.texture?/emissive_k.tex](ascolormap).pc_mipblock1"
 text_hash: 005013379A12BBF3
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/backdrop_highrise_highlights_a.texture?/emissive_k.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/backdrop_highrise_highlights_a.texture?/emissive_k.tex](ascolormap).pc_tex"

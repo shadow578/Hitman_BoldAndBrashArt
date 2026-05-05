@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 4
 texd_hash: 00AA48D0D83430E7
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_generic_a.texture?/diffuse_g.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_generic_a.texture?/diffuse_g.tex](ascolormap).pc_mipblock1"
 text_hash: 0012EB4D59957240
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_generic_a.texture?/diffuse_g.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_generic_a.texture?/diffuse_g.tex](ascolormap).pc_tex"

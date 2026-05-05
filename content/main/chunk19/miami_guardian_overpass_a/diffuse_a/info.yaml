@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 007C97C0C899C2EB
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/miami_guardian_overpass_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/miami_guardian_overpass_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0007A10275CA78A1
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/miami_guardian_overpass_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/miami_guardian_overpass_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

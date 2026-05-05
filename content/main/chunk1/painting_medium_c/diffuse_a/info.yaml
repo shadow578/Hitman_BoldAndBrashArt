@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 007A4784C250733F
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_medium_c.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_medium_c.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00E47A2BF686803C
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_medium_c.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_medium_c.texture?/diffuse_a.tex](ascolormap).pc_tex"

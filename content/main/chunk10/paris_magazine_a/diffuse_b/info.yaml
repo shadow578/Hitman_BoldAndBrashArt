@@ -1,6 +1,6 @@
 chunk: 10
 chunk_patch: null
 texd_hash: 00FD4BFC5ED14348
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 0005993B8CB1FDF3
-text_ioi_path: '[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/street_props/paris_magazine_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

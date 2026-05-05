@@ -1,6 +1,6 @@
 chunk: 4
 chunk_patch: null
 texd_hash: 001A09E318F39BE1
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_fox_a.texture?/emissive_club_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_fox_a.texture?/emissive_club_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00DC3308F97DB19F
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_fox_a.texture?/emissive_club_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_fox_a.texture?/emissive_club_a.tex](ascolormap).pc_tex"

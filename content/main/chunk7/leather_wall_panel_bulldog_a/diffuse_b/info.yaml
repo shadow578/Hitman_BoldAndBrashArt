@@ -1,6 +1,6 @@
 chunk: 7
 chunk_patch: null
 texd_hash: 00FD1A8462EC8310
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/bulldog/leather_wall_panel_bulldog_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/bulldog/leather_wall_panel_bulldog_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00982B43E5310703
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/bulldog/leather_wall_panel_bulldog_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/bulldog/leather_wall_panel_bulldog_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 3
 texd_hash: 00FD8D473A9B49E1
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/pictures_magpie_castle_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/pictures_magpie_castle_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00088023E8B9982D
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/pictures_magpie_castle_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/pictures_magpie_castle_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

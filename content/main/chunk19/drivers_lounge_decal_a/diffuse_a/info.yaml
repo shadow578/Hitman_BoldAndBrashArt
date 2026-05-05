@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 006358C00A83EEA6
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/wall/drivers_lounge_decal_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/wall/drivers_lounge_decal_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00DA6A57B26D8321
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/wall/drivers_lounge_decal_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/wall/drivers_lounge_decal_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

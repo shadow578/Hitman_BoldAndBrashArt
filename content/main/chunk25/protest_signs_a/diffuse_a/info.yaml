@@ -1,6 +1,6 @@
 chunk: 25
 chunk_patch: null
 texd_hash: 00127E69D1C28F36
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/marrakesh/signs/protest_signs_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/marrakesh/signs/protest_signs_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0010F2993543B23B
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/marrakesh/signs/protest_signs_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/marrakesh/signs/protest_signs_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

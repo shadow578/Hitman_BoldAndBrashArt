@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 009B3F44FBB1D2E7
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/magazine_italy_a_00.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/magazine_italy_a_00.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00F77256E4BF794B
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/magazine_italy_a_00.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/magazine_italy_a_00.texture?/diffuse_b.tex](ascolormap).pc_tex"

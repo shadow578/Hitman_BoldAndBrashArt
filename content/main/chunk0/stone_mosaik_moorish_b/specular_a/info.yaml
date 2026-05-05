@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00BF6BE9F3D7BC83
-texd_ioi_path: '[assembly:/_pro/environment/textures/generic/stone/stone_mosaik_moorish_b.texture?/specular_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/generic/stone/stone_mosaik_moorish_b.texture?/specular_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0030F12DA1D9443B
-text_ioi_path: '[assembly:/_pro/environment/textures/generic/stone/stone_mosaik_moorish_b.texture?/specular_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/generic/stone/stone_mosaik_moorish_b.texture?/specular_a.tex](ascolormap).pc_tex"

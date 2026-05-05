@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 00925AF00101F8F9
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/containers/polarbear_toy_box_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/containers/polarbear_toy_box_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 000451A3EFEC92F2
-text_ioi_path: '[assembly:/_pro/environment/textures/props/containers/polarbear_toy_box_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/containers/polarbear_toy_box_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

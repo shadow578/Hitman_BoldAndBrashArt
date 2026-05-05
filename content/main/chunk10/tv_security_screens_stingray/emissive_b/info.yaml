@@ -1,6 +1,6 @@
 chunk: 10
 chunk_patch: null
 texd_hash: 000D4A40C7354F1F
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_stingray.texture?/emissive_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_stingray.texture?/emissive_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00C45F7C4BA64457
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_stingray.texture?/emissive_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_stingray.texture?/emissive_b.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 16
 chunk_patch: null
 texd_hash: 007056ADDAF630FE
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/signs/sign_whittleton_creek_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/signs/sign_whittleton_creek_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00BD1DD776D220EA
-text_ioi_path: '[assembly:/_pro/environment/textures/props/signs/sign_whittleton_creek_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/signs/sign_whittleton_creek_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

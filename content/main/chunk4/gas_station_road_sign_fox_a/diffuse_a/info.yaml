@@ -1,6 +1,6 @@
 chunk: 4
 chunk_patch: null
 texd_hash: 00E9537909B98634
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/gas_station_road_sign_fox_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/gas_station_road_sign_fox_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0050954B4302588F
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/gas_station_road_sign_fox_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/gas_station_road_sign_fox_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

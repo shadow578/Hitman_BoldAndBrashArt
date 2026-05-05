@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 002E4E0919766BCF
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/logbook_open_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/logbook_open_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 007F09179633AA10
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/logbook_open_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/logbook_open_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

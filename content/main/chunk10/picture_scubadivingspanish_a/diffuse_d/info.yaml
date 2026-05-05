@@ -1,6 +1,6 @@
 chunk: 10
 chunk_patch: null
 texd_hash: 00D0702DC8889534
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/picture_scubadivingspanish_a.texture?/diffuse_d.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/picture_scubadivingspanish_a.texture?/diffuse_d.tex](ascolormap).pc_mipblock1"
 text_hash: 00996C8943E3721E
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/picture_scubadivingspanish_a.texture?/diffuse_d.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/picture_scubadivingspanish_a.texture?/diffuse_d.tex](ascolormap).pc_tex"

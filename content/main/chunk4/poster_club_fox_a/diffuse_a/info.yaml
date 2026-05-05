@@ -1,6 +1,6 @@
 chunk: 4
 chunk_patch: 1
 texd_hash: 002F52EBB5E1E643
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/poster_club_fox_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/poster_club_fox_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0027725AC7ACF98D
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/poster_club_fox_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/poster_club_fox_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

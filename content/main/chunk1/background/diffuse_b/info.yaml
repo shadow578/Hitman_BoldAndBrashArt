@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 3
 texd_hash: 00A4DE917A7763EF
-texd_ioi_path: '[assembly:/_pro/effects/videos/painting_a/background.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/effects/videos/painting_a/background.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 0098D34958009D5B
-text_ioi_path: '[assembly:/_pro/effects/videos/painting_a/background.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/effects/videos/painting_a/background.texture?/diffuse_b.tex](ascolormap).pc_tex"

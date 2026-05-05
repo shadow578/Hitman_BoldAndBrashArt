@@ -1,6 +1,6 @@
 chunk: 9
 chunk_patch: null
 texd_hash: 00EBE53F42711BDF
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/baseball_team_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/baseball_team_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00EB3B0525B1AE24
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/baseball_team_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/baseball_team_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

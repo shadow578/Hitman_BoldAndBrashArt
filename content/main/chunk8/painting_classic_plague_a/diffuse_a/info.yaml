@@ -1,6 +1,6 @@
 chunk: 8
 chunk_patch: null
 texd_hash: 003E4A5B86F6BD50
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_classic_plague_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_classic_plague_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0052430AD73081AD
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_classic_plague_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_classic_plague_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

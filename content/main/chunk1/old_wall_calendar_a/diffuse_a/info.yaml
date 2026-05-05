@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 002BF3EC5E1486F5
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/old_wall_calendar_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/old_wall_calendar_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 008A918FC4068E0E
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/old_wall_calendar_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/old_wall_calendar_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

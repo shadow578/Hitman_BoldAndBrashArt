@@ -1,6 +1,6 @@
 chunk: 5
 chunk_patch: null
 texd_hash: 0096FBF7FAB899F5
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/signs/llama_qr_code.texture?/normal_a.tex](asnormalmap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/signs/llama_qr_code.texture?/normal_a.tex](asnormalmap).pc_mipblock1"
 text_hash: 004C5AAE9AFC22FB
-text_ioi_path: '[assembly:/_pro/environment/textures/props/signs/llama_qr_code.texture?/normal_a.tex](asnormalmap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/signs/llama_qr_code.texture?/normal_a.tex](asnormalmap).pc_tex"

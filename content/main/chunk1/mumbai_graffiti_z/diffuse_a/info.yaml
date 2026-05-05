@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 00545D20F81EF2FD
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/graffiti/mumbai_graffiti_z.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/graffiti/mumbai_graffiti_z.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00BA547A90AAEE74
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/graffiti/mumbai_graffiti_z.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/graffiti/mumbai_graffiti_z.texture?/diffuse_a.tex](ascolormap).pc_tex"

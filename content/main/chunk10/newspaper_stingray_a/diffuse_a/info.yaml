@@ -1,6 +1,6 @@
 chunk: 10
 chunk_patch: null
 texd_hash: 00FF0B9841BB3F0F
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/newspaper_stingray_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/newspaper_stingray_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0025BCB11F552821
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/newspaper_stingray_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/newspaper_stingray_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

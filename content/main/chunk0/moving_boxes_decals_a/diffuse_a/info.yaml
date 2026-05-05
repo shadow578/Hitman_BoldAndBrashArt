@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00C4448D2C94A862
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/containers/moving_boxes_decals_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/containers/moving_boxes_decals_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00465067323A2061
-text_ioi_path: '[assembly:/_pro/environment/textures/props/containers/moving_boxes_decals_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/containers/moving_boxes_decals_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

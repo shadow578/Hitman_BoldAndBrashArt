@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 00FE40C9866457A2
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/posters_stingray_bar_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/posters_stingray_bar_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0069ECFB0B61DCB3
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/posters_stingray_bar_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/posters_stingray_bar_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

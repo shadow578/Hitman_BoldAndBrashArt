@@ -1,6 +1,6 @@
 chunk: 5
 chunk_patch: null
 texd_hash: 001F432503C6EB28
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/llama_winery_signage_a.texture?/specular_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/llama_winery_signage_a.texture?/specular_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00EFD2C98BBCFB63
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/llama_winery_signage_a.texture?/specular_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/llama_winery_signage_a.texture?/specular_b.tex](ascolormap).pc_tex"

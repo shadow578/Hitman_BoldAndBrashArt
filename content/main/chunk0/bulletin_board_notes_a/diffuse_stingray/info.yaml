@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: 4
 texd_hash: 00CC30E02B7361CD
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/office_props/bulletin_board_notes_a.texture?/diffuse_stingray.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/office_props/bulletin_board_notes_a.texture?/diffuse_stingray.tex](ascolormap).pc_mipblock1"
 text_hash: 00E0BE8E381BACAF
-text_ioi_path: '[assembly:/_pro/environment/textures/props/office_props/bulletin_board_notes_a.texture?/diffuse_stingray.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/office_props/bulletin_board_notes_a.texture?/diffuse_stingray.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 26
 chunk_patch: null
 texd_hash: 00EB024C485A4F67
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_classic_italian_a.texture?/diffuse_l.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_classic_italian_a.texture?/diffuse_l.tex](ascolormap).pc_mipblock1"
 text_hash: 007B6E3CBE751506
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_classic_italian_a.texture?/diffuse_l.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_classic_italian_a.texture?/diffuse_l.tex](ascolormap).pc_tex"

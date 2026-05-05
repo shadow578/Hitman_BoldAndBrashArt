@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 00EFB76C5AB3F241
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/zenwave_logo_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/zenwave_logo_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00F032DB6ECDAD12
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/zenwave_logo_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/zenwave_logo_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

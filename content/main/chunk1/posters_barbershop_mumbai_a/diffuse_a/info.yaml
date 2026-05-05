@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 00E9E9BC2D26D0CA
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/posters_barbershop_mumbai_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/posters_barbershop_mumbai_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 008975A63F8DE540
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/posters_barbershop_mumbai_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/posters_barbershop_mumbai_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 006752FF10914073
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/decals/facility_wall_glow_tier_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/decals/facility_wall_glow_tier_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0011E945C28FE611
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/decals/facility_wall_glow_tier_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/decals/facility_wall_glow_tier_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

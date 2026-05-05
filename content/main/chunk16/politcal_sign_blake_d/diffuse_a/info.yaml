@@ -1,6 +1,6 @@
 chunk: 16
 chunk_patch: null
 texd_hash: 00A8DDED22E615A1
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/signs/politcal_sign_blake_d.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/signs/politcal_sign_blake_d.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00724694BD11FE8F
-text_ioi_path: '[assembly:/_pro/environment/textures/props/signs/politcal_sign_blake_d.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/signs/politcal_sign_blake_d.texture?/diffuse_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 7
 chunk_patch: null
 texd_hash: 006940FD7D22A610
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/laboratory/laboratory_desk_screen_b.texture?/emissive_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/laboratory/laboratory_desk_screen_b.texture?/emissive_b.tex](ascolormap).pc_mipblock1"
 text_hash: 007F3F69B9FA81E7
-text_ioi_path: '[assembly:/_pro/environment/textures/props/laboratory/laboratory_desk_screen_b.texture?/emissive_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/laboratory/laboratory_desk_screen_b.texture?/emissive_b.tex](ascolormap).pc_tex"

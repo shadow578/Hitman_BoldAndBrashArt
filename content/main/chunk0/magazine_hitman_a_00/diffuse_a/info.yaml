@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: 4
 texd_hash: 008CB95372CF77E2
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/magazine_hitman_a_00.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/magazine_hitman_a_00.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 002A098C9EF6438B
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/magazine_hitman_a_00.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/magazine_hitman_a_00.texture?/diffuse_a.tex](ascolormap).pc_tex"

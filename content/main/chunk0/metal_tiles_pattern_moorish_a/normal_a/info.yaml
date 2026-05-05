@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00BAB497FA267D30
-texd_ioi_path: '[assembly:/_pro/environment/textures/generic/metal/metal_tiles_pattern_moorish_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/generic/metal/metal_tiles_pattern_moorish_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1"
 text_hash: 00ABD3618270204E
-text_ioi_path: '[assembly:/_pro/environment/textures/generic/metal/metal_tiles_pattern_moorish_a.texture?/normal_a.tex](asnormalmap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/generic/metal/metal_tiles_pattern_moorish_a.texture?/normal_a.tex](asnormalmap).pc_tex"

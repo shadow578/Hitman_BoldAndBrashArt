@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 001A263AFC2B75D0
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/palacevintagephotos.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/palacevintagephotos.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0037251D5FD0DB09
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/palacevintagephotos.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/palacevintagephotos.texture?/diffuse_a.tex](ascolormap).pc_tex"

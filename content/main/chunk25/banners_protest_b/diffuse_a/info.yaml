@@ -1,6 +1,6 @@
 chunk: 25
 chunk_patch: null
 texd_hash: 005CABA7FA91EEBF
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/banners_protest_b.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/banners_protest_b.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0084A922CDA2120D
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/banners_protest_b.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/banners_protest_b.texture?/diffuse_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 002C33DD0A715A86
-texd_ioi_path: '[assembly:/_pro/vehicles/textures/trains_mumbai/train_container_mumbai_decal_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/vehicles/textures/trains_mumbai/train_container_mumbai_decal_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0048E34D094A7CC1
-text_ioi_path: '[assembly:/_pro/vehicles/textures/trains_mumbai/train_container_mumbai_decal_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/vehicles/textures/trains_mumbai/train_container_mumbai_decal_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

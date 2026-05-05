@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 001F89EF4DEEC9CF
-texd_ioi_path: '[assembly:/_pro/items/textures/quest/rorschack_images_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/items/textures/quest/rorschack_images_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00243438D57A8DFD
-text_ioi_path: '[assembly:/_pro/items/textures/quest/rorschack_images_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/items/textures/quest/rorschack_images_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

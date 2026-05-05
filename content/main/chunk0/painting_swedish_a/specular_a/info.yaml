@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00E80A4100A596D1
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_swedish_a.texture?/specular_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_swedish_a.texture?/specular_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0026EF344F926DE3
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_swedish_a.texture?/specular_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_swedish_a.texture?/specular_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 22
 chunk_patch: 1
 texd_hash: 009F43545ED5972D
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/vending_machine_soda_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/vending_machine_soda_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1"
 text_hash: 002794F7CA11E886
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/vending_machine_soda_a.texture?/diffuse_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/vending_machine_soda_a.texture?/diffuse_c.tex](ascolormap).pc_tex"

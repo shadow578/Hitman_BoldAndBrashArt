@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 00797DB633E435DF
-texd_ioi_path: '[assembly:/_pro/environment/textures/generic/cloth/vinyl_banner_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/generic/cloth/vinyl_banner_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1"
 text_hash: 003DD8FBF0740A65
-text_ioi_path: '[assembly:/_pro/environment/textures/generic/cloth/vinyl_banner_a.texture?/diffuse_e.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/generic/cloth/vinyl_banner_a.texture?/diffuse_e.tex](ascolormap).pc_tex"

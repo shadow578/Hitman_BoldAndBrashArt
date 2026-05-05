@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 0013669C1895328D
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/carpet_marrakesh_n.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/carpet_marrakesh_n.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00586A12D82884F9
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/carpet_marrakesh_n.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/carpet_marrakesh_n.texture?/diffuse_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 10
 chunk_patch: null
 texd_hash: 0034902E8C8E485C
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/stingray/stingray_island_map_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/stingray/stingray_island_map_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00DD2DCA39011637
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/stingray/stingray_island_map_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/stingray/stingray_island_map_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

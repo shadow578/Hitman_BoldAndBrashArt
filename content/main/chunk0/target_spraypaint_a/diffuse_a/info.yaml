@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 004D821A36435D4E
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/markings/target_spraypaint_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/markings/target_spraypaint_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00B09B2E35880AC9
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/markings/target_spraypaint_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/markings/target_spraypaint_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

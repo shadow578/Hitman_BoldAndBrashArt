@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 3
 texd_hash: 00AD7B5244235448
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/modern_art_collection_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/modern_art_collection_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1"
 text_hash: 00C168FEB6F06519
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/modern_art_collection_a.texture?/diffuse_e.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/modern_art_collection_a.texture?/diffuse_e.tex](ascolormap).pc_tex"

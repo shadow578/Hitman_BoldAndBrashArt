@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 000ED5068B235125
-texd_ioi_path: '[assembly:/_pro/environment/textures/generic/stone/stone_pattern_moorish_d.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/generic/stone/stone_pattern_moorish_d.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 001152C7AC4A77E5
-text_ioi_path: '[assembly:/_pro/environment/textures/generic/stone/stone_pattern_moorish_d.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/generic/stone/stone_pattern_moorish_d.texture?/diffuse_a.tex](ascolormap).pc_tex"

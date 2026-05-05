@@ -1,6 +1,6 @@
 chunk: 5
 chunk_patch: null
 texd_hash: 009018702C0CD4FB
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/letter_from_constant_a.texture?/specular_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/letter_from_constant_a.texture?/specular_a.tex](ascolormap).pc_mipblock1"
 text_hash: 002EE50E0A9AAE54
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/letter_from_constant_a.texture?/specular_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/letter_from_constant_a.texture?/specular_a.tex](ascolormap).pc_tex"

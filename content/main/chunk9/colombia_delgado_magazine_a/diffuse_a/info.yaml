@@ -1,6 +1,6 @@
 chunk: 9
 chunk_patch: null
 texd_hash: 00D0822B1AE45020
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/colombia_delgado_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/colombia_delgado_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0025CB0BB25408B3
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/colombia_delgado_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/colombia_delgado_magazine_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 4
 chunk_patch: null
 texd_hash: 0034F3F7737D34CC
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/biker_gang_logo_fox_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/biker_gang_logo_fox_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 008A3B718324EB25
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/biker_gang_logo_fox_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/biker_gang_logo_fox_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

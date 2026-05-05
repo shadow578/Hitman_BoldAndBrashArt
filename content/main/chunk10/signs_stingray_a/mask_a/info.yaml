@@ -1,6 +1,6 @@
 chunk: 10
 chunk_patch: null
 texd_hash: 00AA801BA9AD3E3C
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/signs/signs_stingray_a.texture?/mask_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/signs/signs_stingray_a.texture?/mask_a.tex](ascolormap).pc_mipblock1"
 text_hash: 008093A4785F369A
-text_ioi_path: '[assembly:/_pro/environment/textures/props/signs/signs_stingray_a.texture?/mask_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/signs/signs_stingray_a.texture?/mask_a.tex](ascolormap).pc_tex"

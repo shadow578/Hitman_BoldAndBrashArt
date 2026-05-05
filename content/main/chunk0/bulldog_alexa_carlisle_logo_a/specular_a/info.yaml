@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00E9ED3AA188AF0E
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/bulldog/bulldog_alexa_carlisle_logo_a.texture?/specular_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/bulldog/bulldog_alexa_carlisle_logo_a.texture?/specular_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00341F3B57DC1E3C
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/bulldog/bulldog_alexa_carlisle_logo_a.texture?/specular_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/bulldog/bulldog_alexa_carlisle_logo_a.texture?/specular_a.tex](ascolormap).pc_tex"

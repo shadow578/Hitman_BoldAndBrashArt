@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: 4
 texd_hash: 0064FC67E527CE81
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/accessories/money_bundle_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/accessories/money_bundle_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 009C0900AECFA60A
-text_ioi_path: '[assembly:/_pro/environment/textures/props/accessories/money_bundle_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/accessories/money_bundle_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

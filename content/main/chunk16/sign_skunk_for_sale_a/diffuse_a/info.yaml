@@ -1,6 +1,6 @@
 chunk: 16
 chunk_patch: null
 texd_hash: 007C8360A5735500
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/sign_skunk_for_sale_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/sign_skunk_for_sale_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00AD88BA6DEDDDA5
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/sign_skunk_for_sale_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/sign_skunk_for_sale_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

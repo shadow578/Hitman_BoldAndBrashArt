@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 003A8394D73A2B99
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/paintings_palace_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/paintings_palace_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1"
 text_hash: 00B627EE158FAEEF
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/paintings_palace_a.texture?/diffuse_e.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/paintings_palace_a.texture?/diffuse_e.tex](ascolormap).pc_tex"

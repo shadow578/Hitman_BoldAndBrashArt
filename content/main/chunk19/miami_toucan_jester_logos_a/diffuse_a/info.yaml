@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 005F93AEF1C0445B
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/miami_toucan_jester_logos_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/miami_toucan_jester_logos_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 004D404400393980
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/miami_toucan_jester_logos_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/miami_toucan_jester_logos_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

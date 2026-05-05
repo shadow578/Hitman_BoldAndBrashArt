@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 000E87573A9E7D5E
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/decals/facility_floor_tier_arrow_a.texture?/diffuse_d.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/decals/facility_floor_tier_arrow_a.texture?/diffuse_d.tex](ascolormap).pc_mipblock1"
 text_hash: 00C630FD2DB149BE
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/decals/facility_floor_tier_arrow_a.texture?/diffuse_d.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/decals/facility_floor_tier_arrow_a.texture?/diffuse_d.tex](ascolormap).pc_tex"

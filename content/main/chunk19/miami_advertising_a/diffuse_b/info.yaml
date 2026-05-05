@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 00B018BBF1298962
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/signs/miami_advertising_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/signs/miami_advertising_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 004D1901472AD831
-text_ioi_path: '[assembly:/_pro/environment/textures/props/signs/miami_advertising_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/signs/miami_advertising_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

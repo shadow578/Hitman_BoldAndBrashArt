@@ -1,6 +1,6 @@
 chunk: 9
 chunk_patch: null
 texd_hash: 00844BB0549A1786
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/signs/gir_expo_sign_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/signs/gir_expo_sign_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0062D20E3F4636EE
-text_ioi_path: '[assembly:/_pro/environment/textures/props/signs/gir_expo_sign_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/signs/gir_expo_sign_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

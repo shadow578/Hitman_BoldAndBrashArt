@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 002A19EB09402C95
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/decals/facility_wall_glow_ica_a.texture?/emissive_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/decals/facility_wall_glow_ica_a.texture?/emissive_c.tex](ascolormap).pc_mipblock1"
 text_hash: 00778BB6FB4EF21C
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/decals/facility_wall_glow_ica_a.texture?/emissive_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/decals/facility_wall_glow_ica_a.texture?/emissive_c.tex](ascolormap).pc_tex"

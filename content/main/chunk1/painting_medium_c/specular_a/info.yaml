@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 000991B336B43E5E
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_medium_c.texture?/specular_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_medium_c.texture?/specular_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00408D6C8F13ED9D
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_medium_c.texture?/specular_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_medium_c.texture?/specular_a.tex](ascolormap).pc_tex"

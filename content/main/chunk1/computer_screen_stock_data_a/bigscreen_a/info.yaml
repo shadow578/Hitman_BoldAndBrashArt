@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 3
 texd_hash: 00AC00A79090CDF0
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/raccoon/stockmarket/computer_screen_stock_data_a.texture?/bigscreen_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/raccoon/stockmarket/computer_screen_stock_data_a.texture?/bigscreen_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00ABA06AC9C52318
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/raccoon/stockmarket/computer_screen_stock_data_a.texture?/bigscreen_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/raccoon/stockmarket/computer_screen_stock_data_a.texture?/bigscreen_a.tex](ascolormap).pc_tex"

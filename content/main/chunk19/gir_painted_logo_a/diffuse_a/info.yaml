@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 00876CEC4777665C
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/gir_painted_logo_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/gir_painted_logo_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 008DA231F95CC5AD
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/logos/gir_painted_logo_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/logos/gir_painted_logo_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

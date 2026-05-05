@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 0074760C892DED3A
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/posters_rat_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/posters_rat_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00FF65FCBABC2B52
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/wet/posters_rat_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/wet/posters_rat_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

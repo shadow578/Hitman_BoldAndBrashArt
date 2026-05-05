@@ -1,6 +1,6 @@
 chunk: 27
 chunk_patch: null
 texd_hash: 003B6CDD337AB9F0
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/painting_baroque_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/painting_baroque_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00073BA1FDEB14C4
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/painting_baroque_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/painting_baroque_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

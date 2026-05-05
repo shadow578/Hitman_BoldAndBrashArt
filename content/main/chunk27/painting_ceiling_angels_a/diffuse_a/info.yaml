@@ -1,6 +1,6 @@
 chunk: 27
 chunk_patch: null
 texd_hash: 0068FACB7063A069
-texd_ioi_path: '[assembly:/_pro/environment/textures/generic/ceiling/painting_ceiling_angels_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/generic/ceiling/painting_ceiling_angels_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00087F20B9E9B756
-text_ioi_path: '[assembly:/_pro/environment/textures/generic/ceiling/painting_ceiling_angels_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/generic/ceiling/painting_ceiling_angels_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

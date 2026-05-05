@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: 2
 texd_hash: 00866FFB895F7871
-texd_ioi_path: '[assembly:/_pro/items/textures/quest/rocky_diaryentry.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/items/textures/quest/rocky_diaryentry.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0090E20A2CB9D565
-text_ioi_path: '[assembly:/_pro/items/textures/quest/rocky_diaryentry.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/items/textures/quest/rocky_diaryentry.texture?/diffuse_a.tex](ascolormap).pc_tex"

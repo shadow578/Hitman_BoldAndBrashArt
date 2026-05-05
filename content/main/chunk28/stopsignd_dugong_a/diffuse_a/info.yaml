@@ -1,6 +1,6 @@
 chunk: 28
 chunk_patch: null
 texd_hash: 0075C2AFE58E5699
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/stopsignd_dugong_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/stopsignd_dugong_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 007DA9C6B9A42380
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/stopsignd_dugong_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/stopsignd_dugong_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

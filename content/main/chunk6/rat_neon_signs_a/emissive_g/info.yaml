@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 00E239393B57A282
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_neon_signs_a.texture?/emissive_g.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_neon_signs_a.texture?/emissive_g.tex](ascolormap).pc_mipblock1"
 text_hash: 00A165430DF33812
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_neon_signs_a.texture?/emissive_g.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_neon_signs_a.texture?/emissive_g.tex](ascolormap).pc_tex"

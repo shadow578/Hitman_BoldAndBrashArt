@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 0078A768D3E6EFA0
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/paintings_modern_thailand_a.texture?/normal_d.tex](asnormalmap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/paintings_modern_thailand_a.texture?/normal_d.tex](asnormalmap).pc_mipblock1"
 text_hash: 005BA19899E9E84E
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/paintings_modern_thailand_a.texture?/normal_d.tex](asnormalmap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/paintings_modern_thailand_a.texture?/normal_d.tex](asnormalmap).pc_tex"

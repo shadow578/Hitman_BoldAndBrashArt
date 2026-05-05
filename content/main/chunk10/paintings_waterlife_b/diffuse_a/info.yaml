@@ -1,6 +1,6 @@
 chunk: 10
 chunk_patch: null
 texd_hash: 00A75D358E789E0F
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/paintings_waterlife_b.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/paintings_waterlife_b.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 004466FCBBD9F8D5
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/paintings_waterlife_b.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/paintings_waterlife_b.texture?/diffuse_a.tex](ascolormap).pc_tex"

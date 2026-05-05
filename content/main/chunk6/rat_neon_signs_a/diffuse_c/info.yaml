@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 005C68A70680C0C2
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_neon_signs_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_neon_signs_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1"
 text_hash: 006EEA52D804AFBD
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_neon_signs_a.texture?/diffuse_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_neon_signs_a.texture?/diffuse_c.tex](ascolormap).pc_tex"

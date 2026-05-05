@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 3
 texd_hash: 0077B42903A81624
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/helmut_kruger_photos_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/helmut_kruger_photos_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00D4E7BA5661102C
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/helmut_kruger_photos_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/helmut_kruger_photos_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

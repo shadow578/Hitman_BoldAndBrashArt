@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 007C8749A1AB4F11
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/gameplay/traps/miami_satellite_dish_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/gameplay/traps/miami_satellite_dish_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 000E1F466ADACEE5
-text_ioi_path: '[assembly:/_pro/environment/textures/props/gameplay/traps/miami_satellite_dish_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/gameplay/traps/miami_satellite_dish_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 00D13739CBDA6933
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/hot_air_balloon_logo_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/hot_air_balloon_logo_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1"
 text_hash: 007137BD8DCEC5AC
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/hot_air_balloon_logo_a.texture?/diffuse_e.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/hot_air_balloon_logo_a.texture?/diffuse_e.tex](ascolormap).pc_tex"

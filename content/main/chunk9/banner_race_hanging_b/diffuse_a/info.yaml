@@ -1,6 +1,6 @@
 chunk: 9
 chunk_patch: null
 texd_hash: 00A3288FAA133B0E
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/miami/banner_race_hanging_b.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/miami/banner_race_hanging_b.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 004C7AD6BC64C8C4
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/miami/banner_race_hanging_b.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/miami/banner_race_hanging_b.texture?/diffuse_a.tex](ascolormap).pc_tex"

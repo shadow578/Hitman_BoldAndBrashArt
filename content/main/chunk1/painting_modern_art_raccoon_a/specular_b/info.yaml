@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 3
 texd_hash: 002BA661E1A6E9AE
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_raccoon_a.texture?/specular_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_raccoon_a.texture?/specular_b.tex](ascolormap).pc_mipblock1"
 text_hash: 000ADAA39C47911F
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_raccoon_a.texture?/specular_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_modern_art_raccoon_a.texture?/specular_b.tex](ascolormap).pc_tex"

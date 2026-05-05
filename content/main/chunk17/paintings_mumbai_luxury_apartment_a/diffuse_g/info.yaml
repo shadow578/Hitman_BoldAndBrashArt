@@ -1,6 +1,6 @@
 chunk: 17
 chunk_patch: null
 texd_hash: 00E3999C20538B2E
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/paintings_mumbai_luxury_apartment_a.texture?/diffuse_g.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/paintings_mumbai_luxury_apartment_a.texture?/diffuse_g.tex](ascolormap).pc_mipblock1"
 text_hash: 0001988CE1D4043E
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/paintings_mumbai_luxury_apartment_a.texture?/diffuse_g.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/paintings_mumbai_luxury_apartment_a.texture?/diffuse_g.tex](ascolormap).pc_tex"

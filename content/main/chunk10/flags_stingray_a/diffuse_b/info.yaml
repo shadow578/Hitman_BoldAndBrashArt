@@ -1,6 +1,6 @@
 chunk: 10
 chunk_patch: null
 texd_hash: 0081E6F59A637503
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/flags/flags_stingray_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/flags/flags_stingray_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 003CE37CE77AA77A
-text_ioi_path: '[assembly:/_pro/environment/textures/props/flags/flags_stingray_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/flags/flags_stingray_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

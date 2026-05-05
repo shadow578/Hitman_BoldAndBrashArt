@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 2
 texd_hash: 00E71F875C260FEE
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/wall_rug_b.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/wall_rug_b.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00B0FCA82401CE73
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/wall_rug_b.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/wall_rug_b.texture?/diffuse_a.tex](ascolormap).pc_tex"

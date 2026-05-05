@@ -1,6 +1,6 @@
 chunk: 28
 chunk_patch: null
 texd_hash: 00142130D1461EA8
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/wall_stickers_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/wall_stickers_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00282474BDA49699
-text_ioi_path: '[assembly:/_pro/environment/textures/props/decorative/wall_stickers_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/decorative/wall_stickers_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 16
 chunk_patch: null
 texd_hash: 00AB4C1E755596AC
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/skunk/painting_janus_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/skunk/painting_janus_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 002981A2C2A4215E
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/skunk/painting_janus_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/skunk/painting_janus_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

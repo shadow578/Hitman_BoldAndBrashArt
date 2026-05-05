@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: null
 texd_hash: 0036799FAD503167
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_corridor_b.texture?/normal_a.tex](asnormalmap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_corridor_b.texture?/normal_a.tex](asnormalmap).pc_mipblock1"
 text_hash: 009CA75D93403238
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/painting_corridor_b.texture?/normal_a.tex](asnormalmap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/painting_corridor_b.texture?/normal_a.tex](asnormalmap).pc_tex"

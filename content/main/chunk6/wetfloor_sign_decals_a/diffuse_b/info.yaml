@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 00B1A3963E869185
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/signs/wetfloor_sign_decals_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/signs/wetfloor_sign_decals_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00741A9E522196F8
-text_ioi_path: '[assembly:/_pro/environment/textures/props/signs/wetfloor_sign_decals_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/signs/wetfloor_sign_decals_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

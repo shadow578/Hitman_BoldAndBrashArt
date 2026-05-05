@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00397595E8BE5C1F
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/gecko_staff_emissive_signs_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/gecko_staff_emissive_signs_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1"
 text_hash: 008C27C799FA38FA
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/gecko_staff_emissive_signs_a.texture?/normal_a.tex](asnormalmap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/gecko_staff_emissive_signs_a.texture?/normal_a.tex](asnormalmap).pc_tex"

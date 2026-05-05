@@ -1,6 +1,6 @@
 chunk: 12
 chunk_patch: null
 texd_hash: 00596F21C7870D76
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronics/computer_bank_screen_a.texture?/emissive_h.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronics/computer_bank_screen_a.texture?/emissive_h.tex](ascolormap).pc_mipblock1"
 text_hash: 00CC5D4B8F2E527D
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronics/computer_bank_screen_a.texture?/emissive_h.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronics/computer_bank_screen_a.texture?/emissive_h.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: 4
 texd_hash: 00985E1C3C842CA8
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/school/school_blackboard_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/school/school_blackboard_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 008F660B05961EFD
-text_ioi_path: '[assembly:/_pro/environment/textures/props/school/school_blackboard_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/school/school_blackboard_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

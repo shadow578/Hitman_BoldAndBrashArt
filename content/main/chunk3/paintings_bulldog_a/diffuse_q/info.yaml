@@ -1,6 +1,6 @@
 chunk: 3
 chunk_patch: null
 texd_hash: 00AE36E139ECA0C9
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/paintings_bulldog_a.texture?/diffuse_q.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/paintings_bulldog_a.texture?/diffuse_q.tex](ascolormap).pc_mipblock1"
 text_hash: 0069C11236B66ADF
-text_ioi_path: '[assembly:/_pro/environment/textures/props/paintings/paintings_bulldog_a.texture?/diffuse_q.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/paintings/paintings_bulldog_a.texture?/diffuse_q.tex](ascolormap).pc_tex"

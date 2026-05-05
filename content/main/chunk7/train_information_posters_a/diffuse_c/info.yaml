@@ -1,6 +1,6 @@
 chunk: 7
 chunk_patch: 1
 texd_hash: 005042CD77143D46
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/train_information_posters_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/train_information_posters_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1"
 text_hash: 0013EDA9C3D2EE46
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/train_information_posters_a.texture?/diffuse_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/train_information_posters_a.texture?/diffuse_c.tex](ascolormap).pc_tex"

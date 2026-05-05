@@ -1,6 +1,6 @@
 chunk: 18
 chunk_patch: null
 texd_hash: 0008AD5D930D58D2
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/papers/ceremony_poster_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/papers/ceremony_poster_a.texture?/diffuse_e.tex](ascolormap).pc_mipblock1"
 text_hash: 00B644399A9DCD03
-text_ioi_path: '[assembly:/_pro/environment/textures/props/papers/ceremony_poster_a.texture?/diffuse_e.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/papers/ceremony_poster_a.texture?/diffuse_e.tex](ascolormap).pc_tex"

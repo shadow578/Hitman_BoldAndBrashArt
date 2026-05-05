@@ -3,4 +3,4 @@ chunk_patch: null
 texd_hash: null
 texd_ioi_path: null
 text_hash: 00894B676E1BF80D
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_screen_rat_wetting_a.texture?/analyst_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_screen_rat_wetting_a.texture?/analyst_c.tex](ascolormap).pc_tex"

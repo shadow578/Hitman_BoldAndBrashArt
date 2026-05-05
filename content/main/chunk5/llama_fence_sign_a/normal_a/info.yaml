@@ -1,6 +1,6 @@
 chunk: 5
 chunk_patch: null
 texd_hash: 00526ED8C3F4BC49
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/signs/llama_fence_sign_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/signs/llama_fence_sign_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1"
 text_hash: 0042C7F3FD520549
-text_ioi_path: '[assembly:/_pro/environment/textures/props/signs/llama_fence_sign_a.texture?/normal_a.tex](asnormalmap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/signs/llama_fence_sign_a.texture?/normal_a.tex](asnormalmap).pc_tex"

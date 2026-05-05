@@ -1,6 +1,6 @@
 chunk: 20
 chunk_patch: null
 texd_hash: 009A1B75F7EBA3D8
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_screen_sgail_providence_room.texture?/emissive_h.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_screen_sgail_providence_room.texture?/emissive_h.tex](ascolormap).pc_mipblock1"
 text_hash: 00C3AD45999A57A6
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_screen_sgail_providence_room.texture?/emissive_h.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_screen_sgail_providence_room.texture?/emissive_h.tex](ascolormap).pc_tex"

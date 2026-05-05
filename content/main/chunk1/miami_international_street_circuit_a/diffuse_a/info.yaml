@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 3
 texd_hash: 0050E7ED5E81482C
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/miami_international_street_circuit_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/miami_international_street_circuit_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1"
 text_hash: 0047DFDDDC15F578
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/miami_international_street_circuit_a.texture?/diffuse_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/miami_international_street_circuit_a.texture?/diffuse_a.tex](ascolormap).pc_tex"

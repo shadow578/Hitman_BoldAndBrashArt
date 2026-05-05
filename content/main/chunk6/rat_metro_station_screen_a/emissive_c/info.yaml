@@ -1,6 +1,6 @@
 chunk: 6
 chunk_patch: null
 texd_hash: 00878EE8D2724B1F
-texd_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_metro_station_screen_a.texture?/emissive_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_metro_station_screen_a.texture?/emissive_c.tex](ascolormap).pc_mipblock1"
 text_hash: 00E0595EB15F7AF8
-text_ioi_path: '[assembly:/_pro/environment/textures/levels/rat/rat_metro_station_screen_a.texture?/emissive_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/levels/rat/rat_metro_station_screen_a.texture?/emissive_c.tex](ascolormap).pc_tex"

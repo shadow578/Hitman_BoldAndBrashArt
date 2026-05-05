@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 00D4BA1204962B8D
-texd_ioi_path: '[assembly:/_pro/environment/textures/generic/stone/stone_mosaik_moorish_b.texture?/height_a.tex](asheightmap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/generic/stone/stone_mosaik_moorish_b.texture?/height_a.tex](asheightmap).pc_mipblock1"
 text_hash: 007F4A5C02870B79
-text_ioi_path: '[assembly:/_pro/environment/textures/generic/stone/stone_mosaik_moorish_b.texture?/height_a.tex](asheightmap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/generic/stone/stone_mosaik_moorish_b.texture?/height_a.tex](asheightmap).pc_tex"

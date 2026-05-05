@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 005568BD8A08A7FE
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/food_signs_miami_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/food_signs_miami_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 002D8BF74F3D2A4E
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/signs/food_signs_miami_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/signs/food_signs_miami_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

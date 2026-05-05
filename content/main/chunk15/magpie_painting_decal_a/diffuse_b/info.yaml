@@ -1,6 +1,6 @@
 chunk: 15
 chunk_patch: null
 texd_hash: 00723AB105836E9C
-texd_ioi_path: '[assembly:/_pro/environment/textures/decals/graffiti/magpie_painting_decal_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/decals/graffiti/magpie_painting_decal_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00015CA18836179F
-text_ioi_path: '[assembly:/_pro/environment/textures/decals/graffiti/magpie_painting_decal_a.texture?/diffuse_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/decals/graffiti/magpie_painting_decal_a.texture?/diffuse_b.tex](ascolormap).pc_tex"

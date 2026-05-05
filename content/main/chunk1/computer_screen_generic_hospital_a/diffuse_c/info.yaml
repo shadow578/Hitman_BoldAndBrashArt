@@ -1,6 +1,6 @@
 chunk: 1
 chunk_patch: 4
 texd_hash: 001BBAF2B2CACC9D
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_generic_hospital_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_generic_hospital_a.texture?/diffuse_c.tex](ascolormap).pc_mipblock1"
 text_hash: 004B07CDE9C09B89
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_generic_hospital_a.texture?/diffuse_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_generic_hospital_a.texture?/diffuse_c.tex](ascolormap).pc_tex"
