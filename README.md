@@ -3,7 +3,6 @@
 This is __The Bold & Brash Art Pack__, a art mod for Hitman 3 / World of Assassination.
 If you ever wondered what the world of Hitman would look like if they were decorated by a lunatic, then this is the mod for you.
 Every single photograph, painting, poster, billboard, sign, logo etc. in the games main storyline has been replaced with paintings and still artwork from seasons 1-3 of SpongeBob SquarePants (ofc including the "Bold & Brash" painting).
-This mod takes inspiration from a [similar mod for Resident Evil Village](https://www.nexusmods.com/residentevilvillage/mods/54), which i found through a (shitpost-ish) video by YouTuber [Nylon](https://www.youtube.com/watch?v=9gwONFBrhBc).
 
 
 ![titlescreen](/screenshots/attractionscreen_background.png)
@@ -44,6 +43,11 @@ This will __not__ be fixed, as it would require extensive patches to the levels 
 
 ## Credits
 
+
 All source art is placed in the `_art` directory for reference, and includes the source of each image on a best effort basis.
 See the [`_art/README.md`](./_art/REAME.md) for more infos.
+   
+
+   
+This mod takes inspiration from a [similar mod for Resident Evil Village](https://www.nexusmods.com/residentevilvillage/mods/54), which i found through a (shitpost-ish) video by YouTuber [Nylon](https://www.youtube.com/watch?v=9gwONFBrhBc).
 
