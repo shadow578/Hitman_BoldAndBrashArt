@@ -767,11 +767,102 @@ def run_launch():
         sys.exit(1)
 
 
+def run_texture_review():
+    """Run texture review command to quickly review textures and find broken ones."""
+
+    skip_i = 0
+    max_flagged = 10
+
+    import matplotlib.pyplot as plt
+    import time
+
+    config = load_config()
+
+    flagged_tga_files = []
+    texture_tga_files = list(config["content_out_dir"].rglob("*.texture.tga"))
+    i = 0
+    abort = False
+    for texture_tga in texture_tga_files:
+        print(f"Viewing {texture_tga}...")
+        i += 1
+
+        if i < skip_i:
+            continue
+        if len(flagged_tga_files) >= max_flagged:
+            print(f"Reached max flagged limit of {max_flagged} at i={i}")
+            break
+
+        if not texture_tga.exists():
+            print(f"File not found: {texture_tga}")
+            continue
+
+        # preview using matplotlib, (broken) alpha shows as white
+        img = plt.imread(texture_tga)
+
+        fig, ax = plt.subplots()
+
+        # set background color to make alpha more apparent
+        fig.patch.set_facecolor("hotpink")
+        ax.set_facecolor("hotpink")
+
+        ax.imshow(img)
+        ax.axis("off")
+
+        title = f"{texture_tga.parent.parent.name}\\{texture_tga.parent.name}"
+        ax.set_title(
+            f"{title} [{i} / {len(texture_tga_files)}] - Y = ok, N or X = flag, Q = quit",
+            wrap=True,
+        )
+
+        # handle key presses
+        def on_key(event):
+            if event.key == "y":
+                plt.close()
+            elif event.key == "n" or event.key == "x":
+                print(f"TGA flagged: {texture_tga}")
+                flagged_tga_files.append(texture_tga)
+                plt.close()
+            elif event.key == "q":
+                nonlocal abort
+                abort = True
+                plt.close()
+
+        fig.canvas.mpl_connect("key_press_event", on_key)
+
+        manager = plt.get_current_fig_manager()
+        manager.window.state("zoomed")
+
+        plt.show()
+
+        if abort:
+            break
+
+    print(f"last i: {i}")
+    print(f"{len(flagged_tga_files)} flagged textures")
+    input("Press ENTER to continue opening flagged files...")
+
+    # open flagged files in editor
+    for tga in flagged_tga_files:
+        # check for existence of TEXT~TEXD.texture.psd file in same folder
+        psd_file = tga.parent / (tga.stem + ".psd")
+        if psd_file.exists():
+            print(f"Opening PSD for flagged TGA: {psd_file} (TGA={tga})")
+            os.startfile(psd_file)
+        else:
+            print(f"Opening flagged TGA: {tga}")
+            os.startfile(tga)
+
+        # don't kill photoshop
+        time.sleep(0.25)
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "check":
         run_check()
     elif len(sys.argv) > 1 and sys.argv[1] == "launch":
         run_launch()
+    elif len(sys.argv) > 1 and sys.argv[1] == "review":
+        run_texture_review()
     elif len(sys.argv) > 1 and sys.argv[1] == "loop":
         sys.argv.pop(1)
         while True:
