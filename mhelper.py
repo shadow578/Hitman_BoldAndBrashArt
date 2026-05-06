@@ -7,7 +7,8 @@ import requests
 import yaml
 from pathlib import Path
 from time import perf_counter
-from typing import Literal, TypedDict
+from typing import Generator, Literal, TypedDict
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 CONFIG_FILE = Path("mhelper.config.yaml")
 
@@ -545,195 +546,219 @@ def run_extract() -> None:
         print("\n-- --\n")
 
 
+def do_check_single(
+    texture_tga: Path, config: ExtractorConfig
+) -> Generator[str, None, None]:
+    """Run checks for a single texture.tga file, yield error messages if any issues found, otherwise nothing."""
+    # print(f"Checking {texture_tga}...")
+
+    if texture_tga.suffix.lower() != ".tga":
+        print(f"Skipping non-tga file: {texture_tga}")
+        yield f"Not a tga file"
+        return
+
+    texture_name = texture_tga.stem.removesuffix(".texture")
+    if texture_name.count("~") == 1:
+        [text_hash_by_name, texd_hash_by_name] = texture_name.split("~")
+        has_texd = True
+        if not text_hash_by_name or not texd_hash_by_name:
+            print(
+                f"Unexpected file name format for TEXT+TEXD texture: {texture_tga.stem}"
+            )
+            yield f"Unexpected file name format (TEXT+TEXD)"
+            return
+    else:
+        text_hash_by_name = texture_name
+        texd_hash_by_name = None
+        has_texd = False
+        if not text_hash_by_name:
+            print(
+                f"Unexpected file name format for TEXT only texture: {texture_tga.stem}"
+            )
+            yield f"Unexpected file name format (TEXT only)"
+            return
+
+    # print(f"Hash probe for {text_hash_by_name} (TEXT)...")
+    hash_probe_results = hash_probe(text_hash_by_name, config["game_runtime_dir"])
+    if len(hash_probe_results) == 0:
+        print(f"No hash probe results for {text_hash_by_name}")
+        yield f"Hash probe failed, hash {text_hash_by_name} not in game files?!"
+        return
+
+    # find the chunk with highest patch number, that is the one
+    # the game will probably load the texture from (??)
+    chunk = None
+    highest_patch = -1
+    for result in hash_probe_results:
+        if result["resource_type"] != "TEXT":
+            print(
+                f"Hash probe result for {text_hash_by_name} has unexpected resource type: {result['resource_type']}"
+            )
+            yield f"Resource with same hash {text_hash_by_name} in chunk {result['chunk']}patch{result['patch']} has different type {result['resource_type']}"
+            return
+
+        patch = result["chunk_patch"] if result["chunk_patch"] is not None else 0
+        if patch >= 300:
+            # print(
+            #    f"skipping modded chunk chunk{result['chunk']}patch{result['chunk_patch']} for {text_hash_by_name}"
+            # )
+            continue
+
+        if patch > highest_patch:
+            chunk = result["chunk"]
+            highest_patch = patch
+    if chunk is None:
+        print(f"Could not find chunk for {text_hash_by_name}")
+        yield f"Could not find chunk for {text_hash_by_name}"
+        return
+
+    # undo patch None to 0 conversion
+    highest_patch = highest_patch if highest_patch > 0 else None
+    # print(
+    #    f"Found {text_hash_by_name} in {list(format_chunk_patch(r['chunk'], r['chunk_patch']) for r in hash_probe_results)}, latest (non-modded) in {format_chunk_patch(chunk, highest_patch)}"
+    # )
+
+    # check texture.tga is in correct chunk folder below content dir
+    chunk_dir_name = texture_tga.parent.parent.parent.name
+    if chunk_dir_name != f"chunk{chunk}":
+        print(
+            f"Chunk folder mismatch for {texture_tga}: expected chunk{chunk} but found {chunk_dir_name}"
+        )
+        yield f"Chunk folder mismatch, expected chunk{chunk} but found {chunk_dir_name}"
+
+    # load info.yaml (may not exist)
+    # and verify info in it matches the file name and chunk from hash probe
+    # if it doesn't exist, create it with info from hash probe and file name instead
+    info_yaml_file = texture_tga.parent / "info.yaml"
+    if not info_yaml_file.exists():
+        print(
+            f"Info file not found for {texture_tga}, creating with hash probe info..."
+        )
+        text_ioi_path = get_ioi_path(text_hash_by_name, "TEXT", config["temp_dir"])
+        if not text_ioi_path or not text_ioi_path.endswith(".pc_tex"):
+            print(f"Failed to lookup IOI path for {texture_tga}")
+            yield f"Failed to lookup IOI path for hash {text_hash_by_name}"
+            return
+
+        text_hash_by_path_lookup = get_ioi_hash(text_ioi_path)
+        if text_hash_by_path_lookup.lower() != text_hash_by_name.lower():
+            print(
+                f"Hash mismatch for {texture_tga}: file name hash {text_hash_by_name} vs path lookup hash {text_hash_by_path_lookup}"
+            )
+            yield f"Hash mismatch for TEXT, file name hash {text_hash_by_name} vs path lookup hash {text_hash_by_path_lookup}"
+            return
+
+        if has_texd:
+            texd_ioi_path = text_ioi_path.replace(".pc_tex", ".pc_mipblock1")
+            texd_hash_by_path_lookup = get_ioi_hash(texd_ioi_path)
+            if texd_hash_by_path_lookup.lower() != texd_hash_by_name.lower():
+                print(
+                    f"Hash mismatch - file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
+                )
+                yield f"Hash mismatch for TEXD, file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
+                return
+
+        write_info_file(
+            texture_tga.parent,
+            chunk,
+            highest_patch,
+            text_hash_by_name,
+            texd_hash_by_name if has_texd else None,
+            text_ioi_path,
+            texd_ioi_path if has_texd else None,
+        )
+    else:
+        # print(f"Info file found for {texture_tga}, validating...")
+        with open(info_yaml_file, "r") as f:
+            info = yaml.safe_load(f)
+
+        if info["chunk"] != chunk:
+            print(
+                f"Chunk mismatch - hash probe chunk {chunk} vs info.yaml chunk {info['chunk']}"
+            )
+            yield f" Chunk mismatch, hash probe chunk {chunk} vs info.yaml chunk {info['chunk']}"
+        if info["text_hash"] != text_hash_by_name:
+            print(
+                f"TEXT hash mismatch for {texture_tga}: file name hash {text_hash_by_name} vs info.yaml hash {info['text_hash']}"
+            )
+            yield f"TEXT hash mismatch, file name hash {text_hash_by_name} vs info.yaml hash {info['text_hash']}"
+        if has_texd:
+            if info["texd_hash"] != texd_hash_by_name:
+                print(
+                    f"TEXD hash mismatch for {texture_tga}: file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
+                )
+                yield f"TEXD hash mismatch, file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
+        else:
+            if info["texd_hash"] is not None:
+                print(
+                    f"TEXD presence mismatch for {texture_tga}: file name indicates no TEXD but info.yaml has TEXD hash {info['texd_hash']}"
+                )
+                yield f"TEXD presence mismatch, file name indicates no TEXD but info.yaml has TEXD hash {info['texd_hash']}"
+
+
 def run_check():
     """Run check command to verify all patches are in the correct chunks."""
     config = load_config()
 
+    check_threads = 12
+
     texture_tga_files = list(config["content_out_dir"].rglob("*.texture.tga"))
-    error_list = []
-    i = 1
-    for texture_tga in texture_tga_files:
-        print(f"\n-- [{i}/{len(texture_tga_files)}] Check {texture_tga} --")
-        i += 1
+    error_list = []  # list[tuple[Path, list[str]]]
 
-        texture_name = texture_tga.stem.removesuffix(".texture")
-        if texture_name.count("~") == 1:
-            [text_hash_by_name, texd_hash_by_name] = texture_name.split("~")
-            has_texd = True
-            if not text_hash_by_name or not texd_hash_by_name:
-                print(
-                    f"Unexpected file name format for TEXT+TEXD texture: {texture_tga.stem}"
-                )
-                error_list.append(
-                    f"{texture_tga}: Unexpected file name format (TEXT+TEXD)"
-                )
-                continue
-        else:
-            text_hash_by_name = texture_name
-            texd_hash_by_name = None
-            has_texd = False
-            if not text_hash_by_name:
-                print(
-                    f"Unexpected file name format for TEXT only texture: {texture_tga.stem}"
-                )
-                error_list.append(
-                    f"{texture_tga}: Unexpected file name format (TEXT only)"
-                )
-                continue
+    if check_threads <= 1:
+        i = 1
+        for texture_tga in texture_tga_files:
+            print(f"\n-- [{i}/{len(texture_tga_files)}] Check {texture_tga} --")
+            i += 1
 
-        print(f"Hash probe for {text_hash_by_name} (TEXT)...")
-        hash_probe_results = hash_probe(text_hash_by_name, config["game_runtime_dir"])
-        if len(hash_probe_results) == 0:
-            print(f"No hash probe results for {text_hash_by_name}")
-            error_list.append(
-                f"{texture_tga}: Hash probe failed, hash {text_hash_by_name} not in game files?!"
-            )
-            continue
+            errors = list(do_check_single(texture_tga, config))
+            if errors:
+                error_list.append((texture_tga, errors))
 
-        # find the chunk with highest patch number, that is the one
-        # the game will probably load the texture from (??)
-        chunk = None
-        highest_patch = -1
-        for result in hash_probe_results:
-            if result["resource_type"] != "TEXT":
-                print(
-                    f"Hash probe result for {text_hash_by_name} has unexpected resource type: {result['resource_type']}"
-                )
-                error_list.append(
-                    f"{texture_tga}: Resource with same hash {text_hash_by_name} in chunk {result['chunk']}patch{result['patch']} has different type {result['resource_type']}"
-                )
-                continue
+    else:
+        i = 1
 
-            patch = result["chunk_patch"] if result["chunk_patch"] is not None else 0
-            if patch >= 300:
-                print(
-                    f"skipping modded chunk chunk{result['chunk']}patch{result['chunk_patch']} for {text_hash_by_name}"
-                )
-                continue
+        def check_wrapper(texture_tga):
+            nonlocal i
+            print(f"[{i}/{len(texture_tga_files)}] {texture_tga}")
+            i += 1
+            return (texture_tga, list(do_check_single(texture_tga, config)))
 
-            if patch > highest_patch:
-                chunk = result["chunk"]
-                highest_patch = patch
-
-        if chunk is None:
-            print(f"Could not find chunk for {text_hash_by_name}")
-            error_list.append(
-                f"{texture_tga}: Could not find chunk for {text_hash_by_name}"
-            )
-            continue
-
-        # undo patch None to 0 conversion
-        highest_patch = highest_patch if highest_patch > 0 else None
-
-        print(
-            f"Found {text_hash_by_name} in {list(format_chunk_patch(r['chunk'], r['chunk_patch']) for r in hash_probe_results)}, latest (non-modded) in {format_chunk_patch(chunk, highest_patch)}"
-        )
-
-        # check texture.tga is in correct chunk folder below content dir
-        chunk_dir_name = texture_tga.parent.parent.parent.name
-        if chunk_dir_name != f"chunk{chunk}":
-            print(
-                f"Chunk folder mismatch for {texture_tga}: expected chunk{chunk} but found {chunk_dir_name}"
-            )
-            error_list.append(
-                f"{texture_tga}: Chunk folder mismatch, expected chunk{chunk} but found {chunk_dir_name}"
-            )
-            continue
-
-        # load info.yaml (may not exist)
-        # and verify info in it matches the file name and chunk from hash probe
-        # if it doesn't exist, create it with info from hash probe and file name instead
-        info_yaml_file = texture_tga.parent / "info.yaml"
-        if not info_yaml_file.exists():
-            print(
-                f"Info file not found for {texture_tga}, creating with hash probe info..."
-            )
-            text_ioi_path = get_ioi_path(text_hash_by_name, "TEXT", config["temp_dir"])
-            if not text_ioi_path or not text_ioi_path.endswith(".pc_tex"):
-                print(f"Failed to lookup IOI path for {texture_tga}")
-                error_list.append(
-                    f"{texture_tga}: Failed to lookup IOI path for hash {text_hash_by_name}"
-                )
-                continue
-
-            text_hash_by_path_lookup = get_ioi_hash(text_ioi_path)
-            if text_hash_by_path_lookup.lower() != text_hash_by_name.lower():
-                print(
-                    f"Hash mismatch for {texture_tga}: file name hash {text_hash_by_name} vs path lookup hash {text_hash_by_path_lookup}"
-                )
-                error_list.append(
-                    f"{texture_tga}: Hash mismatch for TEXT, file name hash {text_hash_by_name} vs path lookup hash {text_hash_by_path_lookup}"
-                )
-                continue
-
-            if has_texd:
-                texd_ioi_path = text_ioi_path.replace(".pc_tex", ".pc_mipblock1")
-                texd_hash_by_path_lookup = get_ioi_hash(texd_ioi_path)
-                if texd_hash_by_path_lookup.lower() != texd_hash_by_name.lower():
-                    print(
-                        f"Hash mismatch for {texture_tga}: file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
-                    )
-                    error_list.append(
-                        f"{texture_tga}: Hash mismatch for TEXD, file name hash {texd_hash_by_name} vs path lookup hash {texd_hash_by_path_lookup}"
-                    )
-                    continue
-
-            write_info_file(
-                texture_tga.parent,
-                chunk,
-                highest_patch,
-                text_hash_by_name,
-                texd_hash_by_name if has_texd else None,
-                text_ioi_path,
-                texd_ioi_path if has_texd else None,
-            )
-        else:
-            print(f"Info file found for {texture_tga}, validating...")
-            with open(info_yaml_file, "r") as f:
-                info = yaml.safe_load(f)
-
-            if info["chunk"] != chunk:
-                print(
-                    f"Chunk mismatch for {texture_tga}: hash probe chunk {chunk} vs info.yaml chunk {info['chunk']}"
-                )
-                error_list.append(
-                    f"{texture_tga}: Chunk mismatch, hash probe chunk {chunk} vs info.yaml chunk {info['chunk']}"
-                )
-
-            if info["text_hash"] != text_hash_by_name:
-                print(
-                    f"TEXT hash mismatch for {texture_tga}: file name hash {text_hash_by_name} vs info.yaml hash {info['text_hash']}"
-                )
-                error_list.append(
-                    f"{texture_tga}: TEXT hash mismatch, file name hash {text_hash_by_name} vs info.yaml hash {info['text_hash']}"
-                )
-
-            if has_texd:
-                if info["texd_hash"] != texd_hash_by_name:
-                    print(
-                        f"TEXD hash mismatch for {texture_tga}: file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
-                    )
-                    error_list.append(
-                        f"{texture_tga}: TEXD hash mismatch, file name hash {texd_hash_by_name} vs info.yaml hash {info['texd_hash']}"
-                    )
-            else:
-                if info["texd_hash"] is not None:
-                    print(
-                        f"TEXD presence mismatch for {texture_tga}: file name indicates no TEXD but info.yaml has TEXD hash {info['texd_hash']}"
-                    )
-                    error_list.append(
-                        f"{texture_tga}: TEXD presence mismatch, file name indicates no TEXD but info.yaml has TEXD hash {info['texd_hash']}"
-                    )
+        executor = ThreadPoolExecutor(max_workers=check_threads)
+        futures = [
+            executor.submit(check_wrapper, texture_tga)
+            for texture_tga in texture_tga_files
+        ]
+        interrupted = False
+        try:
+            for future in as_completed(futures):
+                try:
+                    texture_tga, errors = future.result()
+                    if errors:
+                        error_list.append((texture_tga, errors))
+                except Exception as e:
+                    print(f"Error checking texture: {e}")
+        except KeyboardInterrupt:
+            interrupted = True
+            for future in futures:
+                future.cancel()
+            executor.shutdown(wait=False, cancel_futures=True)
+            raise
+        finally:
+            if not interrupted:
+                executor.shutdown(wait=True)
 
     print("\n\n-- Check Summary --")
     if len(error_list) == 0:
         print("All files passed!")
     else:
         print(f"{len(error_list)} errors found:")
-        for error in error_list:
-            print(f"- {error}")
+        for texture_tga, errors in error_list:
+            print(f"\n{texture_tga}:")
+            for error in errors:
+                print(f"- {error}")
 
-    shutil.rmtree(config["temp_dir"])
+    # shutil.rmtree(config["temp_dir"])
     sys.exit(0 if len(error_list) == 0 else 1)
 
 
