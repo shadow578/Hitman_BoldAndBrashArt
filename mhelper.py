@@ -12,6 +12,41 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 CONFIG_FILE = Path("mhelper.config.yaml")
 
+# as per https://glaciermodding.org/docs/modding/hitman/guides/locating_locations#hitman-3
+# dict[int 'chunk', tuple[str 'name', str | None'in-game location']]
+CHUNK_DETAILS = {
+    0: ("boot", "dubai"),
+    1: ("base", None),
+    2: ("season3", None),
+    3: ("bulldog", "dartmoor"),
+    4: ("fox", "berlin"),
+    5: ("llama", "mendoza"),
+    6: ("rat", "chongqing"),
+    7: ("wolverine", "romania"),
+    8: ("legacy", None),
+    9: ("season2", None),
+    10: ("stingray", "haven island"),
+    11: ("falcon", "prison sniper map"),
+    12: ("raccoon", "new york"),
+    13: ("seagull", "hantu port sniper map"),
+    14: ("hawk", "himmelstein sniper map"),
+    15: ("magpie", "isle of sgail"),
+    16: ("skunk", "whittleton creek"),
+    17: ("mongoose", "mumbai"),
+    18: ("hippo", "santa fortuna"),
+    19: ("flamingo", "miami"),
+    20: ("sheep", "hawkes bay"),
+    21: ("season1", None),
+    22: ("snowcrane", "hokkaido"),
+    23: ("bull", "colorado"),
+    24: ("tiger", "bangkok"),
+    25: ("spider", "marrakesh"),
+    26: ("octopus", "sapienza"),
+    27: ("peacock", "paris"),
+    28: ("dugong", "ambrose island"),
+    29: ("vanilla", "safehouse"),
+}
+
 
 class ExtractorConfig(TypedDict):
     game_runtime_dir: Path
@@ -403,6 +438,15 @@ def write_info_file(
         yaml.dump(info, f)
 
 
+def chunk_from_texture_path(texture_path: Path) -> int | None:
+    """Get chunk number for texture patch path, assuming a parent directory names a chunk (e.g. /chunk0/my_texture/diffuse/xxx.texture.tga)"""
+    for part in texture_path.parts:
+        match = re.match(r"chunk(\d+)", part)
+        if match:
+            return int(match.group(1))
+    return None
+
+
 def do_extract_single(text_ioi_path: str, config: ExtractorConfig) -> DoExtractResult:
     """Do extraction step."""
 
@@ -619,12 +663,12 @@ def do_check_single(
     # )
 
     # check texture.tga is in correct chunk folder below content dir
-    chunk_dir_name = texture_tga.parent.parent.parent.name
-    if chunk_dir_name != f"chunk{chunk}":
+    chunk_by_path = chunk_from_texture_path(texture_tga)
+    if chunk_by_path != chunk:
         print(
-            f"Chunk folder mismatch for {texture_tga}: expected chunk{chunk} but found {chunk_dir_name}"
+            f"Chunk folder mismatch for {texture_tga}: expected chunk{chunk} but found chunk{chunk_by_path}"
         )
-        yield f"Chunk folder mismatch, expected chunk{chunk} but found {chunk_dir_name}"
+        yield f"Chunk folder mismatch, expected chunk{chunk} but found chunk{chunk_by_path}"
 
     # load info.yaml (may not exist)
     # and verify info in it matches the file name and chunk from hash probe
@@ -762,6 +806,27 @@ def run_check():
     sys.exit(0 if len(error_list) == 0 else 1)
 
 
+def run_stats():
+    """Run stats command to display texture statistics."""
+    config = load_config()
+
+    texture_counts_by_chunk = {}  # dict[int 'chunk', int 'count']
+    for chunk in range(30):  # chunks 0-29
+        texture_counts_by_chunk[chunk] = 0
+
+    texture_tga_files = list(config["content_out_dir"].rglob("*.texture.tga"))
+    for texture_tga in texture_tga_files:
+        chunk = chunk_from_texture_path(texture_tga)
+        if chunk is not None and chunk in texture_counts_by_chunk:
+            texture_counts_by_chunk[chunk] += 1
+
+    print("-- Texture Counts by Chunk --")
+    for chunk, count in texture_counts_by_chunk.items():
+        name, location = CHUNK_DETAILS.get(chunk)
+        lrow = f"chunk{chunk} : {name}, {location}"
+        print(f"{lrow.ljust(40)} - {count} textures")
+
+
 def run_launch():
     """Run launch game command."""
     config = load_config()
@@ -884,6 +949,8 @@ def run_texture_review():
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "check":
         run_check()
+    elif len(sys.argv) > 1 and sys.argv[1] == "stats":
+        run_stats()
     elif len(sys.argv) > 1 and sys.argv[1] == "launch":
         run_launch()
     elif len(sys.argv) > 1 and sys.argv[1] == "review":
