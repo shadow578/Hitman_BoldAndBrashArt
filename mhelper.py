@@ -587,7 +587,7 @@ def run_extract() -> None:
             batch_results.append(result)
         except Exception as e:
             print(f"Error processing {text_ioi_path}: {e}")
-            input("Press Enter to continue with next input...")
+            input("Press Enter to continue with next...")
 
     print("\n\n-- Batch Summary --")
     for result in batch_results:
@@ -815,6 +815,7 @@ def run_stats():
     """Run stats command to display texture statistics."""
     config = load_config()
 
+    total_texture_count = 0
     texture_counts_by_chunk = {}  # dict[int 'chunk', int 'count']
     for chunk in range(30):  # chunks 0-29
         texture_counts_by_chunk[chunk] = 0
@@ -824,12 +825,15 @@ def run_stats():
         chunk = chunk_from_texture_path(texture_tga)
         if chunk is not None and chunk in texture_counts_by_chunk:
             texture_counts_by_chunk[chunk] += 1
+            total_texture_count += 1
 
     print("-- Texture Counts by Chunk --")
     for chunk, count in texture_counts_by_chunk.items():
         name, location = CHUNK_DETAILS.get(chunk)
         lrow = f"chunk{chunk} : {name}, {location}"
         print(f"{lrow.ljust(40)} - {count} textures")
+    
+    print(f"\nTOTAL: {total_texture_count}")
 
 
 def run_launch():
