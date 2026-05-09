@@ -578,11 +578,16 @@ def run_extract() -> None:
     batch_results = []
     for text_ioi_path in batch:
         print("")
-        result = do_extract_single(text_ioi_path, config)
-        print("\n\n-- Summary --")
-        print_do_extract_result(result)
 
-        batch_results.append(result)
+        try:
+            result = do_extract_single(text_ioi_path, config)
+            print("\n\n-- Summary --")
+            print_do_extract_result(result)
+
+            batch_results.append(result)
+        except Exception as e:
+            print(f"Error processing {text_ioi_path}: {e}")
+            input("Press Enter to continue with next input...")
 
     print("\n\n-- Batch Summary --")
     for result in batch_results:
