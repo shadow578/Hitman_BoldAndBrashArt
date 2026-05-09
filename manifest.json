@@ -16,11 +16,18 @@
 			"contentFolders": ["content/head"]
 		},
 		{
-			"name": "Enable custom content",
+			"name": "Custom content",
 			"tooltip": "Enable custom content, including some custom models and entity patches. WARNING: this may cause instability. If you experience crashes, disable this option.",
 			"type": "checkbox",
 			"enabledByDefault": true,
 			"contentFolders": ["content/custom"]
+		},
+		{
+			"name": "Custom Sound Effects",
+			"tooltip": "Enable custom sound effects. WARNING: this may cause instability. If you experience crashes, disable this option.",
+			"type": "checkbox",
+			"enabledByDefault": true,
+			"contentFolders": ["content/sound"]
 		}
 	],
 	"updateCheck": "https://github.com/shadow578/Hitman_BoldAndBrashArt/releases/latest/download/updates.json"
