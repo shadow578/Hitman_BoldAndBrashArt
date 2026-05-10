@@ -1,2 +1,10 @@
 00658F93AB73EAFF.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/specialsfx_hm_death2016/play_hawaiian_cocktail.wwiseevent].pc_wwisebank
 002F3ABE2989A0AA.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/specialsfx_hm_death2016/play_steel_licks.wwiseevent].pc_wwisebank
+007C7134C9F369F1.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/hm_exfiltration/sv_mtl_closetoexit.wwiseevent].pc_wwisebank
+00CA73CE886C87D5.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/hm_exfiltration/sv_mtl_exf_amb.wwiseevent].pc_wwisebank
+0095BF0CDBC5DA58.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/hm_exfiltration/sv_mtl_exf_com.wwiseevent].pc_wwisebank
+00BCB380DDCAA5B6.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/hm_exfiltration/sv_mtl_exf_sus.wwiseevent].pc_wwisebank
+0067F6546A532C08.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/hm_exfiltration/sv_mtl_exitcut.wwiseevent].pc_wwisebank
+002E56F4F4ACCD12.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/hm_exfiltration/sv_mtl_exitcut_end.wwiseevent].pc_wwisebank
+001A71021476EBEE.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/hm_exfiltration/sv_mtl_goexf.wwiseevent].pc_wwisebank
+006B9E475DB6BFEC.WWEV,[assembly:/sound/wwise/exportedwwisedata/Events/BBArt/hm_exfiltration/sv_mtl_notclosetoexit.wwiseevent].pc_wwisebank
