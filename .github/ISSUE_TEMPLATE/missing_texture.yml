@@ -1,0 +1,30 @@
+---
+name: "Missing Texture Report"
+description: "Report a missing texture in the mod"
+labels: "missing-texture"
+body:
+    - type: markdown
+      attributes:
+          value: Before you open a new issue, search through the existing issues to see if others have had the same idea.
+    - type: checkboxes
+      attributes:
+          label: Checklist
+          options:
+              - label: I have filled out the template to the best of my ability.
+                required: true
+              - label: This issue only contains 1 idea (if you have multiple issues, open one issue for each issue).
+                required: true
+              - label: This idea is not a duplicate of any previous ideas.
+                required: true
+    - type: textarea
+      attributes:
+          label: "Describe the missing texture"
+          description: "A clear and concise description of what texture is missing and where it is located - consider adding a screenshot showing the texture + one showing your location on the in-game map menu. If i cannot find the location, i may just close the issue."
+      validations:
+          required: true
+    - type: textarea
+      attributes:
+          label: "Additional Context"
+          description: "Any other context (e.g. game version) or screenshots you'd like to add."
+      validations:
+          required: false
