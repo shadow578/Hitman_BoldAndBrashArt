@@ -4,30 +4,47 @@
 	"id": "shadow578.BoldAndBrashArtPack",
 	"name": "The Bold & Brash Art Pack",
 	"description": "Insert truly magnificent artworks into your game!",
-	"authors": ["shadow578"],
+	"authors": [
+		"shadow578"
+	],
 	"frameworkVersion": "2.33.35",
-	"contentFolders": ["content/main", "content/duplicates"],
 	"options": [
+		{
+			"name": "Replace art textures",
+			"tooltip": "Replace paintings, posters, photographs, billboards, grafitti, signs, logos etc. with spongebob artwork.",
+			"type": "checkbox",
+			"enabledByDefault": true,
+			"contentFolders": [
+				"content/main",
+				"content/duplicates"
+			]
+		},
 		{
 			"name": "Replace head texture",
 			"tooltip": "Replace the tattoo on 47's head with a more appropriate one.",
 			"type": "checkbox",
 			"enabledByDefault": true,
-			"contentFolders": ["content/head"]
+			"contentFolders": [
+				"content/head"
+			]
 		},
 		{
 			"name": "Custom content",
 			"tooltip": "Enable custom content, including some custom models and entity patches. WARNING: this may cause instability. If you experience crashes, disable this option.",
 			"type": "checkbox",
 			"enabledByDefault": true,
-			"contentFolders": ["content/custom"]
+			"contentFolders": [
+				"content/custom"
+			]
 		},
 		{
 			"name": "Custom Sound Effects",
 			"tooltip": "Enable custom sound effects. WARNING: this may cause instability. If you experience crashes, disable this option.",
 			"type": "checkbox",
 			"enabledByDefault": true,
-			"contentFolders": ["content/sound"]
+			"contentFolders": [
+				"content/sound"
+			]
 		}
 	],
 	"updateCheck": "https://github.com/shadow578/Hitman_BoldAndBrashArt/releases/latest/download/updates.json"
