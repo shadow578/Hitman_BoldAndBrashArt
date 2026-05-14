@@ -1,6 +1,6 @@
 {
 	"$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-	"version": "0.3.0",
+	"version": "1.0.0",
 	"id": "shadow578.BoldAndBrashArtPack",
 	"name": "The Bold & Brash Art Pack",
 	"description": "Insert truly magnificent artworks into your game!",
