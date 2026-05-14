@@ -6,11 +6,7 @@
 			"SubEntityOperation": [
 				"f3dcbe4dca2b611f",
 				{
-					"RemoveEventConnection": [
-						"Out01",
-						"Send",
-						"5aed278f7abe28cd"
-					]
+					"RemoveEventConnection": ["Out01", "Send", "5aed278f7abe28cd"]
 				}
 			]
 		},
@@ -18,11 +14,7 @@
 			"SubEntityOperation": [
 				"f3dcbe4dca2b611f",
 				{
-					"AddEventConnection": [
-						"Out01",
-						"Send",
-						"cafebb464d7b3e96"
-					]
+					"AddEventConnection": ["Out01", "Send", "cafebb464d7b3e96"]
 				}
 			]
 		},
@@ -30,11 +22,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"RemoveInputCopyConnection": [
-						"ExitCueEnd",
-						"Send",
-						"9f071911bf3e4aa4"
-					]
+					"RemoveInputCopyConnection": ["ExitCueEnd", "Send", "9f071911bf3e4aa4"]
 				}
 			]
 		},
@@ -42,11 +30,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"AddInputCopyConnection": [
-						"ExitCueEnd",
-						"Send",
-						"cafe82a0f9e9584c"
-					]
+					"AddInputCopyConnection": ["ExitCueEnd", "Send", "cafe82a0f9e9584c"]
 				}
 			]
 		},
@@ -54,11 +38,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"RemoveInputCopyConnection": [
-						"MisAcc_CloseToExit",
-						"Send",
-						"6c125d83b74d8a3d"
-					]
+					"RemoveInputCopyConnection": ["MisAcc_CloseToExit", "Send", "6c125d83b74d8a3d"]
 				}
 			]
 		},
@@ -66,11 +46,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"AddInputCopyConnection": [
-						"MisAcc_CloseToExit",
-						"Send",
-						"cafea8b9bc8330ed"
-					]
+					"AddInputCopyConnection": ["MisAcc_CloseToExit", "Send", "cafea8b9bc8330ed"]
 				}
 			]
 		},
@@ -78,11 +54,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"RemoveInputCopyConnection": [
-						"MisAcc_NotCloseToExit",
-						"Send",
-						"e84c53a8d96f6d8b"
-					]
+					"RemoveInputCopyConnection": ["MisAcc_NotCloseToExit", "Send", "e84c53a8d96f6d8b"]
 				}
 			]
 		},
@@ -90,11 +62,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"AddInputCopyConnection": [
-						"MisAcc_NotCloseToExit",
-						"Send",
-						"cafe059c1d5c49ce"
-					]
+					"AddInputCopyConnection": ["MisAcc_NotCloseToExit", "Send", "cafe059c1d5c49ce"]
 				}
 			]
 		},
@@ -102,10 +70,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"RemoveAllInputCopyConnectionsForTrigger": [
-						"Go_Exf",
-						"InExfiltration"
-					]
+					"RemoveAllInputCopyConnectionsForTrigger": ["Go_Exf", "InExfiltration"]
 				}
 			]
 		},
@@ -113,10 +78,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"RemoveAllInputCopyConnectionsForTrigger": [
-						"Go_Exf",
-						"Poll"
-					]
+					"RemoveAllInputCopyConnectionsForTrigger": ["Go_Exf", "Poll"]
 				}
 			]
 		},
@@ -124,11 +86,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"AddInputCopyConnection": [
-						"Go_Exf",
-						"Send",
-						"cafe4e9e8d434385"
-					]
+					"AddInputCopyConnection": ["Go_Exf", "Send", "cafe4e9e8d434385"]
 				}
 			]
 		},
@@ -136,10 +94,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"RemoveAllInputCopyConnectionsForTrigger": [
-						"Exf_Com",
-						"Trigger"
-					]
+					"RemoveAllInputCopyConnectionsForTrigger": ["Exf_Com", "Trigger"]
 				}
 			]
 		},
@@ -147,11 +102,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"AddInputCopyConnection": [
-						"Exf_Com",
-						"Send",
-						"cafee9c5f4cc6480"
-					]
+					"AddInputCopyConnection": ["Exf_Com", "Send", "cafee9c5f4cc6480"]
 				}
 			]
 		},
@@ -159,10 +110,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"RemoveAllInputCopyConnectionsForTrigger": [
-						"Exf_Sus",
-						"Trigger"
-					]
+					"RemoveAllInputCopyConnectionsForTrigger": ["Exf_Sus", "Trigger"]
 				}
 			]
 		},
@@ -170,11 +118,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"AddInputCopyConnection": [
-						"Exf_Sus",
-						"Send",
-						"cafe0bf885cacc33"
-					]
+					"AddInputCopyConnection": ["Exf_Sus", "Send", "cafe0bf885cacc33"]
 				}
 			]
 		},
@@ -182,10 +126,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"RemoveAllInputCopyConnectionsForTrigger": [
-						"Exf_Amb",
-						"Trigger"
-					]
+					"RemoveAllInputCopyConnectionsForTrigger": ["Exf_Amb", "Trigger"]
 				}
 			]
 		},
@@ -193,11 +134,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"AddInputCopyConnection": [
-						"Exf_Amb",
-						"Send",
-						"cafe7349540f4076"
-					]
+					"AddInputCopyConnection": ["Exf_Amb", "Send", "cafe7349540f4076"]
 				}
 			]
 		},
@@ -205,11 +142,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"RemoveInputCopyConnection": [
-						"ExitCueCustom",
-						"Send",
-						"6dba92a673636f58"
-					]
+					"RemoveInputCopyConnection": ["ExitCueCustom", "Send", "6dba92a673636f58"]
 				}
 			]
 		},
@@ -217,11 +150,7 @@
 			"SubEntityOperation": [
 				"4d364d37b7a43b02",
 				{
-					"AddInputCopyConnection": [
-						"ExitCueCustom",
-						"Send",
-						"cafebb464d7b3e96"
-					]
+					"AddInputCopyConnection": ["ExitCueCustom", "Send", "cafebb464d7b3e96"]
 				}
 			]
 		},

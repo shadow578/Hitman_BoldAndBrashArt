@@ -1,6 +1,6 @@
 chunk: 24
 chunk_patch: null
 texd_hash: 00FF2909DEBE9B3E
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_bangkok_a.texture?/emissive_g.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_bangkok_a.texture?/emissive_g.tex](ascolormap).pc_mipblock1"
 text_hash: 00717B636E3209FC
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_bangkok_a.texture?/emissive_g.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_bangkok_a.texture?/emissive_g.tex](ascolormap).pc_tex"

@@ -3,20 +3,13 @@
 	"tbluHash": "004D99E9BEC3EA51",
 	"patch": [
 		{
-			"SubEntityOperation": [
-				"6c133baf2f5f950d",
-				{ "RemoveAllEventConnectionsForTrigger": ["Died", "Send"] }
-			]
+			"SubEntityOperation": ["6c133baf2f5f950d", { "RemoveAllEventConnectionsForTrigger": ["Died", "Send"] }]
 		},
 		{
 			"SubEntityOperation": [
 				"6c133baf2f5f950d",
 				{
-					"AddEventConnection": [
-						"Died",
-						"In",
-						"cafeaedbed8401a2"
-					]
+					"AddEventConnection": ["Died", "In", "cafeaedbed8401a2"]
 				}
 			]
 		},

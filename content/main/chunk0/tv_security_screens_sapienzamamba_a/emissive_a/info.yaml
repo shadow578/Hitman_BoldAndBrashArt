@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: 2
 texd_hash: 005525F308B17E09
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_sapienzamamba_a.texture?/emissive_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_sapienzamamba_a.texture?/emissive_a.tex](ascolormap).pc_mipblock1"
 text_hash: 003D46216226169B
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_sapienzamamba_a.texture?/emissive_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_sapienzamamba_a.texture?/emissive_a.tex](ascolormap).pc_tex"

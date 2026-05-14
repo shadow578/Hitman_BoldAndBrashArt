@@ -1,6 +1,6 @@
 chunk: 0
 chunk_patch: null
 texd_hash: 0034722B8EE75E28
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_gecko_serverroom_terminal_a.texture?/emissive_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_gecko_serverroom_terminal_a.texture?/emissive_a.tex](ascolormap).pc_mipblock1"
 text_hash: 00FE7C445B568CCF
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_gecko_serverroom_terminal_a.texture?/emissive_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_gecko_serverroom_terminal_a.texture?/emissive_a.tex](ascolormap).pc_tex"

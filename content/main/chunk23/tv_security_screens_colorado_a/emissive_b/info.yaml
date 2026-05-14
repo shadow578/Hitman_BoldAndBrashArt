@@ -1,6 +1,6 @@
 chunk: 23
 chunk_patch: null
 texd_hash: 0014482C289593E8
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_colorado_a.texture?/emissive_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_colorado_a.texture?/emissive_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00D749D07E7247E6
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_colorado_a.texture?/emissive_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_colorado_a.texture?/emissive_b.tex](ascolormap).pc_tex"

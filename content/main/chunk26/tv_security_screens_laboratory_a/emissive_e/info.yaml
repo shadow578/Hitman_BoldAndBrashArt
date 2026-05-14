@@ -1,6 +1,6 @@
 chunk: 26
 chunk_patch: null
 texd_hash: 00E46221F53FC21A
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_laboratory_a.texture?/emissive_e.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_laboratory_a.texture?/emissive_e.tex](ascolormap).pc_mipblock1"
 text_hash: 003633F365530040
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_laboratory_a.texture?/emissive_e.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_laboratory_a.texture?/emissive_e.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 29
 chunk_patch: null
 texd_hash: 00FC224CB49F3C1D
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_evergreen_a.texture?/emissive_f.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_evergreen_a.texture?/emissive_f.tex](ascolormap).pc_mipblock1"
 text_hash: 0037463F55401074
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_evergreen_a.texture?/emissive_f.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_evergreen_a.texture?/emissive_f.tex](ascolormap).pc_tex"

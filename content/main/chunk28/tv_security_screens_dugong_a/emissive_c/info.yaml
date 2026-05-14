@@ -1,6 +1,6 @@
 chunk: 28
 chunk_patch: null
 texd_hash: 006D5C6D38D02FFA
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_dugong_a.texture?/emissive_c.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_dugong_a.texture?/emissive_c.tex](ascolormap).pc_mipblock1"
 text_hash: 0023271081A8C361
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_dugong_a.texture?/emissive_c.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_dugong_a.texture?/emissive_c.tex](ascolormap).pc_tex"

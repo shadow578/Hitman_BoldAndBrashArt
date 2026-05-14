@@ -1,6 +1,6 @@
 chunk: 22
 chunk_patch: null
 texd_hash: 00B5AED7471E5F87
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_yukilaptop_a.texture?/emissive_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_yukilaptop_a.texture?/emissive_b.tex](ascolormap).pc_mipblock1"
 text_hash: 0082ED2E06E79620
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_yukilaptop_a.texture?/emissive_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_yukilaptop_a.texture?/emissive_b.tex](ascolormap).pc_tex"

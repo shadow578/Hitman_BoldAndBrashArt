@@ -1,6 +1,6 @@
 chunk: 27
 chunk_patch: null
 texd_hash: 008905C62AE492E2
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_palace_a.texture?/screen_corridor.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_palace_a.texture?/screen_corridor.tex](ascolormap).pc_mipblock1"
 text_hash: 0015D42B5C5A2065
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_palace_a.texture?/screen_corridor.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_palace_a.texture?/screen_corridor.tex](ascolormap).pc_tex"

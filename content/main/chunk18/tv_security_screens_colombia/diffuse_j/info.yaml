@@ -1,6 +1,6 @@
 chunk: 18
 chunk_patch: null
 texd_hash: 008EB20922FC98B7
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_colombia.texture?/diffuse_j.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_colombia.texture?/diffuse_j.tex](ascolormap).pc_mipblock1"
 text_hash: 0043F84FD8E6A295
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_colombia.texture?/diffuse_j.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_colombia.texture?/diffuse_j.tex](ascolormap).pc_tex"

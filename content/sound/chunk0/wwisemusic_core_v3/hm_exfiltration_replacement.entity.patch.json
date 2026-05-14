@@ -6,11 +6,7 @@
 			"SubEntityOperation": [
 				"68b1b5e01b64b045",
 				{
-					"RemoveEventConnection": [
-						"PollFalse",
-						"Send",
-						"ec2358bfa1d4464a"
-					]
+					"RemoveEventConnection": ["PollFalse", "Send", "ec2358bfa1d4464a"]
 				}
 			]
 		},
@@ -18,11 +14,7 @@
 			"SubEntityOperation": [
 				"68b1b5e01b64b045",
 				{
-					"AddEventConnection": [
-						"PollFalse",
-						"Send",
-						"cafe33b055c5c98e"
-					]
+					"AddEventConnection": ["PollFalse", "Send", "cafe33b055c5c98e"]
 				}
 			]
 		},
@@ -30,11 +22,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"AddInputCopyConnection": [
-						"ExitCueEnd",
-						"Send",
-						"cafecda99900dbc0"
-					]
+					"AddInputCopyConnection": ["ExitCueEnd", "Send", "cafecda99900dbc0"]
 				}
 			]
 		},
@@ -42,11 +30,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"RemoveInputCopyConnection": [
-						"MisAcc_CloseToExit",
-						"Send",
-						"18ea860d7829141a"
-					]
+					"RemoveInputCopyConnection": ["MisAcc_CloseToExit", "Send", "18ea860d7829141a"]
 				}
 			]
 		},
@@ -54,11 +38,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"AddInputCopyConnection": [
-						"MisAcc_CloseToExit",
-						"Send",
-						"cafe351b9911a212"
-					]
+					"AddInputCopyConnection": ["MisAcc_CloseToExit", "Send", "cafe351b9911a212"]
 				}
 			]
 		},
@@ -66,11 +46,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"RemoveInputCopyConnection": [
-						"MisAcc_NotCloseToExit",
-						"Send",
-						"fc730ac6b526da38"
-					]
+					"RemoveInputCopyConnection": ["MisAcc_NotCloseToExit", "Send", "fc730ac6b526da38"]
 				}
 			]
 		},
@@ -78,11 +54,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"AddInputCopyConnection": [
-						"MisAcc_NotCloseToExit",
-						"Send",
-						"cafec63a6e4afe37"
-					]
+					"AddInputCopyConnection": ["MisAcc_NotCloseToExit", "Send", "cafec63a6e4afe37"]
 				}
 			]
 		},
@@ -90,10 +62,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"RemoveAllInputCopyConnectionsForTrigger": [
-						"Go_Exf",
-						"InExfiltration"
-					]
+					"RemoveAllInputCopyConnectionsForTrigger": ["Go_Exf", "InExfiltration"]
 				}
 			]
 		},
@@ -101,11 +70,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"RemoveInputCopyConnection": [
-						"Go_Exf",
-						"Send",
-						"b7ad154dcd487c54"
-					]
+					"RemoveInputCopyConnection": ["Go_Exf", "Send", "b7ad154dcd487c54"]
 				}
 			]
 		},
@@ -113,11 +78,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"AddInputCopyConnection": [
-						"Go_Exf",
-						"Send",
-						"cafe82100b6bbba4"
-					]
+					"AddInputCopyConnection": ["Go_Exf", "Send", "cafe82100b6bbba4"]
 				}
 			]
 		},
@@ -125,11 +86,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"RemoveInputCopyConnection": [
-						"Exf_Sus",
-						"Send",
-						"35f6b8055b9f4717"
-					]
+					"RemoveInputCopyConnection": ["Exf_Sus", "Send", "35f6b8055b9f4717"]
 				}
 			]
 		},
@@ -137,11 +94,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"AddInputCopyConnection": [
-						"Exf_Sus",
-						"Send",
-						"cafec2efb008ec68"
-					]
+					"AddInputCopyConnection": ["Exf_Sus", "Send", "cafec2efb008ec68"]
 				}
 			]
 		},
@@ -149,11 +102,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"RemoveInputCopyConnection": [
-						"Exf_Com",
-						"Send",
-						"e75b46a0ed47640d"
-					]
+					"RemoveInputCopyConnection": ["Exf_Com", "Send", "e75b46a0ed47640d"]
 				}
 			]
 		},
@@ -161,11 +110,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"AddInputCopyConnection": [
-						"Exf_Com",
-						"Send",
-						"cafedef7f4dca2a2"
-					]
+					"AddInputCopyConnection": ["Exf_Com", "Send", "cafedef7f4dca2a2"]
 				}
 			]
 		},
@@ -173,11 +118,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"RemoveInputCopyConnection": [
-						"Exf_Amb",
-						"Send",
-						"2d34c9346fed2020"
-					]
+					"RemoveInputCopyConnection": ["Exf_Amb", "Send", "2d34c9346fed2020"]
 				}
 			]
 		},
@@ -185,11 +126,7 @@
 			"SubEntityOperation": [
 				"dad9cdee1592b605",
 				{
-					"AddInputCopyConnection": [
-						"Exf_Amb",
-						"Send",
-						"cafe4589d708d7f2"
-					]
+					"AddInputCopyConnection": ["Exf_Amb", "Send", "cafe4589d708d7f2"]
 				}
 			]
 		},

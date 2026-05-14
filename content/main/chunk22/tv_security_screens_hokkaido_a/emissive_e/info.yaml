@@ -1,6 +1,6 @@
 chunk: 22
 chunk_patch: null
 texd_hash: 008A6A04A88D3921
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_hokkaido_a.texture?/emissive_e.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_hokkaido_a.texture?/emissive_e.tex](ascolormap).pc_mipblock1"
 text_hash: 001A49B2A797D3DF
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_hokkaido_a.texture?/emissive_e.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_hokkaido_a.texture?/emissive_e.tex](ascolormap).pc_tex"

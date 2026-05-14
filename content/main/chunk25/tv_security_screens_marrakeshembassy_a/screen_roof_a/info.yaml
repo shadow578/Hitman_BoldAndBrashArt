@@ -1,6 +1,6 @@
 chunk: 25
 chunk_patch: null
 texd_hash: 00449398635F775B
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_marrakeshembassy_a.texture?/screen_roof_a.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_marrakeshembassy_a.texture?/screen_roof_a.tex](ascolormap).pc_mipblock1"
 text_hash: 000F0BA32ED5EC1A
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_marrakeshembassy_a.texture?/screen_roof_a.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_marrakeshembassy_a.texture?/screen_roof_a.tex](ascolormap).pc_tex"

@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 00B6EC8E6A053008
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_flamingo.texture?/emissive_m.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_flamingo.texture?/emissive_m.tex](ascolormap).pc_mipblock1"
 text_hash: 007CD83B3B44EBB6
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_flamingo.texture?/emissive_m.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/tv_security_screens_flamingo.texture?/emissive_m.tex](ascolormap).pc_tex"

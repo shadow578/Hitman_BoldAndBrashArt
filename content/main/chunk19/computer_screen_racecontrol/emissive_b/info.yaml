@@ -1,6 +1,6 @@
 chunk: 19
 chunk_patch: null
 texd_hash: 0087A4209FFD859B
-texd_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_racecontrol.texture?/emissive_b.tex](ascolormap).pc_mipblock1'
+texd_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_racecontrol.texture?/emissive_b.tex](ascolormap).pc_mipblock1"
 text_hash: 00B683CDF09B0506
-text_ioi_path: '[assembly:/_pro/environment/textures/props/electronic/computer_screen_racecontrol.texture?/emissive_b.tex](ascolormap).pc_tex'
+text_ioi_path: "[assembly:/_pro/environment/textures/props/electronic/computer_screen_racecontrol.texture?/emissive_b.tex](ascolormap).pc_tex"
