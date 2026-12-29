@@ -2,45 +2,66 @@
 	"id": "shadow578.BoldAndBrashArtPack",
 	"name": "The Bold & Brash Art Pack",
 	"description": "Insert truly magnificent artworks into your game!",
-	"authors": ["shadow578"],
+	"authors": [
+		"shadow578"
+	],
 	"version": "1.0.0",
-	"frameworkVersion": "3.0.10",
+	"frameworkVersion": "3.0.8",
 	"url": "https://github.com/shadow578/Hitman_BoldAndBrashArt",
-	"conditions": { "supportedGames": ["h3"] },
+	"conditions": {
+		"supportedGames": [
+			"h3"
+		]
+	},
 	"options": [
 		{
-			"id": "change-this-to-something-else-6b44ed1f172efd0f",
+			"id": "opt-replace-art-textures",
 			"type": "boolean",
 			"name": "Replace art textures",
 			"description": "Replace paintings, posters, photographs, billboards, grafitti, signs, logos etc. with spongebob artwork.",
 			"defaultValue": true,
 			"data": {
-				"contentFolders": ["content/main", "content/duplicates"]
+				"contentFolders": [
+					"content/main",
+					"content/duplicates"
+				]
 			}
 		},
 		{
-			"id": "change-this-to-something-else-614c676c5d7f94c5",
+			"id": "opt-replace-player-head-texture",
 			"type": "boolean",
 			"name": "Replace head texture",
 			"description": "Replace the tattoo on 47's head with a more appropriate one.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["content/head"] }
+			"data": {
+				"contentFolders": [
+					"content/head"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-e4ef35632f4fa3ce",
+			"id": "opt-custom-content",
 			"type": "boolean",
 			"name": "Custom content",
 			"description": "Enable custom content, including some custom models and entity patches. WARNING: this may cause instability. If you experience crashes, disable this option.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["content/custom"] }
+			"data": {
+				"contentFolders": [
+					"content/custom"
+				]
+			}
 		},
 		{
-			"id": "change-this-to-something-else-3ee7c319a0c1d412",
+			"id": "opt-custom-sound-effects",
 			"type": "boolean",
 			"name": "Custom Sound Effects",
 			"description": "Enable custom sound effects. WARNING: this may cause instability. If you experience crashes, disable this option.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["content/sound"] }
+			"data": {
+				"contentFolders": [
+					"content/sound"
+				]
+			}
 		}
 	]
 }
