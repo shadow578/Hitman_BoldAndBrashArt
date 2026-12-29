@@ -1,1 +1,109 @@
-{"factory":"[assembly:/_pro/scenes/missions/elegant/scenario_llama.brick].pc_entitytype","blueprint":"[assembly:/_pro/scenes/missions/elegant/scenario_llama.brick].pc_entityblueprint","patch":[{"PatchEntity":["3e4e5f5862f05b34",{"PatchPropertyValue":["m_aUIHighlightGeom",{"ArrayPatch":[{"type":"replace","item":[{"type":"SEntityTemplateReference","value":{"ref":"34747ee25f65eca1","exposedEntity":"Vogel_Konig_500_A_00"}},0],"new":{"type":"SEntityTemplateReference","value":"cafe12e1c5833411"}}]},true]}]},{"PatchEntity":["34747ee25f65eca1",{"PatchPropertyValue":["m_bGeometryVisible",{"Set":{"type":"bool","value":false}},false]}]},{"PatchEntity":["34747ee25f65eca1",{"SetPropertyPostInit":["m_bGeometryVisible",false]}]},{"AddEntity":["cafe31b54bb08adc",{"parent":"fffffffffffffffe","name":"__BBArt","factory":"[modules:/zentity.class].pc_entitytype","blueprint":"[modules:/zentity.class].pc_entityblueprint"}]},{"AddEntity":["cafe12e1c5833411",{"parent":"cafe31b54bb08adc","name":"PattyWagon_Exit_a","factory":"[assembly:/_pro/environment/geometry/pattywagon/pattywagon.prim].pc_entitytype","blueprint":"[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0.30617523,"y":-0.41558838,"z":-0.024448872},"rotation":{"x":-0,"y":0,"z":-0.04845664}}},"m_PrimitiveScale":{"type":"SVector3","value":{"x":0.699999988079071,"y":0.699999988079071,"z":0.699999988079071}},"m_eidParent":{"type":"SEntityTemplateReference","value":"34747ee25f65eca1","postInit":true}}}]}],"patchVersion":7}
+{
+	"factory": "[assembly:/_pro/scenes/missions/elegant/scenario_llama.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/elegant/scenario_llama.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"3e4e5f5862f05b34",
+				{
+					"PatchPropertyValue": [
+						"m_aUIHighlightGeom",
+						{
+							"ArrayPatch": [
+								{
+									"type": "replace",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": {
+												"ref": "34747ee25f65eca1",
+												"exposedEntity": "Vogel_Konig_500_A_00"
+											}
+										},
+										0
+									],
+									"new": {
+										"type": "SEntityTemplateReference",
+										"value": "cafe12e1c5833411"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"34747ee25f65eca1",
+				{
+					"PatchPropertyValue": [
+						"m_bGeometryVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"34747ee25f65eca1",
+				{ "SetPropertyPostInit": ["m_bGeometryVisible", false] }
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe31b54bb08adc",
+				{
+					"parent": "fffffffffffffffe",
+					"name": "__BBArt",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe12e1c5833411",
+				{
+					"parent": "cafe31b54bb08adc",
+					"name": "PattyWagon_Exit_a",
+					"factory": "[assembly:/_pro/environment/geometry/pattywagon/pattywagon.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": {
+									"x": 0.30617523,
+									"y": -0.41558838,
+									"z": -0.024448872
+								},
+								"rotation": {
+									"x": -0,
+									"y": 0,
+									"z": -0.04845664
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.699999988079071,
+								"y": 0.699999988079071,
+								"z": 0.699999988079071
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "34747ee25f65eca1",
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

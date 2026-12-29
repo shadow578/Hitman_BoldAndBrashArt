@@ -1,1 +1,21 @@
-{"factory":"[assembly:/_pro/vehicles/templates/vehicles_france_a.template?/motorcycle_bulldog_a.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/vehicles/templates/vehicles_france_a.template?/motorcycle_bulldog_a.entitytemplate].pc_entityblueprint","patch":[{"PatchEntity":["991f3cd742ad80aa",{"AddPropertyAlias":["m_bGeometryVisible",{"originalProperty":"m_bVisible","originalEntity":"fc9519b615ebce67"}]}]}],"patchVersion":7}
+{
+	"factory": "[assembly:/_pro/vehicles/templates/vehicles_france_a.template?/motorcycle_bulldog_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/vehicles/templates/vehicles_france_a.template?/motorcycle_bulldog_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"991f3cd742ad80aa",
+				{
+					"AddPropertyAlias": [
+						"m_bGeometryVisible",
+						{
+							"originalProperty": "m_bVisible",
+							"originalEntity": "fc9519b615ebce67"
+						}
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

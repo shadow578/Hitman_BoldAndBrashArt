@@ -1,1 +1,5 @@
-{"text":"[assembly:/_pro/environment/textures/props/electronic/tv_screen_rat_wetting_a.texture?/guard_c.tex](ascolormap).pc_tex","type":"Colour","format":"BC1"}
+{
+	"text": "[assembly:/_pro/environment/textures/props/electronic/tv_screen_rat_wetting_a.texture?/guard_c.tex](ascolormap).pc_tex",
+	"type": "Colour",
+	"format": "BC1"
+}

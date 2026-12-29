@@ -1,1 +1,8 @@
-{"id":"007C7134C9F369F1","type":"WWEV","compressed":false,"references":["[assembly:/sound/wwise/exportedwwisedata/soundbanks/globaldata/bbart_soundbank.wwisesoundbank].pc_wwisebank"]}
+{
+	"id": "007C7134C9F369F1",
+	"type": "WWEV",
+	"compressed": false,
+	"references": [
+		"[assembly:/sound/wwise/exportedwwisedata/soundbanks/globaldata/bbart_soundbank.wwisesoundbank].pc_wwisebank"
+	]
+}

@@ -1,1 +1,8 @@
-{"id":"[assembly:/sound/wwise/exportedwwisedata/events/bbart/specialsfx_hm_death2016/play_steel_licks.wwiseevent].pc_wwisebank","type":"WWEV","compressed":false,"references":["[assembly:/sound/wwise/exportedwwisedata/soundbanks/globaldata/bbart_soundbank.wwisesoundbank].pc_wwisebank"]}
+{
+	"id": "[assembly:/sound/wwise/exportedwwisedata/events/bbart/specialsfx_hm_death2016/play_steel_licks.wwiseevent].pc_wwisebank",
+	"type": "WWEV",
+	"compressed": false,
+	"references": [
+		"[assembly:/sound/wwise/exportedwwisedata/soundbanks/globaldata/bbart_soundbank.wwisesoundbank].pc_wwisebank"
+	]
+}

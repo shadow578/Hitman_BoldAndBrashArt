@@ -1,1 +1,6 @@
-{"text":"[assembly:/_pro/environment/textures/levels/raccoon/stockmarket/computer_screen_stock_data_a.texture?/bigscreen_a.tex](ascolormap).pc_tex","texd":"[assembly:/_pro/environment/textures/levels/raccoon/stockmarket/computer_screen_stock_data_a.texture?/bigscreen_a.tex](ascolormap).pc_mipblock1","type":"Colour","format":"BC1"}
+{
+	"text": "[assembly:/_pro/environment/textures/levels/raccoon/stockmarket/computer_screen_stock_data_a.texture?/bigscreen_a.tex](ascolormap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/levels/raccoon/stockmarket/computer_screen_stock_data_a.texture?/bigscreen_a.tex](ascolormap).pc_mipblock1",
+	"type": "Colour",
+	"format": "BC1"
+}

@@ -1,1 +1,6 @@
-{"text":"[assembly:/_pro/environment/textures/props/signs/gecko_banner_sign_a.texture?/diffuse_a.tex](ascolormap).pc_tex","texd":"[assembly:/_pro/environment/textures/props/signs/gecko_banner_sign_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1","type":"Colour","format":"BC1"}
+{
+	"text": "[assembly:/_pro/environment/textures/props/signs/gecko_banner_sign_a.texture?/diffuse_a.tex](ascolormap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/props/signs/gecko_banner_sign_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1",
+	"type": "Colour",
+	"format": "BC1"
+}

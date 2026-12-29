@@ -1,1 +1,6 @@
-{"text":"[assembly:/_pro/environment/textures/decals/logo_stingray_a.texture?/normal_a.tex](asnormalmap).pc_tex","texd":"[assembly:/_pro/environment/textures/decals/logo_stingray_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1","type":"Normal","format":"BC5"}
+{
+	"text": "[assembly:/_pro/environment/textures/decals/logo_stingray_a.texture?/normal_a.tex](asnormalmap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/decals/logo_stingray_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1",
+	"type": "Normal",
+	"format": "BC5"
+}

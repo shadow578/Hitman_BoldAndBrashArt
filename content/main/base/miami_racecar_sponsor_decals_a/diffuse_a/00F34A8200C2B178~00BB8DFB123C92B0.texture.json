@@ -1,1 +1,5 @@
-{"text":"[assembly:/_pro/vehicles/textures/miami_racecar_a/miami_racecar_sponsor_decals_a.texture?/diffuse_a.tex](ascolormap).pc_tex","texd":"[assembly:/_pro/vehicles/textures/miami_racecar_a/miami_racecar_sponsor_decals_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1","type":"Colour"}
+{
+	"text": "[assembly:/_pro/vehicles/textures/miami_racecar_a/miami_racecar_sponsor_decals_a.texture?/diffuse_a.tex](ascolormap).pc_tex",
+	"texd": "[assembly:/_pro/vehicles/textures/miami_racecar_a/miami_racecar_sponsor_decals_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1",
+	"type": "Colour"
+}

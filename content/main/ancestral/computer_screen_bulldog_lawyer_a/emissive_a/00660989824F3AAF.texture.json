@@ -1,1 +1,5 @@
-{"text":"[assembly:/_pro/environment/textures/props/electronic/computer_screen_bulldog_lawyer_a.texture?/emissive_a.tex](ascolormap).pc_tex","type":"Colour","format":"BC1"}
+{
+	"text": "[assembly:/_pro/environment/textures/props/electronic/computer_screen_bulldog_lawyer_a.texture?/emissive_a.tex](ascolormap).pc_tex",
+	"type": "Colour",
+	"format": "BC1"
+}

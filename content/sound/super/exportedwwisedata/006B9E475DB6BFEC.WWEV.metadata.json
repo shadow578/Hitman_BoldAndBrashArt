@@ -1,1 +1,8 @@
-{"id":"006B9E475DB6BFEC","type":"WWEV","compressed":false,"references":["[assembly:/sound/wwise/exportedwwisedata/soundbanks/globaldata/bbart_soundbank.wwisesoundbank].pc_wwisebank"]}
+{
+	"id": "006B9E475DB6BFEC",
+	"type": "WWEV",
+	"compressed": false,
+	"references": [
+		"[assembly:/sound/wwise/exportedwwisedata/soundbanks/globaldata/bbart_soundbank.wwisesoundbank].pc_wwisebank"
+	]
+}

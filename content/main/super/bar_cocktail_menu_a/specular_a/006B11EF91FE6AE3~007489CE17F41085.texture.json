@@ -1,1 +1,5 @@
-{"text":"[assembly:/_pro/environment/textures/decals/signs/bar_cocktail_menu_a.texture?/specular_a.tex](ascolormap).pc_tex","texd":"[assembly:/_pro/environment/textures/decals/signs/bar_cocktail_menu_a.texture?/specular_a.tex](ascolormap).pc_mipblock1","type":"Colour"}
+{
+	"text": "[assembly:/_pro/environment/textures/decals/signs/bar_cocktail_menu_a.texture?/specular_a.tex](ascolormap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/decals/signs/bar_cocktail_menu_a.texture?/specular_a.tex](ascolormap).pc_mipblock1",
+	"type": "Colour"
+}

@@ -2,16 +2,12 @@
 	"id": "shadow578.BoldAndBrashArtPack",
 	"name": "The Bold & Brash Art Pack",
 	"description": "Insert truly magnificent artworks into your game!",
-	"authors": [
-		"shadow578"
-	],
-	"version": "1.0.0",
-	"frameworkVersion": "3.0.8",
+	"authors": ["shadow578"],
+	"version": "1.0.1",
+	"frameworkVersion": "3.0.10",
 	"url": "https://github.com/shadow578/Hitman_BoldAndBrashArt",
 	"conditions": {
-		"supportedGames": [
-			"h3"
-		]
+		"supportedGames": ["h3"]
 	},
 	"options": [
 		{
@@ -21,10 +17,7 @@
 			"description": "Replace paintings, posters, photographs, billboards, grafitti, signs, logos etc. with spongebob artwork.",
 			"defaultValue": true,
 			"data": {
-				"contentFolders": [
-					"content/main",
-					"content/duplicates"
-				]
+				"contentFolders": ["content/main", "content/duplicates"]
 			}
 		},
 		{
@@ -34,9 +27,7 @@
 			"description": "Replace the tattoo on 47's head with a more appropriate one.",
 			"defaultValue": true,
 			"data": {
-				"contentFolders": [
-					"content/head"
-				]
+				"contentFolders": ["content/head"]
 			}
 		},
 		{
@@ -46,9 +37,7 @@
 			"description": "Enable custom content, including some custom models and entity patches. WARNING: this may cause instability. If you experience crashes, disable this option.",
 			"defaultValue": true,
 			"data": {
-				"contentFolders": [
-					"content/custom"
-				]
+				"contentFolders": ["content/custom"]
 			}
 		},
 		{
@@ -58,9 +47,7 @@
 			"description": "Enable custom sound effects. WARNING: this may cause instability. If you experience crashes, disable this option.",
 			"defaultValue": true,
 			"data": {
-				"contentFolders": [
-					"content/sound"
-				]
+				"contentFolders": ["content/sound"]
 			}
 		}
 	]

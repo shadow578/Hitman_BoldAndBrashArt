@@ -1,1 +1,5 @@
-{"text":"[assembly:/_pro/environment/textures/props/decorative/painting_thailand_a.texture?/normal_a.tex](asnormalmap).pc_tex","texd":"[assembly:/_pro/environment/textures/props/decorative/painting_thailand_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1","type":"Normal"}
+{
+	"text": "[assembly:/_pro/environment/textures/props/decorative/painting_thailand_a.texture?/normal_a.tex](asnormalmap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/props/decorative/painting_thailand_a.texture?/normal_a.tex](asnormalmap).pc_mipblock1",
+	"type": "Normal"
+}

@@ -1,1 +1,5 @@
-{"text":"[assembly:/_pro/environment/textures/props/electronics/computer_screens_rat_a.texture?/emissive_g.tex](ascolormap).pc_tex","texd":"[assembly:/_pro/environment/textures/props/electronics/computer_screens_rat_a.texture?/emissive_g.tex](ascolormap).pc_mipblock1","type":"Colour"}
+{
+	"text": "[assembly:/_pro/environment/textures/props/electronics/computer_screens_rat_a.texture?/emissive_g.tex](ascolormap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/props/electronics/computer_screens_rat_a.texture?/emissive_g.tex](ascolormap).pc_mipblock1",
+	"type": "Colour"
+}

@@ -1,1 +1,5 @@
-{"text":"[assembly:/_pro/environment/textures/props/signs/wetfloor_sign_decals_a.texture?/diffuse_b.tex](ascolormap).pc_tex","texd":"[assembly:/_pro/environment/textures/props/signs/wetfloor_sign_decals_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1","type":"Colour"}
+{
+	"text": "[assembly:/_pro/environment/textures/props/signs/wetfloor_sign_decals_a.texture?/diffuse_b.tex](ascolormap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/props/signs/wetfloor_sign_decals_a.texture?/diffuse_b.tex](ascolormap).pc_mipblock1",
+	"type": "Colour"
+}

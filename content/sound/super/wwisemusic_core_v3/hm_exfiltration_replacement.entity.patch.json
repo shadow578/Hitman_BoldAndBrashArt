@@ -1,1 +1,402 @@
-{"factory":"[assembly:/templates/sound/musiccontrollers.template?/wwisemusic_core_v3.entitytemplate].pc_entitytype","blueprint":"[assembly:/templates/sound/musiccontrollers.template?/wwisemusic_core_v3.entitytemplate].pc_entityblueprint","patch":[{"PatchEntity":["68b1b5e01b64b045",{"RemoveEventConnection":["PollFalse","Send","ec2358bfa1d4464a"]}]},{"PatchEntity":["68b1b5e01b64b045",{"AddEventConnection":["PollFalse","Send","cafe33b055c5c98e"]}]},{"PatchEntity":["dad9cdee1592b605",{"AddInputForwarding":["ExitCueEnd","Send","cafecda99900dbc0"]}]},{"PatchEntity":["dad9cdee1592b605",{"RemoveInputForwarding":["MisAcc_CloseToExit","Send","18ea860d7829141a"]}]},{"PatchEntity":["dad9cdee1592b605",{"AddInputForwarding":["MisAcc_CloseToExit","Send","cafe351b9911a212"]}]},{"PatchEntity":["dad9cdee1592b605",{"RemoveInputForwarding":["MisAcc_NotCloseToExit","Send","fc730ac6b526da38"]}]},{"PatchEntity":["dad9cdee1592b605",{"AddInputForwarding":["MisAcc_NotCloseToExit","Send","cafec63a6e4afe37"]}]},{"PatchEntity":["dad9cdee1592b605",{"RemoveInputForwarding":["Go_Exf","InExfiltration","a16fe70a2948d6de"]}]},{"PatchEntity":["dad9cdee1592b605",{"RemoveInputForwarding":["Go_Exf","Send","b7ad154dcd487c54"]}]},{"PatchEntity":["dad9cdee1592b605",{"AddInputForwarding":["Go_Exf","Send","cafe82100b6bbba4"]}]},{"PatchEntity":["dad9cdee1592b605",{"RemoveInputForwarding":["Exf_Sus","Send","35f6b8055b9f4717"]}]},{"PatchEntity":["dad9cdee1592b605",{"AddInputForwarding":["Exf_Sus","Send","cafec2efb008ec68"]}]},{"PatchEntity":["dad9cdee1592b605",{"RemoveInputForwarding":["Exf_Com","Send","e75b46a0ed47640d"]}]},{"PatchEntity":["dad9cdee1592b605",{"AddInputForwarding":["Exf_Com","Send","cafedef7f4dca2a2"]}]},{"PatchEntity":["dad9cdee1592b605",{"RemoveInputForwarding":["Exf_Amb","Send","2d34c9346fed2020"]}]},{"PatchEntity":["dad9cdee1592b605",{"AddInputForwarding":["Exf_Amb","Send","cafe4589d708d7f2"]}]},{"AddEntity":["cafe0118b09d27bd",{"parent":"dad9cdee1592b605","name":"__BBArt","factory":"[modules:/zentity.class].pc_entitytype","blueprint":"[modules:/zentity.class].pc_entityblueprint"}]},{"AddEntity":["cafe351b9911a212",{"parent":"cafe0118b09d27bd","name":"SV_MTL_CloseToExit","factory":"[modules:/zaudioevententity.class].pc_entitytype","blueprint":"[modules:/zaudioevententity.class].pc_entityblueprint","properties":{"m_pMainEvent":{"type":"ZRuntimeResourceID","value":{"id":"[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_closetoexit.wwiseevent].pc_wwisebank","type":"normal"}},"m_pEmitter":{"type":"SEntityTemplateReference","value":"2e2fb732bed641fb"}}}]},{"AddEntity":["cafe4589d708d7f2",{"parent":"cafe0118b09d27bd","name":"SV_MTL_Exf_Amb","factory":"[modules:/zaudioevententity.class].pc_entitytype","blueprint":"[modules:/zaudioevententity.class].pc_entityblueprint","properties":{"m_pMainEvent":{"type":"ZRuntimeResourceID","value":{"id":"[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exf_amb.wwiseevent].pc_wwisebank","type":"normal"}},"m_pEmitter":{"type":"SEntityTemplateReference","value":"2e2fb732bed641fb"}}}]},{"AddEntity":["cafedef7f4dca2a2",{"parent":"cafe0118b09d27bd","name":"SV_MTL_Exf_Com","factory":"[modules:/zaudioevententity.class].pc_entitytype","blueprint":"[modules:/zaudioevententity.class].pc_entityblueprint","properties":{"m_pMainEvent":{"type":"ZRuntimeResourceID","value":{"id":"[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exf_com.wwiseevent].pc_wwisebank","type":"normal"}},"m_pEmitter":{"type":"SEntityTemplateReference","value":"2e2fb732bed641fb"}}}]},{"AddEntity":["cafec2efb008ec68",{"parent":"cafe0118b09d27bd","name":"SV_MTL_Exf_Sus","factory":"[modules:/zaudioevententity.class].pc_entitytype","blueprint":"[modules:/zaudioevententity.class].pc_entityblueprint","properties":{"m_pMainEvent":{"type":"ZRuntimeResourceID","value":{"id":"[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exf_sus.wwiseevent].pc_wwisebank","type":"normal"}},"m_pEmitter":{"type":"SEntityTemplateReference","value":"2e2fb732bed641fb"}}}]},{"AddEntity":["cafe82100b6bbba4",{"parent":"cafe0118b09d27bd","name":"SV_MTL_GoExf","factory":"[modules:/zaudioevententity.class].pc_entitytype","blueprint":"[modules:/zaudioevententity.class].pc_entityblueprint","properties":{"m_pMainEvent":{"type":"ZRuntimeResourceID","value":{"id":"[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_goexf.wwiseevent].pc_wwisebank","type":"normal"}},"m_pEmitter":{"type":"SEntityTemplateReference","value":"2e2fb732bed641fb"}}}]},{"AddEntity":["cafe33b055c5c98e",{"parent":"cafe0118b09d27bd","name":"SV_MTL_ExitCut","factory":"[modules:/zaudioevententity.class].pc_entitytype","blueprint":"[modules:/zaudioevententity.class].pc_entityblueprint","properties":{"m_pMainEvent":{"type":"ZRuntimeResourceID","value":{"id":"[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exitcut.wwiseevent].pc_wwisebank","type":"normal"}},"m_pEmitter":{"type":"SEntityTemplateReference","value":"2e2fb732bed641fb"}}}]},{"AddEntity":["cafecda99900dbc0",{"parent":"cafe0118b09d27bd","name":"SV_MTL_ExitCut_End","factory":"[modules:/zaudioevententity.class].pc_entitytype","blueprint":"[modules:/zaudioevententity.class].pc_entityblueprint","properties":{"m_pMainEvent":{"type":"ZRuntimeResourceID","value":{"id":"[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exitcut_end.wwiseevent].pc_wwisebank","type":"normal"}},"m_pEmitter":{"type":"SEntityTemplateReference","value":"2e2fb732bed641fb"}}}]},{"AddEntity":["cafec63a6e4afe37",{"parent":"cafe0118b09d27bd","name":"SV_MTL_NotCloseToExit","factory":"[modules:/zaudioevententity.class].pc_entitytype","blueprint":"[modules:/zaudioevententity.class].pc_entityblueprint","properties":{"m_pMainEvent":{"type":"ZRuntimeResourceID","value":{"id":"[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_notclosetoexit.wwiseevent].pc_wwisebank","type":"normal"}},"m_pEmitter":{"type":"SEntityTemplateReference","value":"2e2fb732bed641fb"}}}]}],"patchVersion":7}
+{
+	"factory": "[assembly:/templates/sound/musiccontrollers.template?/wwisemusic_core_v3.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/templates/sound/musiccontrollers.template?/wwisemusic_core_v3.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"68b1b5e01b64b045",
+				{
+					"RemoveEventConnection": [
+						"PollFalse",
+						"Send",
+						"ec2358bfa1d4464a"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"68b1b5e01b64b045",
+				{
+					"AddEventConnection": [
+						"PollFalse",
+						"Send",
+						"cafe33b055c5c98e"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"AddInputForwarding": [
+						"ExitCueEnd",
+						"Send",
+						"cafecda99900dbc0"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"RemoveInputForwarding": [
+						"MisAcc_CloseToExit",
+						"Send",
+						"18ea860d7829141a"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"AddInputForwarding": [
+						"MisAcc_CloseToExit",
+						"Send",
+						"cafe351b9911a212"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"RemoveInputForwarding": [
+						"MisAcc_NotCloseToExit",
+						"Send",
+						"fc730ac6b526da38"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"AddInputForwarding": [
+						"MisAcc_NotCloseToExit",
+						"Send",
+						"cafec63a6e4afe37"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"RemoveInputForwarding": [
+						"Go_Exf",
+						"InExfiltration",
+						"a16fe70a2948d6de"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"RemoveInputForwarding": [
+						"Go_Exf",
+						"Send",
+						"b7ad154dcd487c54"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"AddInputForwarding": [
+						"Go_Exf",
+						"Send",
+						"cafe82100b6bbba4"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"RemoveInputForwarding": [
+						"Exf_Sus",
+						"Send",
+						"35f6b8055b9f4717"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"AddInputForwarding": [
+						"Exf_Sus",
+						"Send",
+						"cafec2efb008ec68"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"RemoveInputForwarding": [
+						"Exf_Com",
+						"Send",
+						"e75b46a0ed47640d"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"AddInputForwarding": [
+						"Exf_Com",
+						"Send",
+						"cafedef7f4dca2a2"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"RemoveInputForwarding": [
+						"Exf_Amb",
+						"Send",
+						"2d34c9346fed2020"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dad9cdee1592b605",
+				{
+					"AddInputForwarding": [
+						"Exf_Amb",
+						"Send",
+						"cafe4589d708d7f2"
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0118b09d27bd",
+				{
+					"parent": "dad9cdee1592b605",
+					"name": "__BBArt",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe351b9911a212",
+				{
+					"parent": "cafe0118b09d27bd",
+					"name": "SV_MTL_CloseToExit",
+					"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+					"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMainEvent": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_closetoexit.wwiseevent].pc_wwisebank",
+								"type": "normal"
+							}
+						},
+						"m_pEmitter": {
+							"type": "SEntityTemplateReference",
+							"value": "2e2fb732bed641fb"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe4589d708d7f2",
+				{
+					"parent": "cafe0118b09d27bd",
+					"name": "SV_MTL_Exf_Amb",
+					"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+					"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMainEvent": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exf_amb.wwiseevent].pc_wwisebank",
+								"type": "normal"
+							}
+						},
+						"m_pEmitter": {
+							"type": "SEntityTemplateReference",
+							"value": "2e2fb732bed641fb"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafedef7f4dca2a2",
+				{
+					"parent": "cafe0118b09d27bd",
+					"name": "SV_MTL_Exf_Com",
+					"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+					"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMainEvent": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exf_com.wwiseevent].pc_wwisebank",
+								"type": "normal"
+							}
+						},
+						"m_pEmitter": {
+							"type": "SEntityTemplateReference",
+							"value": "2e2fb732bed641fb"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec2efb008ec68",
+				{
+					"parent": "cafe0118b09d27bd",
+					"name": "SV_MTL_Exf_Sus",
+					"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+					"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMainEvent": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exf_sus.wwiseevent].pc_wwisebank",
+								"type": "normal"
+							}
+						},
+						"m_pEmitter": {
+							"type": "SEntityTemplateReference",
+							"value": "2e2fb732bed641fb"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe82100b6bbba4",
+				{
+					"parent": "cafe0118b09d27bd",
+					"name": "SV_MTL_GoExf",
+					"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+					"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMainEvent": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_goexf.wwiseevent].pc_wwisebank",
+								"type": "normal"
+							}
+						},
+						"m_pEmitter": {
+							"type": "SEntityTemplateReference",
+							"value": "2e2fb732bed641fb"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe33b055c5c98e",
+				{
+					"parent": "cafe0118b09d27bd",
+					"name": "SV_MTL_ExitCut",
+					"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+					"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMainEvent": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exitcut.wwiseevent].pc_wwisebank",
+								"type": "normal"
+							}
+						},
+						"m_pEmitter": {
+							"type": "SEntityTemplateReference",
+							"value": "2e2fb732bed641fb"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafecda99900dbc0",
+				{
+					"parent": "cafe0118b09d27bd",
+					"name": "SV_MTL_ExitCut_End",
+					"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+					"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMainEvent": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_exitcut_end.wwiseevent].pc_wwisebank",
+								"type": "normal"
+							}
+						},
+						"m_pEmitter": {
+							"type": "SEntityTemplateReference",
+							"value": "2e2fb732bed641fb"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec63a6e4afe37",
+				{
+					"parent": "cafe0118b09d27bd",
+					"name": "SV_MTL_NotCloseToExit",
+					"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+					"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMainEvent": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/sound/wwise/exportedwwisedata/events/bbart/hm_exfiltration/sv_mtl_notclosetoexit.wwiseevent].pc_wwisebank",
+								"type": "normal"
+							}
+						},
+						"m_pEmitter": {
+							"type": "SEntityTemplateReference",
+							"value": "2e2fb732bed641fb"
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

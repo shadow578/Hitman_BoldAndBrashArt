@@ -1,1 +1,5 @@
-{"text":"[assembly:/_pro/environment/textures/props/paintings/paintings_bulldog_a.texture?/diffuse_r.tex](ascolormap).pc_tex","texd":"[assembly:/_pro/environment/textures/props/paintings/paintings_bulldog_a.texture?/diffuse_r.tex](ascolormap).pc_mipblock1","type":"Colour"}
+{
+	"text": "[assembly:/_pro/environment/textures/props/paintings/paintings_bulldog_a.texture?/diffuse_r.tex](ascolormap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/props/paintings/paintings_bulldog_a.texture?/diffuse_r.tex](ascolormap).pc_mipblock1",
+	"type": "Colour"
+}

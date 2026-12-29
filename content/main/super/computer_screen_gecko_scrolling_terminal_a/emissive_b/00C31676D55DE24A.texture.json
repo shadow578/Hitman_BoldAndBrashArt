@@ -1,1 +1,4 @@
-{"text":"[assembly:/_pro/environment/textures/props/electronic/computer_screen_gecko_scrolling_terminal_a.texture?/emissive_b.tex](ascolormap).pc_tex","type":"Colour"}
+{
+	"text": "[assembly:/_pro/environment/textures/props/electronic/computer_screen_gecko_scrolling_terminal_a.texture?/emissive_b.tex](ascolormap).pc_tex",
+	"type": "Colour"
+}

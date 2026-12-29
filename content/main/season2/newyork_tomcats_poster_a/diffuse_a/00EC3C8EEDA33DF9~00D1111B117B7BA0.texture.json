@@ -1,1 +1,5 @@
-{"text":"[assembly:/_pro/environment/textures/levels/raccoon/newyork_tomcats_poster_a.texture?/diffuse_a.tex](ascolormap).pc_tex","texd":"[assembly:/_pro/environment/textures/levels/raccoon/newyork_tomcats_poster_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1","type":"Colour"}
+{
+	"text": "[assembly:/_pro/environment/textures/levels/raccoon/newyork_tomcats_poster_a.texture?/diffuse_a.tex](ascolormap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/levels/raccoon/newyork_tomcats_poster_a.texture?/diffuse_a.tex](ascolormap).pc_mipblock1",
+	"type": "Colour"
+}

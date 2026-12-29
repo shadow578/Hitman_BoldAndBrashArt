@@ -1,1 +1,6 @@
-{"text":"[assembly:/_pro/environment/textures/levels/gecko/gecko_arti_installation_screen_images_combined.texture?/emissive_a.tex](ascolormap).pc_tex","texd":"[assembly:/_pro/environment/textures/levels/gecko/gecko_arti_installation_screen_images_combined.texture?/emissive_a.tex](ascolormap).pc_mipblock1","type":"Colour","format":"BC1"}
+{
+	"text": "[assembly:/_pro/environment/textures/levels/gecko/gecko_arti_installation_screen_images_combined.texture?/emissive_a.tex](ascolormap).pc_tex",
+	"texd": "[assembly:/_pro/environment/textures/levels/gecko/gecko_arti_installation_screen_images_combined.texture?/emissive_a.tex](ascolormap).pc_mipblock1",
+	"type": "Colour",
+	"format": "BC1"
+}

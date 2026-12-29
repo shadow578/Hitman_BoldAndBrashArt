@@ -1,1 +1,51 @@
-{"factory":"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype","blueprint":"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entityblueprint","patch":[{"AddEntity":["cafe20882475443e",{"parent":"0e0c13f19a252a36","name":"__BB_Art","factory":"[modules:/zentity.class].pc_entitytype","blueprint":"[modules:/zentity.class].pc_entityblueprint"}]},{"AddEntity":["cafe8c014f29e775",{"parent":"cafe20882475443e","name":"gecko_office_postit_add_detail_ee","factory":"[assembly:/_pro/environment/templates/props/office_props/office_props_a.template?/gecko_office_postit_d.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/environment/templates/props/office_props/office_props_a.template?/gecko_office_postit_d.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":42.604916,"y":3.9790783,"z":-1.5061302},"rotation":{"x":88.605156,"y":13.560109,"z":0.58715326}}},"m_eidParent":{"type":"SEntityTemplateReference","value":"22e4477f5992662c","postInit":true}}}]}],"patchVersion":7}
+{
+	"factory": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"AddEntity": [
+				"cafe20882475443e",
+				{
+					"parent": "0e0c13f19a252a36",
+					"name": "__BB_Art",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8c014f29e775",
+				{
+					"parent": "cafe20882475443e",
+					"name": "gecko_office_postit_add_detail_ee",
+					"factory": "[assembly:/_pro/environment/templates/props/office_props/office_props_a.template?/gecko_office_postit_d.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/office_props/office_props_a.template?/gecko_office_postit_d.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": {
+									"x": 42.604916,
+									"y": 3.9790783,
+									"z": -1.5061302
+								},
+								"rotation": {
+									"x": 88.605156,
+									"y": 13.560109,
+									"z": 0.58715326
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "22e4477f5992662c",
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}
